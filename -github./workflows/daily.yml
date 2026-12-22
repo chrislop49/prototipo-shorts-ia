@@ -1,0 +1,47 @@
+name: Short diario (privado)
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: Tema del Short
+        default: en un pueblo, una tienda que nadie abre de noche
+      upload:
+        description: Subir a YouTube en privado
+        type: boolean
+        default: false
+  schedule:
+    # 15:00 UTC = 9:00 a. m. en CDMX. Ajusta a tu gusto.
+    - cron: "0 15 * * *"
+
+jobs:
+  make-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar FFmpeg y dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
+          pip install -r requirements.txt
+      - name: Generar Short
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY: private
+        run: |
+          TOPIC="${{ inputs.topic || 'en un pueblo, una tienda que nadie abre de noche' }}"
+          UPLOAD=""
+          if [ "${{ inputs.upload }}" = "true" ]; then UPLOAD="--upload"; fi
+          python src/pipeline.py --provider auto --images pollinations \
+            --topic "$TOPIC" --name "short-$(date +%F)" $UPLOAD
+      - name: Guardar el video como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: output/
+          retention-days: 14
