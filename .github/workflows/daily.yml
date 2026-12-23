@@ -3,10 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: Tema del Short
-        default: en un pueblo, una tienda que nadie abre de noche
+        description: "Tema o regla rara del pueblo (vacío = el robot inventa)"
+        type: string
+        default: "una regla rara del pueblo"
       upload:
-        description: Subir a YouTube en privado
+        description: "Subir a YouTube en PRIVADO (requiere secretos de YouTube)"
         type: boolean
         default: false
   schedule:
@@ -16,7 +17,9 @@ on:
 jobs:
   make-short:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Render 3D de ~60 s a 30 fps: local con CPU limitada tarda
+    # ~10 min; en el runner puede variar, dejamos margen amplio.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,22 +29,26 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
           pip install -r requirements.txt
-      - name: Generar Short
+      # v8: Claude (si hay llave) o Pollinations/plantilla escriben el
+      # guion, edge-tts pone las voces gratis y el robot 3D anima.
+      # Sin llave de Claude igual sale video. Nada se publica solo:
+      # la subida a YouTube solo pasa si marcas upload y siempre es
+      # privada, para que Christian revise y publique él.
+      - name: Generar Short 3D con el robot
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          YOUTUBE_PRIVACY: private
+          TOPIC: ${{ inputs.topic || 'una regla rara del pueblo' }}
+          UPLOAD: ${{ inputs.upload && '--upload' || '' }}
         run: |
-          TOPIC="${{ inputs.topic || 'en un pueblo, una tienda que nadie abre de noche' }}"
-          UPLOAD=""
-          if [ "${{ inputs.upload }}" = "true" ]; then UPLOAD="--upload"; fi
-          python src/pipeline.py --provider auto --images pollinations \
+          python src/robot3d.py --provider auto --tts edge \
             --topic "$TOPIC" --name "short-$(date +%F)" $UPLOAD
       - name: Guardar el video como artefacto
         uses: actions/upload-artifact@v4
         with:
-          name: short
+          name: short-3d
           path: output/
           retention-days: 14
+          if-no-files-found: error
