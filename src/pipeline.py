@@ -193,7 +193,11 @@ def script_auto(topic: str, lang: str, scenes: int) -> tuple[dict, float]:
             print(f"  Claude falló ({e}); uso guion gratis de respaldo.")
     else:
         print("  Sin ANTHROPIC_API_KEY: uso guion gratis (Pollinations).")
-    return script_pollinations(topic, lang, scenes)
+    try:
+        return script_pollinations(topic, lang, scenes)
+    except Exception as e:
+        print(f"  Pollinations falló ({e}); uso guion de respaldo.")
+        return script_template(topic, lang, scenes)
 
 
 PROVIDERS = {"auto": script_auto, "claude": script_claude,
@@ -208,13 +212,21 @@ def image_pollinations(prompt: str, dest: Path, seed: int) -> bool:
            + urllib.parse.quote(prompt)
            + f"?width=576&height=1024&seed={seed}&safe=true")
     for attempt in range(3):
-        r = requests.get(url, timeout=300)
+        try:
+            r = requests.get(url, timeout=300)
+        except Exception as e:
+            print(f"  Pollinations imágenes falló ({e}); uso respaldo local.")
+            return False
         if r.ok and r.headers.get("content-type", "").startswith("image"):
             dest.write_bytes(r.content)
             return True
-        wait = int(r.headers.get("Retry-After", "45"))
+        try:
+            wait = int(r.headers.get("Retry-After", "45"))
+        except ValueError:
+            wait = 45
         print(f"  Pollinations ocupado ({r.status_code}); espero {wait}s…")
-        time.sleep(min(wait, 90))
+        if attempt < 2:
+            time.sleep(min(wait, 90))
     return False
 
 
