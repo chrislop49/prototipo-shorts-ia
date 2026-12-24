@@ -59,13 +59,13 @@ VOICE_TAIL = 0.25
 
 # ------------------------------------------------------------------ reparto
 # Personajes permitidos en el guion. El narrador no tiene cuerpo.
-CHARACTERS = ("mateo", "luna", "pedro", "rosa", "luis", "tomas",
+CHARACTERS = ("chris", "mateo", "luna", "pedro", "rosa", "luis", "tomas",
               "sofia", "nico", "nene", "perro", "maestra", "alcalde",
               "chofer", "abuela", "panadero")
 # v15: la fuente de la plaza narra en primera persona (sin cuerpo
 # de personaje: su cuerpo es el set plaza_fuente)
 SPEAKERS = ("narrador", "fuente") + CHARACTERS
-DISPLAY = {"narrador": "Narrador", "mateo": "Mateo", "luna": "Luna",
+DISPLAY = {"chris": "Chris", "narrador": "Narrador", "mateo": "Mateo", "luna": "Luna",
            "pedro": "Don Pedro", "rosa": "Doña Rosa", "luis": "Luis",
            "tomas": "Tomás", "sofia": "Sofía", "nico": "Nico",
            "nene": "El nene", "perro": "Toby el perro",
@@ -79,7 +79,7 @@ DISPLAY = {"narrador": "Narrador", "mateo": "Mateo", "luna": "Luna",
 ACTIONS = ("caminar", "saludar", "hablar", "grupo", "senalar", "huir",
            "proteger", "caer", "celebrar", "tienda", "bosque",
            "llegar", "despedida", "atardecer", "rescatar", "magia",
-           "leer")
+           "leer", "tocar")
 MOODS = ("alegre", "triste", "tenso", "esperanza", "neutro")
 SETTINGS = ("dia", "atardecer", "noche", "tormenta", "interior",
             "nieve", "sepia")
@@ -187,6 +187,7 @@ EDGE_VOICES = {
     "pedro": ("es-ES-AlvaroNeural", "-28Hz", "-20%"),
     "luis": ("es-MX-JorgeNeural", "-4Hz", "-4%"),
     "tomas": ("es-US-PalomaNeural", "+12Hz", "+0%"),
+    "chris": ("es-MX-JorgeNeural", "+2Hz", "-4%"),  # v20 voz fija del main
     "nico": ("es-US-AlonsoNeural", "-6Hz", "-2%"),
     "nene": ("es-US-PalomaNeural", "+22Hz", "+0%"),
     "rosa": ("es-ES-ElviraNeural", "-8Hz", "-12%"),
@@ -213,7 +214,8 @@ LOCAL_VOICES = {
     "rosa": "avocado_v2:MAI_01_es_mx",
     "luis": "avocado_v2:vdc_12430_es_mx",
     "panadero": "avocado_v2:vdc_23184_es_mx",   # platicador
-    "nico": "avocado_v2:ronan_es_mx",           # casual joven
+    "chris": "avocado_v2:ronan_es_mx",          # v20 main: casual joven
+    "nico": "avocado_v2:chip_es_mx",
     "tomas": "avocado_v2:vdc_16748_es_mx",      # juvenil
     "nene": "avocado_v2:vdc_11859_es_mx",       # agudo de bebé
     "luna": "avocado_v2:vdc_11426_es_mx",       # juguetona
@@ -234,6 +236,13 @@ def cast():
     corona, gafas, audífonos, capa). Incluye a Toby, el perro héroe.
     """
     return {
+        # v20 MAIN Chris: pelo cafe ondulado, lentes grandes, chamarra
+        # de mezclilla clara, playera gris, pantalon negro roto holgado
+        "chris": Character(height=2.65, shirt=(168, 196, 212),
+                           pants=(23, 24, 28), cap=None,
+                           hair=(107, 68, 35), skin=(240, 200, 160),
+                           accent=(255, 217, 77), accessory="glasses",
+                           accessory_color=(20, 20, 26)),
         "mateo": Character(height=3.55, shirt=(35, 205, 120),
                            pants=(55, 95, 245), cap=(245, 55, 70),
                            accent=(255, 225, 60), vest=(45, 70, 160),
@@ -363,8 +372,12 @@ def script_prompt(topic: str, scenes: int = 22) -> str:
         "con magia, poderes o una regla imposible.\n"
         "Nada de copiar historias virales ni personajes/marcas con "
         "copyright. Solo estos personajes del pueblo: "
-        "nico (protagonista nuevo, traje turquesa, sombrero y lentes; "
-        "llega al pueblo y no entiende la regla), mateo (el chico "
+        "chris (PROTAGONISTA FIJO de todas las historias: pelo cafe "
+        "ondulado, lentes negros grandes, chamarra de mezclilla clara, "
+        "playera gris, pantalon negro roto y holgado, guitarra "
+        "electrica a la espalda; es el main del canal y la historia "
+        "le pasa a el, los demas rotan), nico (traje turquesa, "
+        "sombrero y lentes), mateo (el chico "
         "alto y bueno), luna (niña con alas rosas), pedro (don Pedro, "
         "viejo sabio), rosa (doña Rosa), luis (el de la tienda), "
         "tomas y sofia (niños), nene (bebé), maestra (con lentes, en "
@@ -567,7 +580,7 @@ def detect_phrase_rule(data: dict, scenes: list):
     raw = data.get("phrase_rule") or {}
     if isinstance(raw, dict) and raw.get("phrase"):
         phrase = str(raw["phrase"]).strip()[:40]
-        protagonist = _clean(raw.get("protagonist"), CHARACTERS, "nico")
+        protagonist = _clean(raw.get("protagonist"), CHARACTERS, "chris")
         return {"phrase": phrase, "protagonist": protagonist}
     title = str(data.get("title") or "").lower()
     haystack = (title + " " +
@@ -585,7 +598,7 @@ def detect_phrase_rule(data: dict, scenes: list):
                 if sc["speaker"] not in ("narrador", "perro") and \
                         not is_phrase_only(sc["text"], known):
                     counts[sc["speaker"]] = counts.get(sc["speaker"], 0) + 1
-            protagonist = max(counts, key=counts.get) if counts else "nico"
+            protagonist = max(counts, key=counts.get) if counts else "chris"
             phrase = "¡Nene malo!" if known == "nene malo" \
                 else "¡Huss huss huss!"
             return {"phrase": phrase, "protagonist": protagonist}
@@ -938,7 +951,7 @@ LOCAL_EMOTION = {
 # adultos según rol, niños agudos pero no ardilla.
 VOICE_PITCH_TARGET = {
     "narrador": 122, "mateo": 128, "pedro": 108, "luis": 132,
-    "alcalde": 118, "chofer": 124, "nico": 150, "rosa": 185,
+    "alcalde": 118, "chofer": 124, "chris": 142, "nico": 150, "rosa": 185,
     "maestra": 190, "abuela": 175, "luna": 215, "sofia": 225,
     "tomas": 235, "nene": 260, "perro": 180,
     "fuente": 105, "panadero": 138,
@@ -2183,6 +2196,7 @@ BEAT = {"alegre": 1.0, "triste": 1.6, "tenso": 0.8,
 # sintetizados que suenan cuando la regla se activa, como en las
 # referencias: la campana, la bocina, el ladrido marcan la regla.
 CHARACTER_THEMES = {
+    "chris": [440.0, 523.3, 659.3, 880.0],  # tema firma del main
     "nico": [523.3, 659.3, 784.0, 659.3],
     "luna": [784.0, 880.0, 1046.5, 880.0],
     "mateo": [392.0, 523.3, 659.3, 523.3],
@@ -2208,7 +2222,7 @@ CHARACTER_THEMES = {
 # instrumento y cada escena se arregla según mood/set/regla.
 CHARACTER_INSTRUMENTS = {
     "alcalde": "trompeta", "chofer": "tambor", "abuela": "piano",
-    "maestra": "marimba", "nico": "guitarra", "luna": "campana",
+    "maestra": "marimba", "chris": "guitarra", "nico": "guitarra", "luna": "campana",
     "mateo": "trompeta", "rosa": "piano", "luis": "guitarra",
     "pedro": "tuba", "tomas": "marimba", "sofia": "campana",
     "nene": "campana", "perro": "tambor", "narrador": "piano",
