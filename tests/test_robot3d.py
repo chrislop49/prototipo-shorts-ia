@@ -725,3 +725,36 @@ def test_v20_chris_main_en_todas_las_historias():
     # diseno final: SIN barba, mandibula en V, guitarra negra
     assert "sharpJaw: 1" in engine and "beardMain" not in engine
     assert "0x1c1c22" in engine
+
+
+def test_v21_metadatos_virales_y_captions(tmp_path):
+    """v21: titulo gancho, hashtags, captions IG/TikTok y pack."""
+    from viral import (captions, enrich_script, hook_title,
+                       write_platform_pack)
+    assert hook_title("En este pueblo las sombras llegan cinco "
+                      "minutos tarde").startswith("¿Y si tu sombra")
+    assert "😱" in hook_title("En este pueblo pasaba algo nuevo")
+    for f in sorted((ROOT / "guiones").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        assert d["hook_title"] and len(d["hook_title"]) <= 100, f.name
+        assert "#ElPuebloRaro" in d["description"], f.name
+        assert "#fyp" in d["captions"]["tiktok_caption"], f.name
+        assert "#reels" in d["captions"]["instagram_caption"], f.name
+        assert "el pueblo raro" in d["tags"], f.name
+    script = enrich_script({"title": "En este pueblo los espejos "
+                            "guardan el reflejo de ayer",
+                            "description": "Algo pasa. #shorts",
+                            "tags": ["espejos"]})
+    otra = enrich_script(dict(script))
+    assert otra["description"].count("#ElPuebloRaro") == 1  # idempotente
+    pack = write_platform_pack(tmp_path, "video.mp4", script)
+    assert pack["video"] == "video.mp4"
+    for nombre in ("captions.json", "caption-instagram.txt",
+                   "caption-tiktok.txt", "caption-youtube.txt"):
+        assert (tmp_path / nombre).exists(), nombre
+    valid = validate_script({"title": "En este pueblo la gravedad "
+                             "se apagaba los jueves",
+                             "scenes": [_scene(text=f"Escena {i} de la gravedad rara.") for i in range(10)]})
+    assert valid["hook_title"].startswith("¿Y si la gravedad")
+    assert "#ElPuebloRaro" in valid["description"]
+    assert captions(valid["title"])["hashtags"]["tiktok"]
