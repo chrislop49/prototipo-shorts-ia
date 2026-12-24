@@ -1,0 +1,380 @@
+{
+  "title": "En este pueblo las puertas llevaban a ayer",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "tiempo"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, algunas puertas no llevaban a otra calle. Llevaban a ayer.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "puerta",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "nico",
+      "text": "Entré a la tienda... y salí en el festival de ayer.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "puerta",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luis"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "luis",
+      "text": "La puerta azul es de ayer, la verde de hoy. Y mi pan, de hoy.",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "narrador",
+      "text": "En la escuela, la puerta del salón repetía la clase de ayer.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "escuela",
+      "motif": "campana",
+      "expression": "neutral",
+      "characters": [
+        "maestra",
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "maestra",
+      "text": "Nadie entra dos veces al examen de ayer, ¿entendido?",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "",
+      "expression": "enojado",
+      "characters": [
+        "maestra",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "Yo solo quería ver si aprobaba... otra vez.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El autobús tenía una puerta que llegaba antes de salir.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "autobus",
+      "motif": "bocina",
+      "expression": "sorprendido",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "chofer",
+      "text": "Por esa puerta llegas temprano. Por esta, normalito.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "bus_interior",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Las puertas se desordenaron el día que el reloj se durmió.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "sepia",
+      "set": "cocina",
+      "motif": "reloj",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Abuela, ayer perdí la foto de mi abuelo en el mercado.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "set": "cocina",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "nico",
+        "abuela"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Entonces hoy es buen día para visitar ayer, mijo.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "cocina",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Nico y Luna cruzaron la puerta azul del mercado, con el corazón rápido.",
+      "action": "caminar",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "puerta",
+      "expression": "miedo",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta",
+      "sfx": "¡TOC!"
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Ahí está tu foto! Bajo el puesto de las flores.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡La tengo! Pero... ¿cómo volvemos a hoy?",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "pedro",
+      "text": "La puerta verde, mijo. Al cruzarla, el reloj despierta.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "pedro",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "narrador",
+      "text": "Al cruzar, el reloj de la plaza despertó de golpe.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "plaza",
+      "motif": "reloj",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "alcalde"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta",
+      "sfx": "¡ZAS!"
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Las puertas vuelven a su calle! ¡Que suene la campana!",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "plaza",
+      "motif": "campana",
+      "expression": "riendo",
+      "characters": [
+        "alcalde",
+        "rosa",
+        "pedro"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "puerta"
+    },
+    {
+      "speaker": "nico",
+      "text": "Abuela, mira. La foto volvió conmigo a hoy.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "cocina",
+      "motif": "brillo",
+      "expression": "riendo",
+      "characters": [
+        "nico",
+        "abuela"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Tu abuelo siempre encontraba el camino de regreso.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "cocina",
+      "motif": "",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "chofer",
+      "text": "Mi puerta de temprano ya no funciona. Llegaré normal, ni modo.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "autobus",
+      "motif": "bocina",
+      "expression": "riendo",
+      "characters": [
+        "chofer",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "Y yo ya no vendo el pan de ayer como pan de hoy.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Qué puerta abrirías tú: la de ayer o la de hoy?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna",
+        "abuela",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": null
+}

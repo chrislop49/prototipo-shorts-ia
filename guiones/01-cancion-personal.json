@@ -1,0 +1,414 @@
+{
+  "title": "En este pueblo cada persona tenía su propia canción",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "canción"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, cada persona tenía una canción que sonaba cuando llegaba.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "cancion",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Acabo de mudarme... ¿por qué suena música cuando entra la gente?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Porque la campana vieja nos aprendió el corazón, Nico.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "En la escuela, la maestra llegaba con tambores y trompetas.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "escuela",
+      "motif": "campana",
+      "expression": "sorprendido",
+      "characters": [
+        "maestra",
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "maestra",
+      "text": "¡Buenos días! Mi canción siempre llega antes que yo.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "maestra",
+        "nico",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "La mía es rapidísima, como de carrera de bicicletas.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "sofia",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El autobús anunciaba a don Jorge con bocina y maracas.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "autobus",
+      "motif": "bocina",
+      "expression": "sorprendido",
+      "characters": [
+        "chofer",
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "chofer",
+      "text": "¡Súbanse! Mi canción no espera ni en la parada.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "bus_interior",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "En el mercado, doña Rosa sonaba a fiesta con banderines.",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "cancion",
+      "expression": "feliz",
+      "characters": [
+        "rosa",
+        "luis",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "La tuya todavía no suena, mijo. Qué raro.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "rosa",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Entré a la escuela, al autobús, al mercado... y nada.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Atención! Mañana es el festival de las canciones del pueblo.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "cancion",
+      "expression": "feliz",
+      "characters": [
+        "alcalde",
+        "pedro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Y si mi canción nunca aparece, alcalde?",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "alcalde"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Ven a desayunar, Nico. Mañana es el festival y con pan se escucha mejor.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "cocina",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Tu abuelo tampoco sonaba al principio, ¿sabías?",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "sepia",
+      "set": "cocina",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Y cuándo empezó a sonar su canción, abuela?",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "cocina",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "abuela"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Cuando ayudó a alguien sin que nadie se lo pidiera.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "cocina",
+      "motif": "brillo",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa tarde, el viento tiró los banderines del festival.",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "golpe",
+      "expression": "miedo",
+      "characters": [
+        "nico",
+        "luna",
+        "tomas"
+      ],
+      "prop": "",
+      "book": "",
+      "sfx": "¡FIU!"
+    },
+    {
+      "speaker": "sofia",
+      "text": "¡Se vuela el letrero del festival, Nico!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "",
+      "expression": "miedo",
+      "characters": [
+        "sofia",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Yo lo agarro! ¡Toby, ayúdame con la cuerda!",
+      "action": "proteger",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "ladrido",
+      "expression": "enojado",
+      "characters": [
+        "nico",
+        "perro",
+        "mateo"
+      ],
+      "prop": "",
+      "book": "",
+      "sfx": "¡ZAS!"
+    },
+    {
+      "speaker": "narrador",
+      "text": "Y justo cuando lo salvó... sonó una canción nueva.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "cancion",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "abuela"
+      ],
+      "prop": "¡ESA ES MI CANCIÓN!",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Es la tuya, Nico! ¡Suena a aventura y a casa!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "La mía suena a discurso... pero con tambores, eso sí.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "plaza",
+      "motif": "cancion",
+      "expression": "riendo",
+      "characters": [
+        "alcalde",
+        "rosa",
+        "chofer"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Cómo sonaría tu canción cuando llegas a un lugar?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "cancion",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna",
+        "abuela",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": null
+}

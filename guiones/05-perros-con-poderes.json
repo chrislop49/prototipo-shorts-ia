@@ -1,0 +1,440 @@
+{
+  "title": "En este pueblo solo los perros tenían poderes",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "perro héroe"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo nadie tenía poderes... excepto los perros.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "ladrido",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Toby vuela! ¡Los perros aquí son los héroes!",
+      "action": "magia",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "luna",
+        "perro",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "sfx": "¡FIU!"
+    },
+    {
+      "speaker": "abuela",
+      "text": "Porque una estrella fugaz cayó en el parque de los perros.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "sepia",
+      "set": "bosque",
+      "motif": "brillo",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nico",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Y los humanos? ¿Nosotros no podemos hacer nada?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Nada, mijo. Ni abrir un frasco sin pedir ayuda.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "rosa",
+        "nico",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "En la escuela, Toby bajaba los libros del estante alto.",
+      "action": "magia",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "escuela",
+      "motif": "campana",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "maestra",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "maestra",
+      "text": "Gracias, Toby. Tú sí llegas a la repisa de arriba.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "",
+      "expression": "feliz",
+      "characters": [
+        "maestra",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El autobús se quedó sin batería y Toby lo empujó volando.",
+      "action": "rescatar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "autobus",
+      "motif": "bocina",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "chofer",
+      "text": "¡Este perro maneja mejor que yo, y sin volante!",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "bus_interior",
+      "motif": "ladrido",
+      "expression": "riendo",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "¡Y a mí me bajó la caja más alta del mercado!",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "perro",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Y rescató mi pelota del tejado más alto!",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "perro",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Los humanos intentaron tener poderes. Salió mal.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "",
+      "expression": "neutral",
+      "characters": [
+        "nico",
+        "mateo",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Yo también puedo volar! ¡Miren todos!",
+      "action": "caer",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "golpe",
+      "expression": "miedo",
+      "characters": [
+        "nico",
+        "luna",
+        "perro"
+      ],
+      "prop": "",
+      "book": "",
+      "sfx": "¡PAF!"
+    },
+    {
+      "speaker": "luna",
+      "text": "Nico... mejor deja los poderes a Toby.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Una tarde, la tormenta tiró el letrero gigante del mercado.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "set": "mercado",
+      "motif": "golpe",
+      "expression": "miedo",
+      "characters": [
+        "luis",
+        "sofia",
+        "tomas",
+        "perro"
+      ],
+      "prop": "",
+      "book": "",
+      "sfx": "¡BOOM!"
+    },
+    {
+      "speaker": "sofia",
+      "text": "¡El letrero va a caer sobre Tomás!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "set": "mercado",
+      "motif": "",
+      "expression": "miedo",
+      "characters": [
+        "sofia",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "perro",
+      "text": "¡Guau guau guau!",
+      "action": "rescatar",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "set": "mercado",
+      "motif": "ladrido",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Toby voló, lo agarró con su capa... ¡y lo bajó suavecito!",
+      "action": "rescatar",
+      "mood": "esperanza",
+      "setting": "tormenta",
+      "set": "mercado",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "tomas",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Me salvó Toby! ¡Es el mejor héroe del pueblo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "perro",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Pero esa noche, tras ayudar a todos sin un gracias, Toby se quedó sin brillo.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "interior",
+      "set": "cocina",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "perro",
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Sus poderes se acaban si nadie le da las gracias.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "interior",
+      "set": "cocina",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "luna",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Entonces mañana todo el pueblo le dice gracias, juntos.",
+      "action": "proteger",
+      "mood": "esperanza",
+      "setting": "interior",
+      "set": "cocina",
+      "motif": "",
+      "expression": "enojado",
+      "characters": [
+        "mateo",
+        "luna",
+        "perro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Gracias, Toby! Y yo arreglo el letrero caído del mercado.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "campana",
+      "expression": "riendo",
+      "characters": [
+        "alcalde",
+        "rosa",
+        "luis",
+        "perro"
+      ],
+      "prop": "¡GRACIAS, TOBY!",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Y Toby volvió a brillar sobre las casas de colores.",
+      "action": "magia",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "nico",
+        "luna",
+        "abuela"
+      ],
+      "prop": "¡GRACIAS, TOBY!",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Tu perro también es un héroe secreto?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "ladrido",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna",
+        "perro",
+        "abuela"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": null
+}

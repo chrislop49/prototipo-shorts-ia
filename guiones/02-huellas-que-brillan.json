@@ -1,0 +1,453 @@
+{
+  "title": "En este pueblo las huellas brillaban según tu emoción",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "huellas"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, tus huellas brillaban según lo que sentías.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "mateo"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Por qué el piso se llena de lucecitas cuando camino?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "luna",
+      "text": "Amarillo es alegría. Azul es tristeza. Rojo, enojo.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "feliz",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "En la escuela, nadie podía esconder un mal día.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "set": "escuela",
+      "motif": "campana",
+      "expression": "neutral",
+      "characters": [
+        "maestra",
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "maestra",
+      "text": "Tomás, tus huellas están azules. ¿Qué te pasó?",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "maestra",
+        "tomas"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "tomas",
+      "text": "Perdí mi pelota favorita en el mercado.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "set": "salon",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "En el autobús, las huellas del chofer brillaban verdes: calma.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "autobus",
+      "motif": "bocina",
+      "expression": "feliz",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "chofer",
+      "text": "Veinte años manejando y mis huellas nunca se enojan.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "bus_interior",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "chofer",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "luis",
+      "text": "Mis huellas rojas no son enojo... ¡es que no desayuné!",
+      "action": "tienda",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "brillo",
+      "expression": "enojado",
+      "characters": [
+        "luis",
+        "nico",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "Pero una mañana aparecieron huellas moradas en la calle.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "pedro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "pedro",
+      "text": "Morado es miedo, mijo. Alguien camina asustado de noche.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "set": "calle_colores",
+      "motif": "",
+      "expression": "miedo",
+      "characters": [
+        "pedro",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "nico",
+      "text": "Las huellas van del mercado... hasta la casa de la abuela.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "luna",
+      "text": "¿Y si es algo grande que viene por el pan?",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "",
+      "expression": "miedo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "luna",
+      "text": "Se desvían al parque y se juntan... caminaba despacito, con miedo.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "brillo",
+      "expression": "miedo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "Con la linterna y Toby, siguieron el rastro hasta el parque oscuro.",
+      "action": "bosque",
+      "mood": "tenso",
+      "setting": "noche",
+      "set": "bosque",
+      "motif": "ladrido",
+      "expression": "miedo",
+      "characters": [
+        "nico",
+        "luna",
+        "perro"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "perro",
+      "text": "¡Guau guau!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "noche",
+      "set": "bosque",
+      "motif": "ladrido",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "nico",
+      "text": "No es un monstruo... es el nene, se perdió buscando su casa.",
+      "action": "proteger",
+      "mood": "esperanza",
+      "setting": "noche",
+      "set": "bosque",
+      "motif": "brillo",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "nene",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "nene",
+      "text": "¡Casa! ¡Casa!",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "noche",
+      "set": "bosque",
+      "motif": "",
+      "expression": "triste",
+      "characters": [
+        "nene",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "abuela",
+      "text": "¡Mi nene! Toby me trajo corriendo. Salió por la cocina sin avisar.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "noche",
+      "set": "cocina",
+      "motif": "puerta",
+      "expression": "feliz",
+      "characters": [
+        "abuela",
+        "nene",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "Al abrazarlo, sus huellas se volvieron doradas de alivio.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "noche",
+      "set": "cocina",
+      "motif": "brillo",
+      "expression": "riendo",
+      "characters": [
+        "abuela",
+        "nene",
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "alcalde",
+      "text": "Desde hoy, farolas nuevas en cada esquina del pueblo.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "set": "plaza",
+      "motif": "",
+      "expression": "feliz",
+      "characters": [
+        "alcalde",
+        "pedro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "De regreso, Toby siguió unas huellas amarillas hasta el puesto de fruta.",
+      "action": "caminar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "ladrido",
+      "expression": "feliz",
+      "characters": [
+        "perro",
+        "tomas",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Y apareció mi pelota! Estaba bajo el puesto de fruta.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "set": "mercado",
+      "motif": "brillo",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "sofia",
+        "nico"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas",
+      "sfx": "¡ZAS!"
+    },
+    {
+      "speaker": "luis",
+      "text": "Ya desayuné y mis huellas son amarillas. ¡Era hambre!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "set": "mercado",
+      "motif": "",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿De qué color brillarían tus huellas hoy?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna",
+        "abuela",
+        "perro"
+      ],
+      "prop": "",
+      "book": "",
+      "fx": "huellas"
+    }
+  ],
+  "phrase_rule": null
+}
