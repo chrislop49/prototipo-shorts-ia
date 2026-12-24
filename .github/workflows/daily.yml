@@ -7,23 +7,78 @@ on:
         type: string
         default: "una regla rara del pueblo"
       script_file:
-        description: "Guion ya hecho en guiones/ (opcional, p. ej. guiones/07-fuente-de-la-plaza.json)"
+        description: "Guion ya hecho en guiones/ (opcional, p. ej. guiones/08-sombras-tarde.json)"
         type: string
         default: ""
       upload:
         description: "Subir a YouTube en PRIVADO (requiere secretos de YouTube)"
         type: boolean
         default: false
-  schedule:
-    # 15:00 UTC = 9:00 a. m. en CDMX. Ajusta a tu gusto.
-    - cron: "0 15 * * *"
+  # v18: la corrida diaria queda APAGADA hasta que una corrida
+  # manual completa pruebe el render en pedazos. La corrida #4
+  # (24 dic 2026) fue cancelada por GitHub tras 2 h sin artefacto.
+  # Para reactivarla, descomenta estas dos líneas:
+  # schedule:
+  #   - cron: "0 15 * * *"  # 15:00 UTC = 9:00 a. m. en CDMX
 
+# v18: el render se parte en 10 pedazos que se cocinan EN PARALELO,
+# cada uno en su propia máquina, a la misma calidad que los videos
+# locales (720x1280, 15 fps, Three.js). Nada se publica solo: la
+# subida a YouTube solo pasa si marcas upload y siempre es privada.
 jobs:
-  make-short:
+  prepare:
     runs-on: ubuntu-latest
-    # Motor Three.js (SwiftShader, sin GPU): una historia de ~110 s
-    # a 20 fps son ~2200 frames; en el runner puede tardar bastante.
-    timeout-minutes: 120
+    timeout-minutes: 20
+    outputs:
+      name: ${{ steps.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar FFmpeg y dependencias Python
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
+          pip install -r requirements.txt
+      - name: Guion + voces + plan de pedazos
+        id: plan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOPIC: ${{ inputs.topic || 'una regla rara del pueblo' }}
+          SCRIPT_FILE: ${{ inputs.script_file }}
+        run: |
+          NAME="short-$(date +%F)"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          if [ -n "$SCRIPT_FILE" ]; then
+            python src/cloud_chunks.py prepare --script-file "$SCRIPT_FILE" \
+              --tts edge --fps 15 --chunks 10 --name "$NAME"
+          else
+            python src/cloud_chunks.py prepare --provider auto \
+              --tts edge --fps 15 --chunks 10 \
+              --topic "$TOPIC" --name "$NAME"
+          fi
+      - name: Guardar plan, guion y voces para los pedazos
+        uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: |
+            output/${{ steps.plan.outputs.name }}/plan.json
+            output/${{ steps.plan.outputs.name }}/script.json
+            output/${{ steps.plan.outputs.name }}/story-threejs.json
+            output/${{ steps.plan.outputs.name }}/audio/
+          retention-days: 3
+          if-no-files-found: error
+
+  chunk:
+    needs: prepare
+    runs-on: ubuntu-latest
+    # Cada pedazo son ~160 frames; aun a 3 s/frame sin GPU son
+    # ~8 min de render. Muy por debajo del límite de GitHub.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        index: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,44 +89,66 @@ jobs:
           node-version: "22"
           cache: npm
           cache-dependency-path: threejs/package-lock.json
-      - name: Instalar FFmpeg y dependencias Python
+      - name: Instalar FFmpeg y dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
           pip install -r requirements.txt
       - name: Instalar dependencias Three.js (puppeteer + three)
         working-directory: threejs
         run: npm ci
-      # Claude (si hay llave) o Pollinations/plantilla escriben el
-      # guion, edge-tts pone las voces gratis y el robot Three.js
-      # anima. Sin llave de Claude igual sale video. Nada se publica
-      # solo: la subida a YouTube solo pasa si marcas upload y
-      # siempre es privada, para que Christian revise y publique él.
-      - name: Generar Short 3D con el robot
+      - name: Descargar el plan
+        uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: output/${{ needs.prepare.outputs.name }}
+      - name: Renderizar mi pedazo
+        run: |
+          python src/cloud_chunks.py chunk \
+            --name "${{ needs.prepare.outputs.name }}" \
+            --index ${{ matrix.index }}
+      - name: Guardar mi pedazo
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.index }}
+          path: output/${{ needs.prepare.outputs.name }}/chunk-*.mp4
+          retention-days: 3
+          if-no-files-found: error
+
+  assemble:
+    needs: [prepare, chunk]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar FFmpeg y dependencias Python
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
+          pip install -r requirements.txt
+      - name: Descargar plan y pedazos
+        uses: actions/download-artifact@v4
+        with:
+          pattern: "{plan,chunk-*}"
+          merge-multiple: true
+          path: output/${{ needs.prepare.outputs.name }}
+      - name: Unir pedazos y mezclar voces + música
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          TOPIC: ${{ inputs.topic || 'una regla rara del pueblo' }}
-          SCRIPT_FILE: ${{ inputs.script_file }}
           UPLOAD: ${{ inputs.upload && '--upload' || '' }}
         run: |
-          if [ -n "$SCRIPT_FILE" ]; then
-            python src/robot3d.py --script-file "$SCRIPT_FILE" \
-              --tts edge --engine threejs --fps 20 --workers 2 \
-              --name "short-$(date +%F)" $UPLOAD
-          else
-            python src/robot3d.py --provider auto --tts edge \
-              --engine threejs --fps 20 --workers 2 \
-              --topic "$TOPIC" --name "short-$(date +%F)" $UPLOAD
-          fi
+          python src/cloud_chunks.py assemble \
+            --name "${{ needs.prepare.outputs.name }}" $UPLOAD
       - name: Guardar el video como artefacto descargable
         uses: actions/upload-artifact@v4
         with:
           name: short-3d
           path: |
-            output/**/*.mp4
-            output/**/metadata.json
-            output/**/script.json
+            output/${{ needs.prepare.outputs.name }}/${{ needs.prepare.outputs.name }}.mp4
+            output/${{ needs.prepare.outputs.name }}/metadata.json
+            output/${{ needs.prepare.outputs.name }}/script.json
           retention-days: 14
           if-no-files-found: error
