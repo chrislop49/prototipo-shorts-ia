@@ -81,3 +81,61 @@ def test_new_scripts_validate_and_no_phrase_rule():
         assert len(script["scenes"]) >= 22
         assert not script["phrase_rule"]
         assert "?" in script["scenes"][-1]["text"]
+
+
+# --- v19: 5 corridas diarias para El Pueblo Raro ---
+from cloud_chunks import (  # noqa: E402
+    ROTATION_FILES, SLOTS, pick_rotation, scheduled_name,
+    slot_for_cron, youtube_secrets_present)
+
+
+def test_v19_cinco_horarios_cdmx_en_utc():
+    assert SLOTS == (
+        ("0 13 * * *", 7), ("0 16 * * *", 10), ("0 19 * * *", 13),
+        ("0 22 * * *", 16), ("0 1 * * *", 19))
+    assert [slot_for_cron(cron) for cron, _ in SLOTS] == [0, 1, 2, 3, 4]
+
+
+def test_v19_rotacion_no_repite_en_el_dia():
+    assert len(ROTATION_FILES) == 10
+    assert all((ROOT / f).exists() for f in ROTATION_FILES)
+    for day in (datetime.date(2026, 12, 25), datetime.date(2027, 1, 1),
+                datetime.date(2027, 6, 24)):
+        picks = [pick_rotation(day, slot) for slot in range(5)]
+        assert len(set(picks)) == 5
+        # Determinista: misma fecha + hora = misma historia.
+        assert picks == [pick_rotation(day, slot) for slot in range(5)]
+
+
+def test_v19_nombre_unico_por_corrida():
+    day = datetime.date(2026, 12, 25)
+    names = [scheduled_name(day, slot) for slot in range(5)]
+    assert names == [
+        "short-2026-12-25-0700", "short-2026-12-25-1000",
+        "short-2026-12-25-1300", "short-2026-12-25-1600",
+        "short-2026-12-25-1900"]
+    assert len(set(names)) == 5
+
+
+def test_v19_secretos_youtube_opcionales():
+    assert not youtube_secrets_present({})
+    assert not youtube_secrets_present({"YOUTUBE_CLIENT_ID": "x"})
+    assert youtube_secrets_present({
+        "YOUTUBE_CLIENT_ID": "x", "YOUTUBE_CLIENT_SECRET": "y",
+        "YOUTUBE_REFRESH_TOKEN": "z"})
+
+
+def test_v19_workflow_programado_privado():
+    workflow = (ROOT / ".github" / "workflows" / "daily.yml").read_text(
+        encoding="utf-8")
+    for cron, _hour in SLOTS:
+        assert f'cron: "{cron}"' in workflow
+    assert "El Pueblo Raro" in workflow
+    assert "--scheduled-cron" in workflow
+    assert "github.event_name == 'schedule'" in workflow
+    assert "short-3d-${{ needs.prepare.outputs.name }}" in workflow
+    # La privacidad private fija vive en cloud_chunks.assemble.
+    chunks = (ROOT / "src" / "cloud_chunks.py").read_text(
+        encoding="utf-8")
+    assert 'os.environ["YOUTUBE_PRIVACY"] = "private"' in chunks
+    assert "sin-secretos" in chunks
