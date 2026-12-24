@@ -588,3 +588,43 @@ el refresh token caduca a los **7 días** y las subidas empiezan a
 fallar (los videos siguen quedando como artefacto). Para que corra solo
 de verdad hay que publicar la app en la pantalla de consentimiento;
 Google puede pedir verificación por el alcance de subida.
+
+## v21 viral: metadatos y redes sociales
+
+Cada video sale con **título gancho** («¿Y si tu sombra llegara 5
+minutos tarde? 😱»), descripción con primera línea gancho, pregunta a
+comentarios y hashtags (`#ElPuebloRaro #HistoriasAnimadas #Shorts
+#fyp #parati #animacion3d #historiascortas`), tags de búsqueda y un
+**pack de publicación** junto al video en el artefacto:
+`captions.json`, `caption-youtube.txt`, `caption-instagram.txt` y
+`caption-tiktok.txt` (hashtags distintos por plataforma). El código
+vive en `src/viral.py`; los 10 guiones ya traen `hook_title` y
+`captions`, y la generación nueva los arma sola.
+
+### Qué falta para automatizar cada red
+
+- **YouTube Shorts:** ya automatizado (privado, Christian publica).
+  Falta publicar la app OAuth para que el refresh token no caduque a
+  los 7 días en modo Testing.
+- **Instagram Reels:** falta crear la cuenta **@elpuebloraro** (o el
+  handle libre más cercano) como cuenta profesional/creador vinculada
+  a una página de Facebook, crear una app en Meta for Developers con
+  el permiso `instagram_content_publish`, pasar la revisión de la app
+  de Meta y guardar el token de larga duración como secreto
+  `INSTAGRAM_ACCESS_TOKEN` (+ `INSTAGRAM_USER_ID`). La API publica
+  Reels desde una URL pública del video, así que hace falta hospedar
+  el `.mp4` en un enlace público temporal. Mientras tanto: descargar
+  el artefacto y subir a mano pegando `caption-instagram.txt`.
+- **TikTok:** falta crear la cuenta **@elpuebloraro**, registrar una
+  app en TikTok for Developers con el producto Content Posting API
+  (alcance `video.publish`), pasar la auditoría de TikTok (sin
+  auditoría solo publica en privado/borrador para la propia cuenta) y
+  guardar `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` y el refresh
+  token como secretos. Mientras tanto: subir a mano pegando
+  `caption-tiktok.txt`.
+- **Otras redes (opcional):** Facebook Reels sale casi gratis de la
+  misma app de Meta que Instagram; X/Twitter no vale la pena para
+  video vertical sin pagar API.
+
+Regla de la casa: nada se publica solo en ninguna red; todo nace en
+privado/borrador y Christian aprueba antes de hacerlo público.
