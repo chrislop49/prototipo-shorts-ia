@@ -6,6 +6,10 @@ on:
         description: "Tema o regla rara del pueblo (vacío = el robot inventa)"
         type: string
         default: "una regla rara del pueblo"
+      script_file:
+        description: "Guion ya hecho en guiones/ (opcional, p. ej. guiones/07-fuente-de-la-plaza.json)"
+        type: string
+        default: ""
       upload:
         description: "Subir a YouTube en PRIVADO (requiere secretos de YouTube)"
         type: boolean
@@ -17,23 +21,31 @@ on:
 jobs:
   make-short:
     runs-on: ubuntu-latest
-    # Render 3D de ~60 s a 30 fps: local con CPU limitada tarda
-    # ~10 min; en el runner puede variar, dejamos margen amplio.
-    timeout-minutes: 45
+    # Motor Three.js (SwiftShader, sin GPU): una historia de ~110 s
+    # a 20 fps son ~2200 frames; en el runner puede tardar bastante.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Instalar FFmpeg y dependencias
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: threejs/package-lock.json
+      - name: Instalar FFmpeg y dependencias Python
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu
           pip install -r requirements.txt
-      # v8: Claude (si hay llave) o Pollinations/plantilla escriben el
-      # guion, edge-tts pone las voces gratis y el robot 3D anima.
-      # Sin llave de Claude igual sale video. Nada se publica solo:
-      # la subida a YouTube solo pasa si marcas upload y siempre es
-      # privada, para que Christian revise y publique él.
+      - name: Instalar dependencias Three.js (puppeteer + three)
+        working-directory: threejs
+        run: npm ci
+      # Claude (si hay llave) o Pollinations/plantilla escriben el
+      # guion, edge-tts pone las voces gratis y el robot Three.js
+      # anima. Sin llave de Claude igual sale video. Nada se publica
+      # solo: la subida a YouTube solo pasa si marcas upload y
+      # siempre es privada, para que Christian revise y publique él.
       - name: Generar Short 3D con el robot
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -41,14 +53,25 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           TOPIC: ${{ inputs.topic || 'una regla rara del pueblo' }}
+          SCRIPT_FILE: ${{ inputs.script_file }}
           UPLOAD: ${{ inputs.upload && '--upload' || '' }}
         run: |
-          python src/robot3d.py --provider auto --tts edge \
-            --topic "$TOPIC" --name "short-$(date +%F)" $UPLOAD
-      - name: Guardar el video como artefacto
+          if [ -n "$SCRIPT_FILE" ]; then
+            python src/robot3d.py --script-file "$SCRIPT_FILE" \
+              --tts edge --engine threejs --fps 20 --workers 2 \
+              --name "short-$(date +%F)" $UPLOAD
+          else
+            python src/robot3d.py --provider auto --tts edge \
+              --engine threejs --fps 20 --workers 2 \
+              --topic "$TOPIC" --name "short-$(date +%F)" $UPLOAD
+          fi
+      - name: Guardar el video como artefacto descargable
         uses: actions/upload-artifact@v4
         with:
           name: short-3d
-          path: output/
+          path: |
+            output/**/*.mp4
+            output/**/metadata.json
+            output/**/script.json
           retention-days: 14
           if-no-files-found: error
