@@ -492,3 +492,15 @@ Las plantillas de respaldo (`script_template`) ya no son copias
 pegadas en el código: se cargan de `guiones/*.json`, una sola
 fuente de verdad. Nada se publica solo: la subida a YouTube sigue
 siendo privada y solo con `--upload` explícito.
+
+## v18: render en pedazos paralelos en GitHub
+
+La corrida #4 (24 dic 2026) fue cancelada por GitHub tras 2 h: un solo
+job renderizando Three.js sin GPU (y con 2 workers de Chrome peleando
+la CPU) no cabe. La v18 parte el video en 10 pedazos de frames que se
+cocinan en paralelo, cada uno en su propia máquina, a la misma calidad
+que los videos locales (720x1280, 15 fps). `src/cloud_chunks.py` hace
+`prepare` (guion + voces + plan), `chunk` (un pedazo, 1 worker) y
+`assemble` (une y mezcla voces + música). La corrida diaria queda
+apagada hasta que una corrida manual completa lo pruebe; se reactiva
+descomentando el `schedule` en `.github/workflows/daily.yml`.
