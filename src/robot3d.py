@@ -825,7 +825,8 @@ _TEMPLATE_FILES = (
     "07-fuente-de-la-plaza.json", "06-abuela-pistas-secretas.json",
     "01-cancion-personal.json", "02-huellas-que-brillan.json",
     "03-puertas-a-ayer.json", "04-gravedad-jueves.json",
-    "05-perros-con-poderes.json",
+    "05-perros-con-poderes.json", "08-sombras-tarde.json",
+    "09-espejos-de-ayer.json", "10-arboles-que-caminan.json",
 )
 
 
