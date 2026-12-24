@@ -1,4 +1,4 @@
-name: Short diario (privado)
+name: El Pueblo Raro · 5 shorts diarios (privados)
 on:
   workflow_dispatch:
     inputs:
@@ -11,20 +11,27 @@ on:
         type: string
         default: ""
       upload:
-        description: "Subir a YouTube en PRIVADO (requiere secretos de YouTube)"
+        description: "Subir a El Pueblo Raro en PRIVADO si existen los secretos YOUTUBE_*"
         type: boolean
         default: false
-  # v18: la corrida diaria queda APAGADA hasta que una corrida
-  # manual completa pruebe el render en pedazos. La corrida #4
-  # (24 dic 2026) fue cancelada por GitHub tras 2 h sin artefacto.
-  # Para reactivarla, descomenta estas dos líneas:
-  # schedule:
-  #   - cron: "0 15 * * *"  # 15:00 UTC = 9:00 a. m. en CDMX
+  # v19: 5 corridas diarias. GitHub programa en UTC y CDMX es UTC-6
+  # todo el año (México ya no usa horario de verano):
+  schedule:
+    - cron: "0 13 * * *"  # 13:00 UTC = 07:00 CDMX
+    - cron: "0 16 * * *"  # 16:00 UTC = 10:00 CDMX
+    - cron: "0 19 * * *"  # 19:00 UTC = 13:00 CDMX
+    - cron: "0 22 * * *"  # 22:00 UTC = 16:00 CDMX
+    - cron: "0 1 * * *"   # 01:00 UTC = 19:00 CDMX del día anterior
 
-# v18: el render se parte en 10 pedazos que se cocinan EN PARALELO,
-# cada uno en su propia máquina, a la misma calidad que los videos
-# locales (720x1280, 15 fps, Three.js). Nada se publica solo: la
-# subida a YouTube solo pasa si marcas upload y siempre es privada.
+# v18/v19: el render se parte en 10 pedazos que se cocinan EN
+# PARALELO, cada uno en su propia máquina, a la misma calidad que
+# los videos locales (720x1280, 15 fps, Three.js). Nada se publica
+# solo: las corridas programadas intentan subir a El Pueblo Raro
+# SIEMPRE en privado y solo si existen los secretos YOUTUBE_*; si
+# faltan, dejan el artefacto privado en GitHub y no fallan.
+concurrency:
+  group: el-pueblo-raro-${{ github.event.schedule || github.run_id }}
+  cancel-in-progress: false
 jobs:
   prepare:
     runs-on: ubuntu-latest
@@ -44,15 +51,24 @@ jobs:
         id: plan
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULED_CRON: ${{ github.event.schedule }}
           TOPIC: ${{ inputs.topic || 'una regla rara del pueblo' }}
           SCRIPT_FILE: ${{ inputs.script_file }}
         run: |
-          NAME="short-$(date +%F)"
-          echo "name=$NAME" >> "$GITHUB_OUTPUT"
-          if [ -n "$SCRIPT_FILE" ]; then
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            # cloud_chunks elige historia (sin repetir en el día) y
+            # nombre único fecha+hora CDMX; también escribe el
+            # output `name` para los demás jobs.
+            python src/cloud_chunks.py prepare \
+              --scheduled-cron "$SCHEDULED_CRON" \
+              --tts edge --fps 15 --chunks 10
+          elif [ -n "$SCRIPT_FILE" ]; then
+            NAME="short-manual-$(date -u +%F-%H%M%S)"
             python src/cloud_chunks.py prepare --script-file "$SCRIPT_FILE" \
               --tts edge --fps 15 --chunks 10 --name "$NAME"
           else
+            NAME="short-manual-$(date -u +%F-%H%M%S)"
             python src/cloud_chunks.py prepare --provider auto \
               --tts edge --fps 15 --chunks 10 \
               --topic "$TOPIC" --name "$NAME"
@@ -60,7 +76,7 @@ jobs:
       - name: Guardar plan, guion y voces para los pedazos
         uses: actions/upload-artifact@v4
         with:
-          name: plan
+          name: plan-${{ steps.plan.outputs.name }}
           path: |
             output/${{ steps.plan.outputs.name }}/plan.json
             output/${{ steps.plan.outputs.name }}/script.json
@@ -99,7 +115,7 @@ jobs:
       - name: Descargar el plan
         uses: actions/download-artifact@v4
         with:
-          name: plan
+          name: plan-${{ needs.prepare.outputs.name }}
           path: output/${{ needs.prepare.outputs.name }}
       - name: Renderizar mi pedazo
         run: |
@@ -109,7 +125,7 @@ jobs:
       - name: Guardar mi pedazo
         uses: actions/upload-artifact@v4
         with:
-          name: chunk-${{ matrix.index }}
+          name: chunk-${{ needs.prepare.outputs.name }}-${{ matrix.index }}
           path: output/${{ needs.prepare.outputs.name }}/chunk-*.mp4
           retention-days: 3
           if-no-files-found: error
@@ -130,22 +146,25 @@ jobs:
       - name: Descargar plan y pedazos
         uses: actions/download-artifact@v4
         with:
-          pattern: "{plan,chunk-*}"
+          pattern: "{plan-${{ needs.prepare.outputs.name }},chunk-${{ needs.prepare.outputs.name }}-*}"
           merge-multiple: true
           path: output/${{ needs.prepare.outputs.name }}
-      - name: Unir pedazos y mezclar voces + música
+      - name: Unir pedazos, mezclar audio y subir en privado si hay secretos
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          UPLOAD: ${{ inputs.upload && '--upload' || '' }}
+          # Programadas: siempre intentan subir en privado (si
+          # faltan secretos, cloud_chunks avisa y no falla).
+          # Manuales: solo si Christian marca upload.
+          UPLOAD: ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
         run: |
           python src/cloud_chunks.py assemble \
             --name "${{ needs.prepare.outputs.name }}" $UPLOAD
-      - name: Guardar el video como artefacto descargable
+      - name: Guardar el video como artefacto privado descargable
         uses: actions/upload-artifact@v4
         with:
-          name: short-3d
+          name: short-3d-${{ needs.prepare.outputs.name }}
           path: |
             output/${{ needs.prepare.outputs.name }}/${{ needs.prepare.outputs.name }}.mp4
             output/${{ needs.prepare.outputs.name }}/metadata.json
