@@ -564,7 +564,7 @@ def test_v15_fuente_voces_y_paef():
     assert script["part"] == 0  # reel normal, sin Parte 1
     speakers = {sc["speaker"] for sc in script["scenes"]}
     assert {"fuente", "panadero", "abuela", "maestra", "alcalde",
-            "tomas", "luna"} <= speakers
+            "chris", "luna"} <= speakers  # v20: Chris es el main
     assert all(sc["set"] == "plaza_fuente" for sc in script["scenes"])
     assert {sc["fx"] for sc in script["scenes"]} >= {
         "moneda", "corazon", "seca", "lluvia", "arcoiris", "paraguas"}
@@ -594,7 +594,7 @@ def test_v17_fuente_cadena_causa_efecto():
     """Christian: la historia de la fuente era incoherente. Cadena
     cerrada: regla -> ejemplos que cierran -> alcalde grita ->
     deseo dormido -> fuente pierde agua + reloj en casi las cinco
-    -> Tomás y Luna coinciden -> confiesan -> fuente despierta."""
+    -> Chris y Luna coinciden -> confiesan -> fuente despierta."""
     import json as _json
     from pathlib import Path as _Path
     from robot3d import Story, build_threejs_story
@@ -632,16 +632,16 @@ def test_v17_fuente_cadena_causa_efecto():
     # de la voz (lanzar -> girar -> salpicar -> cara en primer plano)
     coin = [s for s in scenes if s["fx"] == "moneda"]
     assert [s["speaker"] for s in coin] == [
-        "panadero", "abuela", "alcalde", "tomas", "luna"]
+        "panadero", "abuela", "alcalde", "chris", "luna"]
     assert all(s.get("voice_lead", 0) >= 1.5 for s in coin)
     # en secreto de verdad: solos, sin decir el nombre del otro;
     # el alcalde, en cambio, grita frente a todos
     for s in coin:
-        if s["speaker"] in ("panadero", "abuela", "tomas", "luna"):
+        if s["speaker"] in ("panadero", "abuela", "chris", "luna"):
             assert s["characters"] == [s["speaker"]]
     assert len(coin[2]["characters"]) >= 4
     assert "Luna" not in coin[3]["text"]
-    assert "Tomás" not in coin[4]["text"]
+    assert "Chris" not in coin[4]["text"]
     # sequía gradual por el deseo roto y reloj casi cinco -> cinco
     story = Story(script, [3.0] * len(scenes))
     three = build_threejs_story(story)
@@ -701,3 +701,27 @@ def test_v17_guiones_rotacion_coherentes_y_con_fx():
         (root / "07-fuente-de-la-plaza.json").read_text(encoding="utf-8"))
     clocks = [s["clock"] for s in fuente["scenes"] if "clock" in s]
     assert clocks == sorted(clocks) and clocks[0] > 4.0
+
+
+def test_v20_chris_main_en_todas_las_historias():
+    """Christian 24 dic 2026: personaje MAIN suyo en todas las
+    historias. Pelo CAFE (no oscuro), lentes grandes, chamarra de
+    mezclilla, playera gris, pantalon negro roto holgado, guitarra;
+    sin orejas de perro."""
+    from robot3d import (CHARACTERS, DISPLAY, EDGE_VOICES, LOCAL_VOICES,
+                         TEMPLATE_STORIES, cast, script_prompt)
+    assert CHARACTERS[0] == "chris" and DISPLAY["chris"] == "Chris"
+    assert "chris" in EDGE_VOICES and "chris" in LOCAL_VOICES
+    assert cast()["chris"].hair == (107, 68, 35)  # cafe
+    assert cast()["chris"].pants == (23, 24, 28)  # negro
+    assert "chris (PROTAGONISTA FIJO" in script_prompt("una regla rara")
+    for story in TEMPLATE_STORIES:
+        speakers = [sc["speaker"] for sc in story["scenes"]]
+        assert "chris" in speakers, story["title"]
+    engine = (ROOT / "threejs" / "engine.js").read_text(encoding="utf-8")
+    assert "hair: 0x6b4423" in engine  # pelo cafe en Three.js
+    assert "guitar: 1" in engine and "ripped: 1" in engine
+    assert "baggy: 1" in engine and "jacket: 0xa8c4d4" in engine
+    # diseno final: SIN barba, mandibula en V, guitarra negra
+    assert "sharpJaw: 1" in engine and "beardMain" not in engine
+    assert "0x1c1c22" in engine
