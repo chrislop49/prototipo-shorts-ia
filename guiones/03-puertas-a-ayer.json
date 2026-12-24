@@ -18,7 +18,7 @@
       "motif": "puerta",
       "expression": "sorprendido",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "prop": "",
@@ -26,7 +26,7 @@
       "fx": "puerta"
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "Entré a la tienda... y salí en el festival de ayer.",
       "action": "hablar",
       "mood": "neutro",
@@ -35,7 +35,7 @@
       "motif": "puerta",
       "expression": "sorprendido",
       "characters": [
-        "nico",
+        "chris",
         "luis"
       ],
       "prop": "",
@@ -53,7 +53,7 @@
       "expression": "riendo",
       "characters": [
         "luis",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": "",
@@ -119,7 +119,7 @@
       "expression": "sorprendido",
       "characters": [
         "chofer",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -135,7 +135,7 @@
       "expression": "feliz",
       "characters": [
         "chofer",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -151,13 +151,13 @@
       "expression": "feliz",
       "characters": [
         "abuela",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "Abuela, ayer perdí la foto de mi abuelo en el mercado.",
       "action": "hablar",
       "mood": "triste",
@@ -166,7 +166,7 @@
       "motif": "",
       "expression": "triste",
       "characters": [
-        "nico",
+        "chris",
         "abuela"
       ],
       "prop": "",
@@ -183,14 +183,14 @@
       "expression": "feliz",
       "characters": [
         "abuela",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
     },
     {
       "speaker": "narrador",
-      "text": "Nico y Luna cruzaron la puerta azul del mercado, con el corazón rápido.",
+      "text": "Chris y Luna cruzaron la puerta azul del mercado, con el corazón rápido.",
       "action": "caminar",
       "mood": "tenso",
       "setting": "dia",
@@ -198,7 +198,7 @@
       "motif": "puerta",
       "expression": "miedo",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "prop": "",
@@ -217,13 +217,13 @@
       "expression": "sorprendido",
       "characters": [
         "luna",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "¡La tengo! Pero... ¿cómo volvemos a hoy?",
       "action": "hablar",
       "mood": "tenso",
@@ -232,7 +232,7 @@
       "motif": "",
       "expression": "preguntando",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "prop": "",
@@ -250,7 +250,7 @@
       "expression": "feliz",
       "characters": [
         "pedro",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": "",
@@ -266,7 +266,7 @@
       "motif": "reloj",
       "expression": "sorprendido",
       "characters": [
-        "nico",
+        "chris",
         "luna",
         "alcalde"
       ],
@@ -294,7 +294,7 @@
       "fx": "puerta"
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "Abuela, mira. La foto volvió conmigo a hoy.",
       "action": "saludar",
       "mood": "alegre",
@@ -303,7 +303,7 @@
       "motif": "brillo",
       "expression": "riendo",
       "characters": [
-        "nico",
+        "chris",
         "abuela"
       ],
       "prop": "",
@@ -320,7 +320,7 @@
       "expression": "feliz",
       "characters": [
         "abuela",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -367,7 +367,7 @@
       "motif": "puerta",
       "expression": "feliz",
       "characters": [
-        "nico",
+        "chris",
         "luna",
         "abuela",
         "perro"

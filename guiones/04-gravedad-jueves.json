@@ -20,7 +20,7 @@
       "characters": [
         "nico",
         "luna",
-        "mateo"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -199,7 +199,7 @@
       "characters": [
         "nene",
         "rosa",
-        "mateo"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -231,14 +231,14 @@
       "expression": "miedo",
       "characters": [
         "rosa",
-        "mateo",
+        "chris",
         "nico"
       ],
       "prop": "",
       "book": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "¡Yo salto! ¡Casi lo alcanzo... casi!",
       "action": "proteger",
       "mood": "tenso",
@@ -247,7 +247,7 @@
       "motif": "",
       "expression": "enojado",
       "characters": [
-        "mateo",
+        "chris",
         "nene",
         "luna"
       ],
@@ -256,7 +256,7 @@
     },
     {
       "speaker": "narrador",
-      "text": "Mateo saltó tan alto que también se quedó flotando.",
+      "text": "Chris saltó tan alto que también se quedó flotando.",
       "action": "magia",
       "mood": "tenso",
       "setting": "atardecer",
@@ -264,7 +264,7 @@
       "motif": "brillo",
       "expression": "sorprendido",
       "characters": [
-        "mateo",
+        "chris",
         "nene",
         "perro"
       ],
@@ -282,7 +282,7 @@
       "expression": "sorprendido",
       "characters": [
         "perro",
-        "mateo",
+        "chris",
         "nene"
       ],
       "prop": "",
@@ -299,7 +299,7 @@
       "expression": "sorprendido",
       "characters": [
         "perro",
-        "mateo",
+        "chris",
         "nene",
         "rosa"
       ],
@@ -308,7 +308,7 @@
     },
     {
       "speaker": "rosa",
-      "text": "¡Gracias, Toby! ¡Y gracias, Mateo, por intentarlo!",
+      "text": "¡Gracias, Toby! ¡Y gracias, Chris, por intentarlo!",
       "action": "celebrar",
       "mood": "alegre",
       "setting": "atardecer",
@@ -317,7 +317,7 @@
       "expression": "riendo",
       "characters": [
         "rosa",
-        "mateo",
+        "chris",
         "nene",
         "perro"
       ],
@@ -352,7 +352,7 @@
       "expression": "riendo",
       "characters": [
         "luis",
-        "mateo",
+        "chris",
         "rosa"
       ],
       "prop": "",
@@ -370,7 +370,7 @@
       "characters": [
         "nico",
         "luna",
-        "mateo",
+        "chris",
         "perro"
       ],
       "prop": "",

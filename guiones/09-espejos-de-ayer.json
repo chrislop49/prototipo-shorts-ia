@@ -18,7 +18,7 @@
       "mood": "neutro",
       "setting": "dia",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -37,7 +37,7 @@
       "mood": "neutro",
       "setting": "interior",
       "characters": [
-        "mateo"
+        "chris"
       ],
       "expression": "neutral",
       "set": "interior",
@@ -56,7 +56,7 @@
       "setting": "interior",
       "characters": [
         "luna",
-        "mateo"
+        "chris"
       ],
       "expression": "riendo",
       "set": "interior",
@@ -68,13 +68,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Yo tengo un problema peor: escondí el regalo de mamá.",
       "action": "hablar",
       "mood": "tenso",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "triste",
@@ -87,13 +87,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Lo escondí tan bien que ni yo sé dónde está.",
       "action": "proteger",
       "mood": "triste",
       "setting": "interior",
       "characters": [
-        "mateo"
+        "chris"
       ],
       "expression": "triste",
       "set": "cocina",
@@ -112,7 +112,7 @@
       "setting": "interior",
       "characters": [
         "luna",
-        "mateo"
+        "chris"
       ],
       "expression": "preguntando",
       "set": "cocina",
@@ -124,13 +124,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Ayer, como a esta hora. Antes de la comida.",
       "action": "hablar",
       "mood": "neutro",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "neutral",
@@ -150,7 +150,7 @@
       "setting": "interior",
       "characters": [
         "luna",
-        "mateo"
+        "chris"
       ],
       "expression": "feliz",
       "set": "interior",
@@ -168,7 +168,7 @@
       "mood": "alegre",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "feliz",
@@ -182,12 +182,12 @@
     },
     {
       "speaker": "narrador",
-      "text": "Y ahí estaba el Mateo de ayer, de puntitas.",
+      "text": "Y ahí estaba el Chris de ayer, de puntitas.",
       "action": "llegar",
       "mood": "esperanza",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -200,13 +200,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "¡Lo metí en la caja de los zapatos viejos!",
       "action": "senalar",
       "mood": "alegre",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "feliz",
@@ -226,7 +226,7 @@
       "setting": "interior",
       "characters": [
         "luna",
-        "mateo"
+        "chris"
       ],
       "expression": "sorprendido",
       "set": "interior",
@@ -274,13 +274,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Ayer comimos en la calle y no la invitamos.",
       "action": "hablar",
       "mood": "triste",
       "setting": "interior",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "triste",
@@ -294,13 +294,13 @@
     },
     {
       "speaker": "luna",
-      "text": "El espejo no solo guardó tu regalo, Mateo.",
+      "text": "El espejo no solo guardó tu regalo, Chris.",
       "action": "hablar",
       "mood": "esperanza",
       "setting": "interior",
       "characters": [
         "luna",
-        "mateo"
+        "chris"
       ],
       "expression": "neutral",
       "set": "interior",
@@ -312,13 +312,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Guardó lo que no vimos.",
       "action": "hablar",
       "mood": "triste",
       "setting": "interior",
       "characters": [
-        "mateo"
+        "chris"
       ],
       "expression": "triste",
       "set": "interior",
@@ -331,12 +331,12 @@
     },
     {
       "speaker": "narrador",
-      "text": "Mateo sacó el regalo de la caja de zapatos.",
+      "text": "Chris sacó el regalo de la caja de zapatos.",
       "action": "llegar",
       "mood": "esperanza",
       "setting": "interior",
       "characters": [
-        "mateo"
+        "chris"
       ],
       "expression": "feliz",
       "set": "interior",
@@ -348,13 +348,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Pero primero, abuela: hoy tu sopa es el plato principal.",
       "action": "llegar",
       "mood": "alegre",
       "setting": "dia",
       "characters": [
-        "mateo",
+        "chris",
         "abuela"
       ],
       "expression": "feliz",
@@ -374,7 +374,7 @@
       "setting": "dia",
       "characters": [
         "abuela",
-        "mateo",
+        "chris",
         "luna",
         "rosa"
       ],
@@ -414,7 +414,7 @@
       "setting": "atardecer",
       "characters": [
         "abuela",
-        "mateo",
+        "chris",
         "luna",
         "rosa"
       ],
@@ -435,7 +435,7 @@
       "setting": "atardecer",
       "characters": [
         "abuela",
-        "mateo"
+        "chris"
       ],
       "expression": "riendo",
       "set": "cocina",
@@ -447,13 +447,13 @@
       "book_title": ""
     },
     {
-      "speaker": "mateo",
+      "speaker": "chris",
       "text": "Que así se vea siempre el ayer.",
       "action": "atardecer",
       "mood": "esperanza",
       "setting": "atardecer",
       "characters": [
-        "mateo",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -473,7 +473,7 @@
       "mood": "esperanza",
       "setting": "atardecer",
       "characters": [
-        "mateo",
+        "chris",
         "luna"
       ],
       "expression": "feliz",

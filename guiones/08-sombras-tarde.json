@@ -20,7 +20,7 @@
       "characters": [
         "mateo",
         "luna",
-        "nico"
+        "chris"
       ],
       "expression": "sorprendido",
       "set": "calle_colores",
@@ -129,13 +129,13 @@
     },
     {
       "speaker": "panadero",
-      "text": "Y el único cerca era Nico, con su pelota.",
+      "text": "Y el único cerca era Chris, con su pelota.",
       "action": "senalar",
       "mood": "tenso",
       "setting": "dia",
       "characters": [
         "panadero",
-        "nico"
+        "chris"
       ],
       "expression": "enojado",
       "set": "mercado",
@@ -147,13 +147,13 @@
       "book_title": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "Yo no fui. Mi pelota ni siquiera es de vidrio.",
       "action": "proteger",
       "mood": "triste",
       "setting": "dia",
       "characters": [
-        "nico",
+        "chris",
         "panadero"
       ],
       "expression": "triste",
@@ -173,7 +173,7 @@
       "setting": "dia",
       "characters": [
         "alcalde",
-        "nico",
+        "chris",
         "panadero"
       ],
       "expression": "enojado",
@@ -187,13 +187,13 @@
     },
     {
       "speaker": "luna",
-      "text": "Esperen. Todavía no llega la sombra de Nico.",
+      "text": "Esperen. Todavía no llega la sombra de Chris.",
       "action": "senalar",
       "mood": "tenso",
       "setting": "dia",
       "characters": [
         "luna",
-        "nico",
+        "chris",
         "alcalde"
       ],
       "expression": "preguntando",
@@ -233,7 +233,7 @@
       "characters": [
         "mateo",
         "luna",
-        "nico",
+        "chris",
         "panadero",
         "alcalde"
       ],
@@ -248,12 +248,12 @@
     },
     {
       "speaker": "narrador",
-      "text": "Y la sombra de Nico llegó... sentada en un pupitre.",
+      "text": "Y la sombra de Chris llegó... sentada en un pupitre.",
       "action": "llegar",
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -267,13 +267,13 @@
     },
     {
       "speaker": "maestra",
-      "text": "Nico estaba en mi clase, copiando la tarea.",
+      "text": "Chris estaba en mi clase, copiando la tarea.",
       "action": "hablar",
       "mood": "neutro",
       "setting": "dia",
       "characters": [
         "maestra",
-        "nico"
+        "chris"
       ],
       "expression": "neutral",
       "set": "salon",
@@ -285,13 +285,13 @@
       "book_title": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "¿Ven? Yo no rompí nada.",
       "action": "celebrar",
       "mood": "alegre",
       "setting": "dia",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "expression": "feliz",
@@ -400,13 +400,13 @@
     },
     {
       "speaker": "panadero",
-      "text": "Perdón, Nico. Acusé antes de que llegara tu sombra.",
+      "text": "Perdón, Chris. Acusé antes de que llegara tu sombra.",
       "action": "despedida",
       "mood": "triste",
       "setting": "atardecer",
       "characters": [
         "panadero",
-        "nico"
+        "chris"
       ],
       "expression": "triste",
       "set": "mercado",
@@ -425,7 +425,7 @@
       "setting": "atardecer",
       "characters": [
         "alcalde",
-        "nico",
+        "chris",
         "luna",
         "mateo"
       ],
@@ -466,7 +466,7 @@
       "characters": [
         "mateo",
         "luna",
-        "nico"
+        "chris"
       ],
       "expression": "feliz",
       "set": "calle_colores",
@@ -486,7 +486,7 @@
       "characters": [
         "mateo",
         "luna",
-        "nico"
+        "chris"
       ],
       "expression": "feliz",
       "set": "calle_colores",

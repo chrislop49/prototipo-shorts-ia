@@ -18,7 +18,7 @@
       "motif": "ladrido",
       "expression": "sorprendido",
       "characters": [
-        "nico",
+        "chris",
         "luna",
         "perro"
       ],
@@ -37,7 +37,7 @@
       "characters": [
         "luna",
         "perro",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": "",
@@ -54,14 +54,14 @@
       "expression": "feliz",
       "characters": [
         "abuela",
-        "nico",
+        "chris",
         "perro"
       ],
       "prop": "",
       "book": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "¿Y los humanos? ¿Nosotros no podemos hacer nada?",
       "action": "hablar",
       "mood": "neutro",
@@ -70,7 +70,7 @@
       "motif": "",
       "expression": "preguntando",
       "characters": [
-        "nico",
+        "chris",
         "luna"
       ],
       "prop": "",
@@ -87,7 +87,7 @@
       "expression": "riendo",
       "characters": [
         "rosa",
-        "nico",
+        "chris",
         "sofia"
       ],
       "prop": "",
@@ -138,7 +138,7 @@
       "characters": [
         "perro",
         "chofer",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -154,7 +154,7 @@
       "expression": "riendo",
       "characters": [
         "chofer",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -203,7 +203,7 @@
       "motif": "",
       "expression": "neutral",
       "characters": [
-        "nico",
+        "chris",
         "mateo",
         "luna"
       ],
@@ -211,7 +211,7 @@
       "book": ""
     },
     {
-      "speaker": "nico",
+      "speaker": "chris",
       "text": "¡Yo también puedo volar! ¡Miren todos!",
       "action": "caer",
       "mood": "tenso",
@@ -220,7 +220,7 @@
       "motif": "golpe",
       "expression": "miedo",
       "characters": [
-        "nico",
+        "chris",
         "luna",
         "perro"
       ],
@@ -230,7 +230,7 @@
     },
     {
       "speaker": "luna",
-      "text": "Nico... mejor deja los poderes a Toby.",
+      "text": "Chris... mejor deja los poderes a Toby.",
       "action": "hablar",
       "mood": "alegre",
       "setting": "dia",
@@ -239,7 +239,7 @@
       "expression": "riendo",
       "characters": [
         "luna",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -342,7 +342,7 @@
       "characters": [
         "perro",
         "luna",
-        "nico"
+        "chris"
       ],
       "prop": "",
       "book": ""
@@ -410,7 +410,7 @@
       "expression": "sorprendido",
       "characters": [
         "perro",
-        "nico",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -427,7 +427,7 @@
       "motif": "ladrido",
       "expression": "feliz",
       "characters": [
-        "nico",
+        "chris",
         "luna",
         "perro",
         "abuela"

@@ -18,7 +18,7 @@
       "mood": "neutro",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -221,12 +221,12 @@
     },
     {
       "speaker": "fuente",
-      "text": "Tomás venía a las cinco, Luna después; llegaron juntos.",
+      "text": "Chris venía a las cinco, Luna después; llegaron juntos.",
       "action": "caminar",
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -241,13 +241,13 @@
       "clock": 4.92
     },
     {
-      "speaker": "tomas",
+      "speaker": "chris",
       "text": "En secreto: quiero caminar junto a ella.",
       "action": "hablar",
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "tomas"
+        "chris"
       ],
       "expression": "preguntando",
       "set": "plaza_fuente",
@@ -289,7 +289,7 @@
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -311,7 +311,7 @@
       "mood": "triste",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -378,7 +378,7 @@
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna"
       ],
       "expression": "sorprendido",
@@ -393,13 +393,13 @@
       "clock": 4.92
     },
     {
-      "speaker": "tomas",
+      "speaker": "chris",
       "text": "Luna, mi deseo eras tú: caminar contigo.",
       "action": "senalar",
       "mood": "esperanza",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna"
       ],
       "expression": "feliz",
@@ -421,7 +421,7 @@
       "setting": "dia",
       "characters": [
         "luna",
-        "tomas"
+        "chris"
       ],
       "expression": "riendo",
       "set": "plaza_fuente",
@@ -442,7 +442,7 @@
       "mood": "alegre",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -465,7 +465,7 @@
       "mood": "alegre",
       "setting": "tormenta",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "panadero"
       ],
@@ -488,7 +488,7 @@
       "mood": "alegre",
       "setting": "dia",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "abuela"
       ],
@@ -534,7 +534,7 @@
       "mood": "esperanza",
       "setting": "atardecer",
       "characters": [
-        "tomas",
+        "chris",
         "luna",
         "abuela",
         "panadero"
