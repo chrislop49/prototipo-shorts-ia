@@ -501,6 +501,90 @@ la CPU) no cabe. La v18 parte el video en 10 pedazos de frames que se
 cocinan en paralelo, cada uno en su propia máquina, a la misma calidad
 que los videos locales (720x1280, 15 fps). `src/cloud_chunks.py` hace
 `prepare` (guion + voces + plan), `chunk` (un pedazo, 1 worker) y
-`assemble` (une y mezcla voces + música). La corrida diaria queda
-apagada hasta que una corrida manual completa lo pruebe; se reactiva
-descomentando el `schedule` en `.github/workflows/daily.yml`.
+`assemble` (une y mezcla voces + música). La corrida manual #6
+(24 dic 2026, historia de las sombras) salió en 3 min 41 s y Christian
+la aprobó, así que la v19 enciende la producción diaria.
+
+## v19: El Pueblo Raro, 5 videos diarios en privado
+
+El canal de destino es **El Pueblo Raro** (canal nuevo de historias,
+nunca el canal personal). El workflow corre solo **5 veces al día**.
+GitHub programa en UTC y CDMX es UTC-6 todo el año:
+
+| CDMX | UTC (cron) |
+|---|---|
+| 07:00 | `0 13 * * *` |
+| 10:00 | `0 16 * * *` |
+| 13:00 | `0 19 * * *` |
+| 16:00 | `0 22 * * *` |
+| 19:00 | `0 1 * * *` (día siguiente en UTC) |
+
+GitHub puede arrancar unos minutos tarde; la historia y el nombre se
+eligen por el cron que disparó la corrida, no por la hora real.
+
+- **Historia distinta en cada corrida:** se barajan las 10 historias de
+  `guiones/` con la fecha CDMX como semilla y cada hora toma una
+  posición distinta: las 5 del día nunca se repiten y el orden cambia
+  diario. Nombre único por corrida: `short-AAAA-MM-DD-HH00`.
+- **Siempre privado, nunca público:** cada corrida programada intenta
+  subir a El Pueblo Raro con privacidad `private` fija en el código.
+  Christian revisa en YouTube Studio y publica él, si quiere.
+- **Sin secretos no falla:** si faltan `YOUTUBE_CLIENT_ID`,
+  `YOUTUBE_CLIENT_SECRET` o `YOUTUBE_REFRESH_TOKEN`, la corrida deja
+  aviso en el log y el video queda como artefacto privado de GitHub
+  (`short-3d-short-AAAA-MM-DD-HH00`, 14 días). Si la subida falla por
+  otra causa, igual: artefacto + aviso, la corrida no se pierde.
+- **Costo:** el repo es público, así que los minutos de Actions son
+  gratis. Estimación con la corrida #6 (3 min 41 s de pared, 12 jobs):
+  ~25 job-minutos por video, ~125 al día. La cuota gratuita de YouTube
+  Data API (10 000 unidades/día; cada subida cuesta ~1 600) alcanza
+  para las 5 subidas diarias.
+
+### Cómo revisar los videos
+
+1. 🪨 Con secretos puestos: entra a **YouTube Studio** con la cuenta de
+   **El Pueblo Raro** → **Contenido**. Ahí aparecen en **Privado**;
+   míralos y cambia la visibilidad solo de los que apruebes.
+2. 🪨 Sin secretos: en GitHub, pestaña **Actions** → la corrida de la
+   hora que quieras → **Artifacts** → descarga `short-3d-...`. Adentro
+   van el `.mp4`, `metadata.json` y `script.json`.
+
+### Secretos OAuth de El Pueblo Raro, piedra por piedra
+
+Esto se hace una sola vez, en computadora. **Nunca pegues las llaves en
+chat, fotos ni commits**: se copian directo de Google a GitHub.
+
+1. 🪨 Crea primero el canal **El Pueblo Raro** en YouTube (canal nuevo
+   en tu cuenta de Google, no el personal).
+2. 🪨 En [Google Cloud Console](https://console.cloud.google.com/) crea
+   un proyecto (p. ej. `el-pueblo-raro`) y activa **YouTube Data API v3**
+   en **APIs y servicios → Biblioteca**.
+3. 🪨 En **APIs y servicios → Pantalla de consentimiento OAuth** elige
+   **Externo**, pon nombre a la app y tu correo; agrega el alcance
+   `https://www.googleapis.com/auth/youtube.upload` y agrégate como
+   usuario de prueba.
+4. 🪨 En **Credenciales → Crear credenciales → ID de cliente OAuth**,
+   tipo **Aplicación de escritorio**. Guarda el **Client ID** y el
+   **Client Secret** solo para el paso 6.
+5. 🪨 Para el **refresh token**: abre
+   [OAuth 2.0 Playground](https://developers.google.com/oauthplayground),
+   en el engrane marca **Use your own OAuth credentials** y pega ahí tu
+   Client ID y Secret; en el paso 1 escribe el alcance
+   `https://www.googleapis.com/auth/youtube.upload` y autoriza. **Al
+   elegir cuenta/canal, elige El Pueblo Raro**, no tu canal personal.
+   En el paso 2 aprieta **Exchange authorization code for tokens** y
+   copia el **Refresh token**.
+6. 🪨 En GitHub: repo → **Settings → Secrets and variables → Actions →
+   New repository secret**. Crea los tres, uno por uno, pegando cada
+   valor directo: `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` y
+   `YOUTUBE_REFRESH_TOKEN`.
+7. 🪨 Prueba: **Actions → Run workflow** con un guion y `upload`
+   marcado. Debe aparecer un video **privado** en El Pueblo Raro. Si
+   aparece en otro canal, borra los secretos y repite el paso 5
+   eligiendo el canal correcto.
+
+Ojo: mientras la pantalla de consentimiento esté en modo **Testing**,
+el refresh token caduca a los **7 días** y las subidas empiezan a
+fallar (los videos siguen quedando como artefacto). Para que corra solo
+de verdad hay que publicar la app en la pantalla de consentimiento;
+Google puede pedir verificación por el alcance de subida.
