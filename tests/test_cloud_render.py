@@ -45,3 +45,39 @@ def test_comando_edge_tts():
     assert "--voice" in cmd and "es-ES-AlvaroNeural" in cmd
     assert "--pitch=-28Hz" in cmd
     assert cmd[-2:] == ["--write-media", "01.mp3"]
+
+
+# --- v18: render en pedazos paralelos ---
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from cloud_chunks import chunk_ranges  # noqa: E402
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_chunk_ranges_cover_all_frames():
+    for total, chunks in [(1602, 10), (100, 10), (7, 10), (1, 10)]:
+        ranges = chunk_ranges(total, chunks)
+        assert ranges[0][0] == 0
+        assert ranges[-1][1] == total
+        for (a, b), (c, _d) in zip(ranges, ranges[1:]):
+            assert a < b and b == c  # sin huecos ni traslapes
+
+
+def test_chunk_ranges_balanced():
+    ranges = chunk_ranges(1602, 10)
+    sizes = [b - a for a, b in ranges]
+    assert len(ranges) == 10
+    assert max(sizes) - min(sizes) <= 1
+
+
+def test_new_scripts_validate_and_no_phrase_rule():
+    import json as _json
+    import robot3d as _r
+    for fn in ("08-sombras-tarde", "09-espejos-de-ayer",
+               "10-arboles-que-caminan"):
+        data = _json.loads((ROOT / "guiones" / f"{fn}.json")
+                           .read_text(encoding="utf-8"))
+        script = _r.validate_script(data)
+        assert len(script["scenes"]) >= 22
+        assert not script["phrase_rule"]
+        assert "?" in script["scenes"][-1]["text"]

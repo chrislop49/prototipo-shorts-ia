@@ -124,7 +124,7 @@ def test_story_dibuja_cuadro():
 def test_workflow_corre_el_robot_3d():
     workflow = (ROOT / ".github" / "workflows" / "daily.yml").read_text(
         encoding="utf-8")
-    assert "src/robot3d.py" in workflow
+    assert "src/cloud_chunks.py" in workflow  # v18: pedazos paralelos
     assert "ANTHROPIC_API_KEY" in workflow
     assert "upload-artifact" in workflow
     assert "retention-days: 14" in workflow
@@ -190,7 +190,7 @@ def test_coreografia_asigna_expresiones():
 
 def test_plantillas_locas_de_fantasia():
     titles = " ".join(t["title"] for t in TEMPLATE_STORIES)
-    assert len(TEMPLATE_STORIES) == 7  # v15: + fuente de la plaza
+    assert len(TEMPLATE_STORIES) == 10  # v18: + sombras/espejos/árboles
     assert "NENE MALO" not in titles  # v13: fuera frase única
     assert "HUSS" not in titles
     assert "canción" in titles and "perros" in titles
@@ -204,6 +204,11 @@ def test_plantillas_locas_de_fantasia():
         if "fuente de la plaza" in valid["title"]:
             # v15: todo pasa en la plaza; los ejemplos rotan dentro
             assert sets == {"plaza_fuente"}
+        elif any(k in valid["title"] for k in
+                 ("sombras", "espejos", "árboles")):
+            # v18: historias de un solo lugar/regla; variedad menor
+            # pero real (casa, plaza, bosque, mercado...)
+            assert len(sets) >= 3, (valid["title"], sets)
         else:
             assert len(sets) >= 6, (valid["title"], sets)
             assert {"escuela", "autobus", "mercado"} <= sets
