@@ -1,11 +1,16 @@
 {
   "title": "En este pueblo las huellas brillaban según tu emoción",
-  "description": "Historia corta original del pueblo. #shorts #historia",
+  "description": "¿Y si tus huellas brillaran según tu emoción? ✨👣\n\nLas huellas de Chris brillan según lo que siente, y hoy no puede esconder ni una emoción.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
   "tags": [
     "shorts",
     "historia",
     "pueblo",
-    "huellas"
+    "huellas",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
   ],
   "scenes": [
     {
@@ -449,5 +454,46 @@
       "fx": "huellas"
     }
   ],
-  "phrase_rule": null
+  "phrase_rule": null,
+  "hook_title": "¿Y si tus huellas brillaran según tu emoción? ✨👣",
+  "captions": {
+    "youtube_title": "¿Y si tus huellas brillaran según tu emoción? ✨👣",
+    "youtube_description": "¿Y si tus huellas brillaran según tu emoción? ✨👣\n\nLas huellas de Chris brillan según lo que siente, y hoy no puede esconder ni una emoción.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si tus huellas brillaran según tu emoción? ✨👣\n\nLas huellas de Chris brillan según lo que siente, y hoy no puede esconder ni una emoción.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si tus huellas brillaran según tu emoción? ✨👣\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
 }

@@ -2,13 +2,18 @@
   "title": "En este pueblo las sombras llegan cinco minutos tarde",
   "title_card": "",
   "part": 0,
-  "description": "Las sombras muestran dónde estabas hace cinco minutos, y eso salva a Nico de una acusación. #shorts #historia",
+  "description": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤\n\nLas sombras muestran dónde estabas hace cinco minutos, y eso salva a Chris de una acusación.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
   "tags": [
     "shorts",
     "historia",
     "sombras",
     "pueblo",
-    "misterio"
+    "misterio",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
   ],
   "scenes": [
     {
@@ -497,5 +502,46 @@
       "book": "",
       "book_title": ""
     }
-  ]
+  ],
+  "hook_title": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤",
+  "captions": {
+    "youtube_title": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤",
+    "youtube_description": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤\n\nLas sombras muestran dónde estabas hace cinco minutos, y eso salva a Chris de una acusación.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤\n\nLas sombras muestran dónde estabas hace cinco minutos, y eso salva a Chris de una acusación.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si tu sombra llegara 5 minutos tarde? 😱👤\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
 }

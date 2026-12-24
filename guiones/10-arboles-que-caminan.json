@@ -2,13 +2,18 @@
   "title": "En este pueblo los árboles caminan de noche buscando agua",
   "title_card": "",
   "part": 0,
-  "description": "La sequía mueve a los árboles, y seguirlos lleva al manantial tapado del pueblo. #shorts #historia",
+  "description": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙\n\nLa sequía mueve a los árboles, y seguirlos lleva al manantial tapado del pueblo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
   "tags": [
     "shorts",
     "historia",
     "arboles",
     "pueblo",
-    "agua"
+    "agua",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
   ],
   "scenes": [
     {
@@ -492,5 +497,46 @@
       "book": "",
       "book_title": ""
     }
-  ]
+  ],
+  "hook_title": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙",
+  "captions": {
+    "youtube_title": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙",
+    "youtube_description": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙\n\nLa sequía mueve a los árboles, y seguirlos lleva al manantial tapado del pueblo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙\n\nLa sequía mueve a los árboles, y seguirlos lleva al manantial tapado del pueblo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "Los árboles caminan de noche… ¿a dónde van? 🌳🌙\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
 }

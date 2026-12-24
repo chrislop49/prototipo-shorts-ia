@@ -2,13 +2,19 @@
   "title": "Soy la fuente de la plaza y guardo los deseos del pueblo",
   "title_card": "",
   "part": 0,
-  "description": "La fuente narra: un deseo gritado se duerme, el reloj se atrasa y dos niños coinciden. #shorts #historia",
+  "description": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱\n\nLa fuente narra: Chris pide un deseo en secreto, alguien grita el suyo y el pueblo entero se seca.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
   "tags": [
     "shorts",
     "historia",
     "fuente",
     "plaza",
-    "deseos"
+    "deseos",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos",
+    "pueblo"
   ],
   "scenes": [
     {
@@ -551,5 +557,46 @@
       "clock": 5.04,
       "clock_end": 5.1
     }
-  ]
+  ],
+  "hook_title": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱",
+  "captions": {
+    "youtube_title": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱",
+    "youtube_description": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱\n\nLa fuente narra: Chris pide un deseo en secreto, alguien grita el suyo y el pueblo entero se seca.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱\n\nLa fuente narra: Chris pide un deseo en secreto, alguien grita el suyo y el pueblo entero se seca.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "Pedí un deseo en la fuente… y el pueblo se secó ⛲😱\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
 }

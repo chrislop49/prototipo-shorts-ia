@@ -1,11 +1,16 @@
 {
   "title": "En este pueblo la gravedad se apagaba los jueves",
-  "description": "Historia corta original del pueblo. #shorts #historia",
+  "description": "¿Y si la gravedad se apagara los jueves? 🌎😱\n\nEs jueves y la gravedad se apagó: Chris y todo el pueblo flotan, pero algo importante se está yendo al cielo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
   "tags": [
     "shorts",
     "historia",
     "pueblo",
-    "gravedad"
+    "gravedad",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
   ],
   "scenes": [
     {
@@ -377,5 +382,46 @@
       "book": ""
     }
   ],
-  "phrase_rule": null
+  "phrase_rule": null,
+  "hook_title": "¿Y si la gravedad se apagara los jueves? 🌎😱",
+  "captions": {
+    "youtube_title": "¿Y si la gravedad se apagara los jueves? 🌎😱",
+    "youtube_description": "¿Y si la gravedad se apagara los jueves? 🌎😱\n\nEs jueves y la gravedad se apagó: Chris y todo el pueblo flotan, pero algo importante se está yendo al cielo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si la gravedad se apagara los jueves? 🌎😱\n\nEs jueves y la gravedad se apagó: Chris y todo el pueblo flotan, pero algo importante se está yendo al cielo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si la gravedad se apagara los jueves? 🌎😱\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
 }
