@@ -50,6 +50,12 @@ if (storyPath) {
   };
 }
 const DURATION = Number(getArg('--duration', String(story.duration)));
+// v18: render por pedazos (chunks) para GitHub Actions en paralelo.
+// Cada job renderiza solo su rango de frames [start, end) a la misma
+// resolucion/fps/calidad; el job final une los pedazos con ffmpeg.
+// Sin estas banderas se renderiza la historia completa (v17).
+const FRAME_START = Math.max(0, Number(getArg('--frame-start', '0')));
+const FRAME_END_ARG = getArg('--frame-end', null);
 const OUT = resolve(process.cwd(), getArg('--out', join(here, '../output/threejs-silent.mp4')));
 const STILLS_DIR = resolve(process.cwd(), getArg('--stills-dir', join(here, '../output/threejs-stills')));
 const W = 720, H = 1280;
@@ -161,6 +167,12 @@ async function main() {
     }
     mkdirSync(dirname(OUT), { recursive: true });
     const totalFrames = Math.round(DURATION * FPS);
+    const frameStart = Math.min(FRAME_START, totalFrames);
+    const frameEnd = FRAME_END_ARG === null
+      ? totalFrames
+      : Math.max(frameStart, Math.min(totalFrames, Number(FRAME_END_ARG)));
+    const chunkFrames = frameEnd - frameStart;
+    if (chunkFrames <= 0) throw new Error('rango de frames vacío');
     const framesDir = OUT + '.frames';
     if (!RESUME) rmSync(framesDir, { recursive: true, force: true });
     mkdirSync(framesDir, { recursive: true });
@@ -169,7 +181,7 @@ async function main() {
     let done = 0;
     const renderStart = Date.now();
     await Promise.all(pages.map(async (pg, wi) => {
-      for (let f = wi; f < totalFrames; f += WORKERS) {
+      for (let f = frameStart + wi; f < frameEnd; f += WORKERS) {
         const framePath = join(framesDir, `frame${String(f).padStart(6, '0')}.jpg`);
         if (RESUME && existsSync(framePath) && statSync(framePath).size > 0) {
           done++; continue;
@@ -177,25 +189,28 @@ async function main() {
         const buf = await frameAt(pg, f / FPS);
         writeFileSync(framePath, buf);
         done++;
-        if (done % 240 === 0 || done === totalFrames) {
+        if (done % 240 === 0 || done === chunkFrames) {
           const el = (Date.now() - renderStart) / 1000;
-          console.log(`frame ${done}/${totalFrames}  ${el.toFixed(1)}s  ${(el * 1000 / done).toFixed(0)} ms/frame`);
+          console.log(`frame ${done}/${chunkFrames} (global ${frameStart}+)  ${el.toFixed(1)}s  ${(el * 1000 / done).toFixed(0)} ms/frame`);
         }
       }
     }));
     const captureS = (Date.now() - renderStart) / 1000;
     await runFfmpeg([
       '-y', '-loglevel', 'error', '-framerate', String(FPS),
+      '-start_number', String(frameStart),
       '-i', join(framesDir, 'frame%06d.jpg'),
+      '-frames:v', String(chunkFrames),
       '-an', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20',
       '-preset', 'fast', '-movflags', '+faststart', OUT,
     ]);
     rmSync(framesDir, { recursive: true, force: true });
     const totalS = (Date.now() - renderStart) / 1000;
     console.log(JSON.stringify({
-      out: OUT, duration: DURATION, fps: FPS, frames: totalFrames, workers: WORKERS,
+      out: OUT, duration: DURATION, fps: FPS, frames: chunkFrames,
+      frameStart, frameEnd, totalFrames, workers: WORKERS,
       captureSeconds: +captureS.toFixed(1), renderSeconds: +totalS.toFixed(1),
-      msPerFrame: +(totalS * 1000 / totalFrames).toFixed(1),
+      msPerFrame: +(totalS * 1000 / chunkFrames).toFixed(1),
     }, null, 2));
   } finally {
     await browser.close();
