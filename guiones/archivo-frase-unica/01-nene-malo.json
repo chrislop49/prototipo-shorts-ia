@@ -1,0 +1,357 @@
+{
+  "title": "En este pueblo nadie decía otra cosa que NENE MALO, excepto yo",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "animación"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo nadie decía otra cosa... más que esto.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "rosa",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "¡Nene malo!",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "¡Nene malo, nene malo!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "feliz",
+      "characters": [
+        "rosa",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "pedro",
+      "text": "¡NENE MALO!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "pedro",
+        "nico",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Perdón! ¿Por qué todos dicen lo mismo para todo?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¿Nene malo...?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "preguntando",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Saludan, regañan, se enamoran... todo con dos palabras.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "sofia",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "sofia",
+      "text": "¡Nene malo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "sofia",
+        "tomas",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Hola! ¡Buenos días! ¿Alguien me entiende?",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "nico",
+        "pedro",
+        "rosa",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Nene malo...",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "expression": "triste",
+      "characters": [
+        "rosa",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Nico buscó respuestas en la casa vieja de la plaza.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "neutral",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Un libro... «El libro del pueblo». A ver qué dice.",
+      "action": "leer",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "Capítulo uno. Hace muchos años vivió aquí el bebé más querido del pueblo."
+    },
+    {
+      "speaker": "narrador",
+      "text": "El bebé solo decía dos palabras, y todos lo adoraban.",
+      "action": "leer",
+      "mood": "esperanza",
+      "setting": "sepia",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "nene",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "El bebé solo decía dos palabras: nene malo. Y todo el pueblo lo adoraba."
+    },
+    {
+      "speaker": "nene",
+      "text": "¡Nene malo! ¡Nene malo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "sepia",
+      "expression": "riendo",
+      "characters": [
+        "nene",
+        "rosa",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Pero su familia se mudó lejos... y el pueblo hizo una promesa.",
+      "action": "leer",
+      "mood": "triste",
+      "setting": "interior",
+      "expression": "triste",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "Su familia se mudó muy lejos. El pueblo prometió seguir diciéndolo, para que reconociera su casa."
+    },
+    {
+      "speaker": "nico",
+      "text": "Por eso nadie dice otra cosa. Es una promesa de amor.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Nene malo!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Años después, un chico alto entró al pueblo al atardecer.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "sorprendido",
+      "characters": [
+        "mateo",
+        "rosa",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "¿Nene malo...?",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "preguntando",
+      "characters": [
+        "rosa",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "¡Nene malo!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "mateo",
+        "rosa",
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Volvió! ¡El nene malo volvió a casa!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "nico",
+        "mateo",
+        "luna",
+        "rosa",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "¡Nene malo, nene malo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "mateo",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿En tu pueblo qué frase dicen todos?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "mateo",
+        "luna",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": {
+    "phrase": "¡Nene malo!",
+    "protagonist": "nico"
+  },
+  "_legacy_phrase_ok": true
+}

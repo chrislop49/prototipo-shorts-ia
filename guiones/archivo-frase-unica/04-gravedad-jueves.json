@@ -1,0 +1,268 @@
+{
+  "title": "En este pueblo la gravedad se apagaba los jueves",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "animación"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, la gravedad se apagaba todos los jueves.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "sorprendido",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Por qué todos flotan como globos?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Porque la luna se acerca a saludar y nos jala tantito.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "¡Los jueves el pan vuela solo a tu casa!",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Y la ropa se tiende sola en el cielo, mijo.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "feliz",
+      "characters": [
+        "rosa",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Yo juego fútbol flotando con las nubes!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "sofia",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Pero un jueves, el nene flotó demasiado alto.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "nene",
+        "rosa",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nene",
+      "text": "¡Nene malo!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "nene",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "¡Mi nene! ¡Alguien que lo agarre, por favor!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "rosa",
+        "mateo",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "¡Yo salto! ¡Casi lo alcanzo... casi!",
+      "action": "proteger",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "mateo",
+        "nene",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Mateo saltó tan alto que también se quedó flotando.",
+      "action": "magia",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "expression": "sorprendido",
+      "characters": [
+        "mateo",
+        "nene",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "perro",
+      "text": "¡Guau guau!",
+      "action": "rescatar",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "mateo",
+        "nene"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Toby voló, los amarró con su capa y bajó despacito.",
+      "action": "rescatar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "sorprendido",
+      "characters": [
+        "perro",
+        "mateo",
+        "nene",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "¡Gracias, Toby! ¡Y gracias, Mateo, por intentarlo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "rosa",
+        "mateo",
+        "nene",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "pedro",
+      "text": "Desde hoy, los jueves todos usan cuerda de seguridad.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "pedro",
+        "nico",
+        "luna",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "Y el pan seguirá volando. Eso no se negocia.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "mateo",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Qué harías tú si la gravedad se apagara un día?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "feliz",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": null
+}

@@ -1,0 +1,265 @@
+{
+  "title": "En este pueblo los objetos hablaban y decían la verdad",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "animación"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, los objetos hablaban... y siempre decían la verdad.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "sorprendido",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Por qué la silla me está regañando?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "interior",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Porque el río mágico mojó todo el pueblo una noche.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "sepia",
+      "expression": "feliz",
+      "characters": [
+        "luna",
+        "nico",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "Mi caja registradora dice quién no pagó el pan.",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luis",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Mi espejo me dice si me veo bien. Sin mentir.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "interior",
+      "expression": "riendo",
+      "characters": [
+        "rosa",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Mi pelota dice que yo siempre pierdo!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Nadie podía guardar un secreto. Nadie.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "mateo",
+        "pedro",
+        "rosa",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "pedro",
+      "text": "Mi sombrero contó que escondo galletas en la caja vieja.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "interior",
+      "expression": "triste",
+      "characters": [
+        "pedro",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Y si tapamos los objetos con cobijas?",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Lo intentaron. Las cobijas también hablaban.",
+      "action": "magia",
+      "mood": "alegre",
+      "setting": "interior",
+      "expression": "riendo",
+      "characters": [
+        "nico",
+        "luna",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Escuchen: si los objetos dicen la verdad, seamos honestos primero.",
+      "action": "proteger",
+      "mood": "esperanza",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "mateo",
+        "nico",
+        "luna",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "Confieso: el pan de ayer lo vendí como pan de hoy.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "expression": "triste",
+      "characters": [
+        "luis",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Y yo confieso que las galletas de Pedro están riquísimas.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "rosa",
+        "pedro",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa noche, los objetos por fin se quedaron callados.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "noche",
+      "expression": "feliz",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico",
+        "perro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Solo querían que dijéramos la verdad nosotros.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "noche",
+      "expression": "feliz",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "pedro",
+      "text": "Eso sí, mi caja de galletas sigue siendo secreta.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "pedro",
+        "rosa",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Qué diría tu celular si pudiera hablar?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "feliz",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": null
+}

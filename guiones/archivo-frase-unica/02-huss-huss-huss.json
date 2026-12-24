@@ -1,0 +1,371 @@
+{
+  "title": "En este pueblo todos decían HUSS HUSS HUSS, excepto yo",
+  "description": "Historia corta original del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "animación"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo todos decían HUSS HUSS HUSS. Todos, excepto Nico.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Huss huss huss!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luis",
+      "text": "¡Huss huss huss!",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "feliz",
+      "characters": [
+        "luis",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "¿Huss huss huss...?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "preguntando",
+      "characters": [
+        "rosa",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "pedro",
+      "text": "¡HUSS HUSS HUSS!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "pedro",
+        "nico",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Por qué nadie puede decir otra palabra?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "tomas",
+      "text": "¡Huss huss huss!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "tomas",
+        "sofia",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Repitan conmigo: ho-la. ¡Ho-la!",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "nico",
+        "luna",
+        "tomas",
+        "sofia"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Huss huss huss!",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Ni «hola» pueden. Algo les robó las palabras.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "expression": "triste",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "En la torre vieja, Nico encontró el libro del pueblo.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "expression": "neutral",
+      "characters": [
+        "nico",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "«La noche en que la campana se tragó las palabras»...",
+      "action": "leer",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "Capítulo uno. Una tormenta rompió la campana vieja de la torre."
+    },
+    {
+      "speaker": "narrador",
+      "text": "La campana se tragó las palabras, y solo quedó su eco: huss.",
+      "action": "leer",
+      "mood": "triste",
+      "setting": "sepia",
+      "expression": "triste",
+      "characters": [
+        "nico",
+        "pedro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": "La campana se tragó todas las palabras del pueblo. Solo quedó su eco: huss, huss, huss."
+    },
+    {
+      "speaker": "nico",
+      "text": "Yo llegué después, por eso mis palabras sí suenan.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "La última página decía cómo recuperarlas.",
+      "action": "leer",
+      "mood": "esperanza",
+      "setting": "interior",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": "Si una campana nueva suena al atardecer, las palabras volverán volando."
+    },
+    {
+      "speaker": "sofia",
+      "text": "¡Huss huss huss!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "sofia",
+        "tomas",
+        "nico"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Sofía avisaba de un enjambre, pero nadie le entendía nada.",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "expression": "miedo",
+      "characters": [
+        "sofia",
+        "tomas",
+        "mateo"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Todos al río! ¡Y traigan la campana nueva de la tienda!",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "expression": "enojado",
+      "characters": [
+        "nico",
+        "mateo",
+        "rosa",
+        "luis"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "¡Huss huss huss!",
+      "action": "proteger",
+      "mood": "tenso",
+      "setting": "atardecer",
+      "expression": "enojado",
+      "characters": [
+        "mateo",
+        "nico",
+        "luna"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Cuando la campana nueva sonó, las palabras salieron volando.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "sorprendido",
+      "characters": [
+        "nico",
+        "luna",
+        "pedro",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Huss huss huss!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "luna",
+        "nico",
+        "tomas"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Esperen... ¿todavía dicen huss? ¡Pero ya pueden hablar!",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "atardecer",
+      "expression": "preguntando",
+      "characters": [
+        "nico",
+        "luna",
+        "pedro"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Podían. Pero HUSS ya era su saludo de la suerte.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "expression": "riendo",
+      "characters": [
+        "pedro",
+        "nico",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Tú podrías vivir diciendo solo HUSS HUSS HUSS?",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "expression": "feliz",
+      "characters": [
+        "nico",
+        "luna",
+        "mateo",
+        "rosa"
+      ],
+      "prop": "",
+      "book": ""
+    }
+  ],
+  "phrase_rule": {
+    "phrase": "¡Huss huss huss!",
+    "protagonist": "nico"
+  },
+  "_legacy_phrase_ok": true
+}
