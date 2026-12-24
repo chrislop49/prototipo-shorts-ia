@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=720, height=1280">
+<link rel="icon" href="data:,">
+<title>Robot de Shorts — motor Three.js</title>
+<style>
+  html, body { margin:0; padding:0; width:720px; height:1280px; overflow:hidden; background:#87c5e8;
+    font-family:"Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  #app { position:absolute; inset:0; }
+  canvas { display:block; }
+  #title {
+    position:absolute; top:46px; left:36px; right:36px; text-align:center;
+    background:rgba(20,32,54,.78); color:#fff; font-weight:800;
+    font-size:40px; line-height:1.18; padding:20px 26px; border-radius:30px;
+    border:4px solid rgba(255,255,255,.9); opacity:0;
+  }
+  #part {
+    position:absolute; top:46px; right:40px; background:#ffd94d; color:#10203a;
+    font-weight:900; letter-spacing:.1em; font-size:30px; padding:10px 22px;
+    border-radius:999px; border:3px solid #fff; opacity:0;
+  }
+  #sfx {
+    position:absolute; left:50%; top:38%; transform:translate(-50%,-50%);
+    font-size:118px; font-weight:900; color:#ffd94d; opacity:0;
+    -webkit-text-stroke:6px #26324a; text-shadow:0 8px 0 rgba(0,0,0,.35);
+    letter-spacing:.02em; white-space:nowrap;
+  }
+  #phrase {
+    position:absolute; left:50%; top:190px; transform:translate(-50%,0);
+    font-size:74px; font-weight:900; color:#fff; display:none; white-space:nowrap;
+    -webkit-text-stroke:5px #26324a; text-shadow:0 6px 0 rgba(0,0,0,.35);
+  }
+  #book {
+    position:absolute; left:56px; right:56px; top:250px; display:none;
+    background:#fff7e0; border:6px solid #8a6a44; border-radius:18px;
+    padding:34px 40px; color:#26324a; box-shadow:0 18px 40px rgba(0,0,0,.35);
+  }
+  #book-title { font-size:34px; font-weight:900; text-align:center; margin-bottom:16px; color:#8a3b2e; }
+  #book-text { font-size:38px; line-height:1.32; font-weight:600; text-align:center; }
+  #sign {
+    position:absolute; left:50%; top:210px; transform:translateX(-50%) rotate(-2deg);
+    background:#fff7e0; border:5px solid #26324a; border-radius:16px; display:none;
+    padding:16px 34px; font-size:52px; font-weight:900; color:#26324a; white-space:nowrap;
+    box-shadow:0 12px 28px rgba(0,0,0,.3);
+  }
+  #subs { position:absolute; left:34px; right:34px; bottom:74px; text-align:center; pointer-events:none; }
+  #speaker {
+    display:inline-block; font-size:25px; font-weight:800; letter-spacing:.1em;
+    color:#10203a; background:#ffd94d; border-radius:999px; padding:5px 20px;
+    margin-bottom:10px; text-transform:uppercase; border:3px solid rgba(255,255,255,.9);
+  }
+  #line {
+    background:rgba(12,20,38,.8); border:3px solid rgba(255,255,255,.92);
+    border-radius:28px; padding:22px 28px; color:#fff; font-size:46px; line-height:1.24;
+    font-weight:800; text-shadow:0 2px 0 rgba(0,0,0,.35);
+  }
+  #line .kw { color:#ffd94d; }
+  #line .word { opacity:.36; }
+  #line .word.on { opacity:1; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="title"></div>
+<div id="part"></div>
+<div id="phrase"></div>
+<div id="sign"></div>
+<div id="book"><div id="book-title"></div><div id="book-text"></div></div>
+<div id="sfx"></div>
+<div id="subs"><div id="speaker"></div><div id="line"></div></div>
+<script type="module" src="./engine.js"></script>
+</body>
+</html>

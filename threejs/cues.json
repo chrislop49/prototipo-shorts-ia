@@ -1,0 +1,23 @@
+{
+  "title": "Soy la fuente de la plaza y guardo los deseos del pueblo",
+  "duration": 28.8,
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "note": "Tiempos para generar voces fluidas y mezclar sobre threejs-silent.mp4. Cada linea deja ~0.2 s de respiro entre cues.",
+  "cues": [
+    { "start": 0.3,  "end": 4.7,  "speaker": "fuente",  "text": "Soy la fuente de la plaza. Guardo todos los deseos del pueblo.", "keyword": "deseos" },
+    { "start": 5.1,  "end": 9.5,  "speaker": "fuente",  "text": "La regla: tiras una moneda y me cuentas tu deseo en secreto.", "keyword": "secreto" },
+    { "start": 9.9,  "end": 14.3, "speaker": "tomas",   "text": "Fuente... quiero caminar con ella sin que me tiemblen las manos.", "keyword": "caminar" },
+    { "start": 14.7, "end": 19.1, "speaker": "alcalde", "text": "¡Pido lo mismo de siempre! ¡Que el reloj nunca se atrase!", "keyword": "reloj" },
+    { "start": 19.5, "end": 23.9, "speaker": "luna",    "text": "¡El mío también eras tú! ¡Mira, la fuente está despertando!", "keyword": "despertando" },
+    { "start": 24.3, "end": 28.5, "speaker": "fuente",  "text": "Ahora vienen juntos a las cinco. ¿Qué deseo me contarías?", "keyword": "deseo" }
+  ],
+  "shots": [
+    { "start": 0.0,  "end": 5.0,  "name": "cenital de la plaza" },
+    { "start": 5.0,  "end": 10.5, "name": "primer plano de la fuente" },
+    { "start": 10.5, "end": 16.0, "name": "seguimiento a Tomas caminando" },
+    { "start": 16.0, "end": 21.5, "name": "contrapicado torre y fuente" },
+    { "start": 21.5, "end": 28.8, "name": "general con todos saludando" }
+  ]
+}

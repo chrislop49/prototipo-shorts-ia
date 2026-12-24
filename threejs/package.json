@@ -1,0 +1,15 @@
+{
+  "name": "shorts-threejs-v16",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prueba Three.js v16: plaza de la fuente renderizada a video con Chrome headless + FFmpeg",
+  "scripts": {
+    "render": "node render.mjs",
+    "stills": "node render.mjs --stills"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0",
+    "three": "^0.188.0"
+  }
+}
