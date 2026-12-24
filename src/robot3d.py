@@ -39,6 +39,9 @@ import wave
 from datetime import date
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from viral import enrich_script, write_platform_pack  # noqa: E402
+
 import numpy as np
 from PIL import Image
 
@@ -414,6 +417,13 @@ def script_prompt(topic: str, scenes: int = 22) -> str:
         "golpes cómicos: el efecto va SOLO en el campo «sfx», "
         "NUNCA dentro de «text» ni del diálogo, porque «text» es "
         "lo que la voz lee en voz alta y deletrearía el efecto. "
+        "METADATOS VIRALES v21: el «title» debe ser gancho de "
+        "curiosidad («¿Y si...?» + emoji), la «description» empieza "
+        "con ese gancho, resume la regla sin revelar el final, "
+        "cierra con pregunta a comentarios y hashtags "
+        "#ElPuebloRaro #HistoriasAnimadas #Shorts #fyp #parati "
+        "#animacion3d #historiascortas, y «tags» lleva 8-12 "
+        "etiquetas de búsqueda.\n"
         "FORMATO REEL NORMAL: vertical pantalla "
         "completa, historia seguida escena a escena, SIN pantalla "
         "dividida ni inventos de formato.\n"
@@ -743,7 +753,7 @@ def validate_script(data: dict) -> dict:
         part = max(0, min(99, int(data.get("part") or 0)))
     except Exception:
         part = 1
-    return {
+    return enrich_script({
         "title": title,
         "title_card": str(data.get("title_card") or "").strip()[:90],
         "part": part,
@@ -753,7 +763,7 @@ def validate_script(data: dict) -> dict:
                                        ["shorts", "historia", "pueblo"])][:10],
         "scenes": scenes,
         "phrase_rule": phrase_rule,
-    }
+    })
 
 
 def parse_script(raw: str) -> dict:
@@ -2769,6 +2779,9 @@ def main(argv=None):
                      workers=args.workers)
 
     meta = {k: script[k] for k in ("title", "description", "tags")}
+    meta["title"] = script.get("hook_title") or meta["title"]
+    meta["captions"] = script.get("captions", {})
+    write_platform_pack(work, video.name, script)
     meta.update({
         "ai_generated": True,
         "script_provider": provider_used,

@@ -273,6 +273,10 @@ def assemble(args) -> int:
     r.mix_audio(story, work, silent, video)
 
     meta = {k: script[k] for k in ("title", "description", "tags")}
+    meta["title"] = script.get("hook_title") or meta["title"]
+    meta["captions"] = script.get("captions", {})
+    from viral import write_platform_pack
+    write_platform_pack(work, video.name, script)
     meta.update({
         "ai_generated": True,
         "script_provider": plan["script_provider"],
