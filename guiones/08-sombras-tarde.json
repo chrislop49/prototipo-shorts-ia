@@ -1,0 +1,501 @@
+{
+  "title": "En este pueblo las sombras llegan cinco minutos tarde",
+  "title_card": "",
+  "part": 0,
+  "description": "Las sombras muestran dónde estabas hace cinco minutos, y eso salva a Nico de una acusación. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "sombras",
+    "pueblo",
+    "misterio"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, las sombras llegan cinco minutos tarde.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico"
+      ],
+      "expression": "sorprendido",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Tu sombra no muestra dónde estás. Muestra dónde estabas.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "calle",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Miren! Mi sombra sigue desayunando en la cocina.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "riendo",
+      "set": "cocina",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Y la mía todavía viene corriendo desde la escuela.",
+      "action": "caminar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "escuela",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Por eso aquí nadie corre: las sombras se marean.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "¡Mi ventana! ¡Alguien rompió el vidrio de la panadería!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "mateo",
+        "luna"
+      ],
+      "expression": "enojado",
+      "set": "mercado",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "¡CRASH!",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "Y el único cerca era Nico, con su pelota.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "nico"
+      ],
+      "expression": "enojado",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Yo no fui. Mi pelota ni siquiera es de vidrio.",
+      "action": "proteger",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "panadero"
+      ],
+      "expression": "triste",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "Pues alguien tiene que pagar ese vidrio.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "alcalde",
+        "nico",
+        "panadero"
+      ],
+      "expression": "enojado",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Esperen. Todavía no llega la sombra de Nico.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico",
+        "alcalde"
+      ],
+      "expression": "preguntando",
+      "set": "plaza",
+      "motif": "reloj",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Cinco minutos. Su sombra dirá dónde estaba.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "plaza",
+      "motif": "reloj",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Todo el pueblo se quedó mirando el suelo.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico",
+        "panadero",
+        "alcalde"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Y la sombra de Nico llegó... sentada en un pupitre.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "escuela",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "maestra",
+      "text": "Nico estaba en mi clase, copiando la tarea.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "maestra",
+        "nico"
+      ],
+      "expression": "neutral",
+      "set": "salon",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Ven? Yo no rompí nada.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "Entonces, ¿quién rompió mi ventana?",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "alcalde"
+      ],
+      "expression": "preguntando",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Miren esa otra sombra. Viene saltando.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "sorprendido",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Era la sombra de Toby, persiguiendo al gato del mercado.",
+      "action": "huir",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "perro",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "mercado",
+      "motif": "ladrido",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "perro",
+      "text": "¡Guau guau!",
+      "action": "huir",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "perro",
+        "panadero"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "ladrido",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Toby saltó, tumbó la maceta y la maceta rompió el vidrio.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "perro"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "¡PAM!",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "Perdón, Nico. Acusé antes de que llegara tu sombra.",
+      "action": "despedida",
+      "mood": "triste",
+      "setting": "atardecer",
+      "characters": [
+        "panadero",
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "Nueva regla: en este pueblo se espera a las sombras.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "alcalde",
+        "nico",
+        "luna",
+        "mateo"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Y Toby ahora persigue gatos lejos de las ventanas.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "luna",
+        "perro"
+      ],
+      "expression": "riendo",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Desde entonces, nadie acusa a nadie sin su sombra.",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Tu sombra qué contaría de ti? Cuéntame en los comentarios.",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ]
+}

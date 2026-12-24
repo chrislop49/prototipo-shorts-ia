@@ -1,4 +1,4 @@
-# Guiones del robot de Shorts (v17)
+# Guiones del robot de Shorts (v18)
 
 Historias originales estilo pueblo loco, SIN «todos dicen una frase»
 (Christian pidió salir de ese formato el 23 dic 2026; las de frase
@@ -210,3 +210,93 @@ la onomatopeya que se ve y se oye como efecto, nunca como voz.
 23. **La fuente de la plaza:** Salió el arcoíris; las flores se abrieron. [plaza_fuente · brillo · fx:arcoiris]
 24. **El alcalde:** ¡El reloj anda otra vez! La próxima, en secreto. [plaza_fuente · reloj]
 25. **La fuente de la plaza:** Ahora caminan juntos a las cinco. ¿Qué deseo me contarías? [plaza_fuente · agua · fx:corazon]
+
+## En este pueblo las sombras llegan cinco minutos tarde
+
+`guiones/08-sombras-tarde.json` · 25 escenas · sets: calle, calle_colores, cocina, escuela, mercado, plaza, salon
+
+1. **Narrador:** En este pueblo, las sombras llegan cinco minutos tarde. [calle_colores · brillo]
+2. **Narrador:** Tu sombra no muestra dónde estás. Muestra dónde estabas. [calle]
+3. **Luna:** ¡Miren! Mi sombra sigue desayunando en la cocina. [cocina · campana]
+4. **Mateo:** Y la mía todavía viene corriendo desde la escuela. [escuela]
+5. **La abuela:** Por eso aquí nadie corre: las sombras se marean. [mercado]
+6. **Don Beto el panadero:** ¡Mi ventana! ¡Alguien rompió el vidrio de la panadería! [mercado · golpe · ¡CRASH!]
+7. **Don Beto el panadero:** Y el único cerca era Nico, con su pelota. [mercado]
+8. **Nico:** Yo no fui. Mi pelota ni siquiera es de vidrio. [mercado]
+9. **El alcalde:** Pues alguien tiene que pagar ese vidrio. [plaza]
+10. **Luna:** Esperen. Todavía no llega la sombra de Nico. [plaza · reloj]
+11. **Mateo:** Cinco minutos. Su sombra dirá dónde estaba. [plaza · reloj]
+12. **Narrador:** Todo el pueblo se quedó mirando el suelo. [plaza]
+13. **Narrador:** Y la sombra de Nico llegó... sentada en un pupitre. [escuela · brillo]
+14. **La maestra:** Nico estaba en mi clase, copiando la tarea. [salon]
+15. **Nico:** ¿Ven? Yo no rompí nada. [plaza]
+16. **Don Beto el panadero:** Entonces, ¿quién rompió mi ventana? [mercado]
+17. **Luna:** Miren esa otra sombra. Viene saltando. [mercado]
+18. **Narrador:** Era la sombra de Toby, persiguiendo al gato del mercado. [mercado · ladrido]
+19. **Toby el perro:** ¡Guau guau! [mercado · ladrido]
+20. **Mateo:** Toby saltó, tumbó la maceta y la maceta rompió el vidrio. [mercado · golpe · ¡PAM!]
+21. **Don Beto el panadero:** Perdón, Nico. Acusé antes de que llegara tu sombra. [mercado]
+22. **El alcalde:** Nueva regla: en este pueblo se espera a las sombras. [plaza · campana]
+23. **Luna:** Y Toby ahora persigue gatos lejos de las ventanas. [calle_colores]
+24. **Narrador:** Desde entonces, nadie acusa a nadie sin su sombra. [calle_colores · brillo]
+25. **Narrador:** ¿Tu sombra qué contaría de ti? Cuéntame en los comentarios. [calle_colores]
+
+## En este pueblo los espejos guardan el reflejo de ayer
+
+`guiones/09-espejos-de-ayer.json` · 25 escenas · sets: calle_colores, cocina, interior
+
+1. **Narrador:** En este pueblo, los espejos guardan el reflejo de ayer. [calle_colores · brillo]
+2. **Narrador:** Te miras hoy, y te saluda el tú de ayer. [interior]
+3. **Luna:** Ayer traía el pelo horrible. Hoy el espejo me lo recuerda. [interior]
+4. **Mateo:** Yo tengo un problema peor: escondí el regalo de mamá. [cocina]
+5. **Mateo:** Lo escondí tan bien que ni yo sé dónde está. [cocina]
+6. **Luna:** ¿Cuándo lo escondiste? [cocina]
+7. **Mateo:** Ayer, como a esta hora. Antes de la comida. [cocina · reloj]
+8. **Luna:** Entonces el espejo de ayer lo vio todo. [interior · brillo]
+9. **Narrador:** Corrieron al espejo grande del pasillo. [interior]
+10. **Narrador:** Y ahí estaba el Mateo de ayer, de puntitas. [interior]
+11. **Mateo:** ¡Lo metí en la caja de los zapatos viejos! [interior · brillo]
+12. **Luna:** Espera. Mira quién más sale en el espejo. [interior]
+13. **Narrador:** Ayer, a esa hora, la abuela estaba sola en la cocina. [cocina]
+14. **La abuela:** Hoy nadie vino a probar mi sopa. [cocina]
+15. **Mateo:** Ayer comimos en la calle y no la invitamos. [cocina]
+16. **Luna:** El espejo no solo guardó tu regalo, Mateo. [interior]
+17. **Mateo:** Guardó lo que no vimos. [interior]
+18. **Narrador:** Mateo sacó el regalo de la caja de zapatos. [interior · brillo]
+19. **Mateo:** Pero primero, abuela: hoy tu sopa es el plato principal. [cocina · campana]
+20. **La abuela:** ¿Y eso? ¿Vinieron todos? [cocina]
+21. **Doña Rosa:** Y traje el postre, como antes. [cocina]
+22. **Narrador:** Esa tarde la cocina se llenó como en los viejos tiempos. [cocina · cancion]
+23. **La abuela:** Mañana el espejo mostrará una cocina llena. [cocina]
+24. **Mateo:** Que así se vea siempre el ayer. [calle_colores · brillo]
+25. **Narrador:** ¿Qué te mostraría tu espejo de ayer? Cuéntame en los comentarios. [calle_colores]
+
+## En este pueblo los árboles caminan de noche buscando agua
+
+`guiones/10-arboles-que-caminan.json` · 25 escenas · sets: bosque, calle, calle_colores, escuela, plaza, plaza_fuente
+
+1. **Narrador:** En este pueblo, los árboles caminan de noche. [bosque · brillo]
+2. **Narrador:** Solo cuando tienen sed. Y este verano, mucha. [calle]
+3. **Luna:** El árbol de la plaza amaneció junto a la escuela. [escuela]
+4. **Mateo:** Y dejó un caminito de hojas hasta la esquina. [calle]
+5. **El alcalde:** ¡Los árboles se están yendo del pueblo! [plaza]
+6. **La abuela:** No se van, alcalde. Están buscando agua. [plaza · agua]
+7. **Don Beto el panadero:** La fuente de la plaza lleva días casi seca. [plaza_fuente · agua]
+8. **Luna:** Si los árboles buscan agua, ellos saben dónde hay. [plaza]
+9. **Mateo:** Esta noche los seguimos. Sin hacer ruido. [calle]
+10. **Narrador:** A medianoche, las raíces empezaron a crujir. [bosque · golpe · ¡CRACK!]
+11. **Luna:** ¡Está caminando! ¡El árbol grande está caminando! [bosque]
+12. **Narrador:** Paso a paso, los árboles bajaron hacia el barranco. [bosque]
+13. **Mateo:** Se detuvieron junto a esas piedras enormes. [bosque]
+14. **Luna:** Escucha. Debajo de las piedras suena agua. [bosque · agua]
+15. **Narrador:** Era el manantial viejo, tapado por un derrumbe. [bosque · agua]
+16. **Mateo:** Por eso la fuente se secó: el agua quedó atrapada. [plaza_fuente · agua]
+17. **El alcalde:** ¡Todos a mover piedras! ¡El pueblo entero! [bosque · campana]
+18. **Narrador:** Piedra por piedra, el manantial volvió a respirar. [bosque · agua]
+19. **Luna:** ¡Agua! ¡Está saliendo el agua! [bosque · agua · ¡SPLASH!]
+20. **Narrador:** El arroyo bajó cantando hasta la plaza. [calle_colores · agua]
+21. **Don Beto el panadero:** ¡La fuente volvió a llenarse! [plaza_fuente · agua]
+22. **La abuela:** Los árboles nos llevaron al agua. Como siempre. [plaza]
+23. **Narrador:** Esa noche, cada árbol regresó a su sitio a beber. [bosque · brillo]
+24. **Mateo:** Y si un árbol amanece en otro lado, ya sabemos por qué. [calle_colores]
+25. **Narrador:** ¿Los árboles de tu pueblo a dónde caminarían? Cuéntame en los comentarios. [calle_colores]

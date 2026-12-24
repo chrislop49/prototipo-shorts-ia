@@ -1,0 +1,496 @@
+{
+  "title": "En este pueblo los árboles caminan de noche buscando agua",
+  "title_card": "",
+  "part": 0,
+  "description": "La sequía mueve a los árboles, y seguirlos lleva al manantial tapado del pueblo. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "arboles",
+    "pueblo",
+    "agua"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, los árboles caminan de noche.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "bosque",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Solo cuando tienen sed. Y este verano, mucha.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "triste",
+      "set": "calle",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "El árbol de la plaza amaneció junto a la escuela.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "sorprendido",
+      "set": "escuela",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Y dejó un caminito de hojas hasta la esquina.",
+      "action": "senalar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "preguntando",
+      "set": "calle",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Los árboles se están yendo del pueblo!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "alcalde",
+        "mateo",
+        "luna"
+      ],
+      "expression": "miedo",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "No se van, alcalde. Están buscando agua.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "alcalde"
+      ],
+      "expression": "neutral",
+      "set": "plaza",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "La fuente de la plaza lleva días casi seca.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "abuela"
+      ],
+      "expression": "triste",
+      "set": "plaza_fuente",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Si los árboles buscan agua, ellos saben dónde hay.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Esta noche los seguimos. Sin hacer ruido.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "calle",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "A medianoche, las raíces empezaron a crujir.",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "miedo",
+      "set": "bosque",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "¡CRACK!",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Está caminando! ¡El árbol grande está caminando!",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "noche",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "sorprendido",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Paso a paso, los árboles bajaron hacia el barranco.",
+      "action": "caminar",
+      "mood": "tenso",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Se detuvieron junto a esas piedras enormes.",
+      "action": "senalar",
+      "mood": "neutro",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "preguntando",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Escucha. Debajo de las piedras suena agua.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "noche",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "sorprendido",
+      "set": "bosque",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Era el manantial viejo, tapado por un derrumbe.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Por eso la fuente se secó: el agua quedó atrapada.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "alcalde"
+      ],
+      "expression": "feliz",
+      "set": "plaza_fuente",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Todos a mover piedras! ¡El pueblo entero!",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "alcalde",
+        "panadero",
+        "abuela",
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Piedra por piedra, el manantial volvió a respirar.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna",
+        "panadero",
+        "rosa"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Agua! ¡Está saliendo el agua!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "riendo",
+      "set": "bosque",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "¡SPLASH!",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El arroyo bajó cantando hasta la plaza.",
+      "action": "caminar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "¡La fuente volvió a llenarse!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "abuela"
+      ],
+      "expression": "feliz",
+      "set": "plaza_fuente",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Los árboles nos llevaron al agua. Como siempre.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "abuela",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa noche, cada árbol regresó a su sitio a beber.",
+      "action": "caminar",
+      "mood": "esperanza",
+      "setting": "noche",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Y si un árbol amanece en otro lado, ya sabemos por qué.",
+      "action": "atardecer",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Los árboles de tu pueblo a dónde caminarían? Cuéntame en los comentarios.",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ]
+}

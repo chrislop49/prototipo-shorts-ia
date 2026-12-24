@@ -1,0 +1,489 @@
+{
+  "title": "En este pueblo los espejos guardan el reflejo de ayer",
+  "title_card": "",
+  "part": 0,
+  "description": "El espejo muestra ayer a la misma hora: Mateo encuentra un regalo escondido y algo más importante. #shorts #historia",
+  "tags": [
+    "shorts",
+    "historia",
+    "espejos",
+    "pueblo",
+    "abuela"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, los espejos guardan el reflejo de ayer.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Te miras hoy, y te saluda el tú de ayer.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "interior",
+      "characters": [
+        "mateo"
+      ],
+      "expression": "neutral",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Ayer traía el pelo horrible. Hoy el espejo me lo recuerda.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "interior",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "riendo",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Yo tengo un problema peor: escondí el regalo de mamá.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "triste",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Lo escondí tan bien que ni yo sé dónde está.",
+      "action": "proteger",
+      "mood": "triste",
+      "setting": "interior",
+      "characters": [
+        "mateo"
+      ],
+      "expression": "triste",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¿Cuándo lo escondiste?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "interior",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "preguntando",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Ayer, como a esta hora. Antes de la comida.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "cocina",
+      "motif": "reloj",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Entonces el espejo de ayer lo vio todo.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "feliz",
+      "set": "interior",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Corrieron al espejo grande del pasillo.",
+      "action": "caminar",
+      "mood": "alegre",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Y ahí estaba el Mateo de ayer, de puntitas.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "¡Lo metí en la caja de los zapatos viejos!",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "interior",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Espera. Mira quién más sale en el espejo.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "interior",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "sorprendido",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Ayer, a esa hora, la abuela estaba sola en la cocina.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "sepia",
+      "characters": [
+        "abuela"
+      ],
+      "expression": "triste",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Hoy nadie vino a probar mi sopa.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "sepia",
+      "characters": [
+        "abuela"
+      ],
+      "expression": "triste",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Ayer comimos en la calle y no la invitamos.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "interior",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "triste",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "El espejo no solo guardó tu regalo, Mateo.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "characters": [
+        "luna",
+        "mateo"
+      ],
+      "expression": "neutral",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Guardó lo que no vimos.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "interior",
+      "characters": [
+        "mateo"
+      ],
+      "expression": "triste",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Mateo sacó el regalo de la caja de zapatos.",
+      "action": "llegar",
+      "mood": "esperanza",
+      "setting": "interior",
+      "characters": [
+        "mateo"
+      ],
+      "expression": "feliz",
+      "set": "interior",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Pero primero, abuela: hoy tu sopa es el plato principal.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "mateo",
+        "abuela"
+      ],
+      "expression": "feliz",
+      "set": "cocina",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "¿Y eso? ¿Vinieron todos?",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "mateo",
+        "luna",
+        "rosa"
+      ],
+      "expression": "sorprendido",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "rosa",
+      "text": "Y traje el postre, como antes.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "rosa",
+        "abuela"
+      ],
+      "expression": "feliz",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa tarde la cocina se llenó como en los viejos tiempos.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "abuela",
+        "mateo",
+        "luna",
+        "rosa"
+      ],
+      "expression": "feliz",
+      "set": "cocina",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Mañana el espejo mostrará una cocina llena.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "abuela",
+        "mateo"
+      ],
+      "expression": "riendo",
+      "set": "cocina",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "mateo",
+      "text": "Que así se vea siempre el ayer.",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna",
+        "abuela"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "¿Qué te mostraría tu espejo de ayer? Cuéntame en los comentarios.",
+      "action": "atardecer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "mateo",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ]
+}
