@@ -225,6 +225,11 @@ function windowOnWall(g, x, y, z, w = 2.2, h = 2.6) {
 
 // ------------------------------------------------------------ personajes
 const CAST = {
+  // v20 MAIN de El Pueblo Raro: Chris (foto de Christian 24 dic 2026;
+  // pelo CAFE ondulado/revuelto, lentes negros grandes, chamarra de
+  // mezclilla clara sobre playera gris, pantalon negro roto y holgado,
+  // guitarra electrica firma. SIN orejas/nariz de perro del filtro.)
+  chris:   { h: 2.65, shirt: 0x8a8f94, pants: 0x17181c, skin: 0xf0c8a0, hair: 0x6b4423, hat: 'wavy', glasses: 2, jacket: 0xa8c4d4, ripped: 1, baggy: 1, guitar: 1, sharpJaw: 1 },
   nico:    { h: 2.35, shirt: 0x14a5af, pants: 0x23375f, skin: 0xf2c49b, hat: 'fedora', hatC: 0x147885, tie: 0xf5505a, vest: 0x195a6e, glasses: 1, freckles: 1, scarf: 0xf5465a },
   luna:    { h: 1.95, shirt: 0xffcd23, pants: 0xfa55af, skin: 0xf6cfa8, hair: 0xfa50cd, hat: 'spiky', wings: 1, freckles: 1, lashes: 1 },
   mateo:   { h: 3.55, shirt: 0x23cd78, pants: 0x375ff5, skin: 0xe8b48c, cap: 0xf53746, vest: 0x2d46a0, backpack: 1, freckles: 1 },
@@ -240,11 +245,11 @@ const CAST = {
   abuela:  { h: 2.45, shirt: 0xf5c8dc, pants: 0xaa82be, skin: 0xf0be9b, hair: 0xf0f0f5, hat: 'bun', skirt: 0xbe96d7, apron: 0xfffaf0, glasses: 1, lashes: 1, scarf: 0xf55a78 },
   panadero:{ h: 2.75, shirt: 0xfff5e6, pants: 0x966948, skin: 0xe8b28a, hat: 'chef', hatC: 0xffffff, beard: 0x463228, apron: 0xffd678, mustache: 1 },
 };
-const LABEL = { narrador: 'Narrador', fuente: 'La fuente', nico: 'Nico', luna: 'Luna', mateo: 'Mateo',
+const LABEL = { narrador: 'Narrador', fuente: 'La fuente', chris: 'Chris', nico: 'Nico', luna: 'Luna', mateo: 'Mateo',
   pedro: 'Don Pedro', rosa: 'Doña Rosa', luis: 'Luis', tomas: 'Tomás', sofia: 'Sofía',
   nene: 'El nene', perro: 'Toby', maestra: 'La maestra', alcalde: 'El alcalde',
   chofer: 'Don Jorge', abuela: 'La abuela', panadero: 'Don Beto' };
-const CHIP = { fuente: '#7fe3ff', nico: '#8ef0e6', luna: '#ff9ed2', alcalde: '#ffb26b',
+const CHIP = { chris: '#ffd94d', fuente: '#7fe3ff', nico: '#8ef0e6', luna: '#ff9ed2', alcalde: '#ffb26b',
   abuela: '#ffc7dd', tomas: '#ffd94d', maestra: '#ffcf87', narrador: '#d7e6ff' };
 
 function buildCharacter(id) {
@@ -254,8 +259,14 @@ function buildCharacter(id) {
   const skin = mat(d.skin), shirt = mat(d.shirt), pants = mat(d.pants);
   const legL = new THREE.Group(), legR = new THREE.Group();
   legL.position.set(-0.24 * u, H * 0.42, 0); legR.position.set(0.24 * u, H * 0.42, 0);
-  [legL, legR].forEach((leg) => {
-    leg.add(box(0.4 * u, H * 0.42, 0.44 * u, pants, 0, -H * 0.21, 0));
+  [legL, legR].forEach((leg, li) => {
+    const lw = d.baggy ? 0.56 : 0.4; // pantalon holgado del main
+    leg.add(box(lw * u, H * 0.42, (lw + 0.06) * u, pants, 0, -H * 0.21, 0));
+    if (d.ripped) { // rotos: piel asomando en rodilla y muslo
+      leg.add(box(0.3 * u, 0.2 * u, 0.05 * u, skin, (li ? -0.06 : 0.08) * u, -H * 0.24, (lw / 2 + 0.04) * u));
+      leg.add(box(0.22 * u, 0.14 * u, 0.05 * u, skin, (li ? 0.1 : -0.08) * u, -H * 0.1, (lw / 2 + 0.04) * u));
+      leg.add(box(0.34 * u, 0.05 * u, 0.05 * u, mat(0x3a3b42), 0, -H * 0.155, (lw / 2 + 0.04) * u));
+    }
     leg.add(box(0.46 * u, 0.18 * u, 0.72 * u, mat(0x2b2b33), 0, -H * 0.42 + 0.09 * u, 0.1 * u));
     g.add(leg);
   });
@@ -266,6 +277,37 @@ function buildCharacter(id) {
   const torso = new THREE.Group(); torso.position.y = H * 0.42; g.add(torso);
   torso.add(box(1.05 * u, H * 0.34, 0.62 * u, shirt, 0, H * 0.17, 0));
   torso.add(box(1.08 * u, 0.16 * u, 0.65 * u, mat(0x33333d), 0, 0.05 * u, 0)); // cinturón
+  if (d.jacket) { // chamarra abierta: paneles, espalda, cuello, botones
+    const jm = mat(d.jacket), jd = mat(0x7fa3ba);
+    [-1, 1].forEach((sd) => {
+      torso.add(box(0.34 * u, H * 0.34, 0.1 * u, jm, sd * 0.4 * u, H * 0.17, 0.3 * u));
+      const col = box(0.3 * u, 0.34 * u, 0.09 * u, jd, sd * 0.34 * u, H * 0.335, 0.33 * u);
+      col.rotation.z = sd * 0.5; torso.add(col);
+      torso.add(box(0.26 * u, 0.2 * u, 0.06 * u, jd, sd * 0.42 * u, H * 0.1, 0.37 * u)); // bolsa
+      for (let bi = 0; bi < 3; bi++)
+        torso.add(sph(0.045 * u, mat(0xd8dee2), sd * 0.26 * u, H * (0.08 + bi * 0.1), 0.37 * u, 8));
+    });
+    torso.add(box(1.12 * u, H * 0.34, 0.12 * u, jm, 0, H * 0.17, -0.3 * u));
+    torso.add(box(1.14 * u, 0.14 * u, 0.68 * u, jd, 0, H * 0.345, 0)); // hombros/cuello
+  }
+  if (d.guitar) { // guitarra electrica firma a la espalda, diagonal
+    const gt = new THREE.Group();
+    const bodyM = mat(0x1c1c22), darkM = mat(0x2b2b33); // guitarra electrica NEGRA
+    const b1 = sph(0.52 * u, bodyM, 0, -0.35 * u, 0, 18); b1.scale.set(1, 1.15, 0.32); gt.add(b1);
+    const b2 = sph(0.4 * u, bodyM, 0.12 * u, 0.18 * u, 0, 16); b2.scale.set(1, 1.1, 0.32); gt.add(b2);
+    gt.add(box(0.34 * u, 0.5 * u, 0.1 * u, mat(0xf2ead8), 0.02 * u, -0.18 * u, -0.14 * u)); // golpeador
+    gt.add(box(0.3 * u, 0.1 * u, 0.08 * u, darkM, 0, -0.42 * u, -0.16 * u)); // pastilla
+    const neck = box(0.16 * u, 1.5 * u, 0.09 * u, mat(0x8a5a34), 0.22 * u, 1.05 * u, 0);
+    neck.rotation.z = -0.1; gt.add(neck);
+    gt.add(box(0.2 * u, 0.42 * u, 0.1 * u, darkM, 0.3 * u, 1.92 * u, 0)); // pala
+    for (let si = 0; si < 3; si++)
+      gt.add(box(0.025 * u, 2.1 * u, 0.02 * u, mat(0xe8e8e8), (si - 1) * 0.06 * u + 0.1 * u, 0.55 * u, -0.17 * u));
+    gt.position.set(-0.18 * u, H * 0.14, -0.52 * u);
+    gt.rotation.z = 0.62; gt.rotation.y = Math.PI;
+    torso.add(gt);
+    const strap = box(0.16 * u, H * 0.44, 0.05 * u, mat(0x33333d), 0, H * 0.18, 0.36 * u);
+    strap.rotation.z = 0.62; torso.add(strap); // correa al pecho
+  }
   if (d.vest) torso.add(box(1.1 * u, H * 0.3, 0.2 * u, mat(d.vest), 0, H * 0.18, -0.24 * u));
   if (d.apron) {
     torso.add(box(0.8 * u, H * 0.3, 0.08 * u, mat(d.apron), 0, H * 0.15, 0.34 * u));
@@ -293,13 +335,24 @@ function buildCharacter(id) {
   const armL = new THREE.Group(), armR = new THREE.Group();
   armL.position.set(-0.66 * u, H * 0.31, 0); armR.position.set(0.66 * u, H * 0.31, 0);
   [armL, armR].forEach((arm) => {
-    arm.add(box(0.34 * u, H * 0.3, 0.38 * u, shirt, 0, -H * 0.15, 0));
+    arm.add(box(0.34 * u, H * 0.3, 0.38 * u, d.jacket ? mat(d.jacket) : shirt, 0, -H * 0.15, 0));
     arm.add(box(0.36 * u, 0.34 * u, 0.4 * u, skin, 0, -H * 0.3 - 0.14 * u, 0));
     torso.add(arm);
   });
   const head = new THREE.Group(); head.position.y = H * 0.36; torso.add(head);
   const hs = 0.92 * u;
-  head.add(box(hs, hs, hs * 0.92, skin, 0, hs / 2, 0));
+  if (d.sharpJaw) { // mandibula en V suave, barbilla puntiaguda, no cuadrada ni redonda
+    head.add(box(hs, hs * 0.72, hs * 0.92, skin, 0, hs * 0.64, 0)); // craneo
+    const jaw = mesh(new THREE.CylinderGeometry(hs * 0.64, hs * 0.16, hs * 0.46, 4), skin, 0, hs * 0.18, 0);
+    jaw.rotation.y = Math.PI / 4; jaw.scale.z = 0.92; head.add(jaw); // barbilla en punta
+    [-1, 1].forEach((sd) => { // mejillas que bajan en diagonal a la V
+      const cheek = box(0.2 * u, hs * 0.46, hs * 0.78, skin, sd * hs * 0.34, hs * 0.28, 0);
+      cheek.rotation.z = sd * 0.55; head.add(cheek);
+    });
+  } else {
+    head.add(box(hs, hs, hs * 0.92, skin, 0, hs / 2, 0));
+  }
+  // SIN barba (diseno final de Christian, 24 dic 2026)
   const eyeMat = mat(0x1c2430);
   const eyeL = box(0.13 * u, 0.24 * u, 0.05 * u, eyeMat, -0.21 * u, hs * 0.56, hs * 0.47);
   const eyeR = eyeL.clone(); eyeR.position.x = 0.21 * u;
@@ -320,7 +373,18 @@ function buildCharacter(id) {
   });
   if (d.beard) head.add(box(hs * 0.94, hs * 0.42, 0.16 * u, mat(d.beard), 0, hs * 0.16, hs * 0.42));
   if (d.mustache) head.add(box(0.52 * u, 0.13 * u, 0.08 * u, mat(d.beard || 0x3a2a20), 0, hs * 0.33, hs * 0.48));
-  if (d.glasses) {
+  if (d.glasses === 2) { // lentes negros GRANDES cuadrados (main)
+    const gm = mat(0x14141a);
+    [-0.23, 0.23].forEach((x) => {
+      const fw = 0.42 * u, fh = 0.4 * u, ft = 0.07 * u, fz = hs * 0.5;
+      head.add(box(fw, ft, 0.06 * u, gm, x * u, hs * 0.56 + fh / 2, fz));
+      head.add(box(fw, ft, 0.06 * u, gm, x * u, hs * 0.56 - fh / 2, fz));
+      head.add(box(ft, fh, 0.06 * u, gm, x * u - fw / 2, hs * 0.56, fz));
+      head.add(box(ft, fh, 0.06 * u, gm, x * u + fw / 2, hs * 0.56, fz));
+      head.add(box(0.06 * u, 0.06 * u, hs * 0.55, gm, x * u + Math.sign(x) * fw / 2, hs * 0.72, hs * 0.22)); // patilla
+    });
+    head.add(box(0.18 * u, 0.07 * u, 0.06 * u, gm, 0, hs * 0.72, hs * 0.5)); // puente
+  } else if (d.glasses) {
     const gm = mat(0x23232e);
     [-0.21, 0.21].forEach((x) => {
       const ring = mesh(new THREE.TorusGeometry(0.19 * u, 0.035 * u, 8, 20), gm, x * u, hs * 0.56, hs * 0.5);
@@ -329,7 +393,23 @@ function buildCharacter(id) {
     head.add(box(0.16 * u, 0.05 * u, 0.05 * u, gm, 0, hs * 0.6, hs * 0.5));
   }
   const hairMat = mat(d.hair || 0x3a2a20);
-  if (d.hat === 'bun') {
+  if (d.hat === 'wavy') { // pelo CAFE ondulado y revuelto (main)
+    head.add(box(hs * 1.02, hs * 0.22, hs * 0.96, hairMat, 0, hs * 1.02, -0.1 * u));
+    for (let i = 0; i < 7; i++) { // ondas del frente, desparejas
+      const wx = (-0.42 + i * 0.14) * u, wy = hs * (1.22 + (i % 2) * 0.12);
+      const wv = sph(0.23 * u, hairMat, wx, wy, hs * 0.36, 10);
+      wv.scale.set(1, 0.85, 0.8); head.add(wv);
+      const tuft = cone(0.13 * u, 0.42 * u, hairMat, wx, wy + 0.24 * u, hs * 0.16, 7);
+      tuft.rotation.z = (i - 3) * 0.22; head.add(tuft);
+    }
+    [-1, 1].forEach((sd) => { // mechones laterales hasta las orejas
+      for (let j = 0; j < 3; j++) {
+        const lock = sph(0.24 * u, hairMat, sd * hs * 0.54, hs * (1.0 - j * 0.24), (0.16 - j * 0.14) * u, 10);
+        lock.scale.set(0.65, 1.05, 0.9); head.add(lock);
+      }
+    });
+    head.add(box(hs * 1.04, hs * 0.62, 0.2 * u, hairMat, 0, hs * 0.78, -hs * 0.46)); // nuca
+  } else if (d.hat === 'bun') {
     head.add(box(hs * 1.02, hs * 0.34, hs * 0.96, hairMat, 0, hs * 0.92, -0.03 * u));
     head.add(sph(0.3 * u, hairMat, 0, hs * 1.18, -0.18 * u, 12));
   } else if (d.hat === 'spiky') {
@@ -967,12 +1047,12 @@ function layout(cfg) {
       yaw: -side * 0.38,
     };
   });
-  // Tomás y Luna en la plaza: frente a frente al centro, el resto
+  // Chris y Luna en la plaza: frente a frente al centro, el resto
   // a los lados (también cuando hay más gente en la escena)
-  if (fountainSetName && ids.includes('tomas') && ids.includes('luna')) {
-    pos.tomas = { x: -0.78, z: 4.5, yaw: 0.5 };
+  if (fountainSetName && ids.includes('chris') && ids.includes('luna')) {
+    pos.chris = { x: -0.78, z: 4.5, yaw: 0.5 };
     pos.luna = { x: 0.78, z: 4.5, yaw: -0.5 };
-    ids.filter((id) => id !== 'tomas' && id !== 'luna')
+    ids.filter((id) => id !== 'chris' && id !== 'luna')
       .forEach((id, i) => {
         const side = i % 2 === 0 ? -1 : 1;
         pos[id] = { x: side * (3.4 + Math.floor(i / 2) * 1.9),
@@ -1123,6 +1203,13 @@ function actActor(a, id, cfg, t, p, isHero, base) {
         u.armR.rotation.x = -2.9 - Math.sin(t * 7) * 0.3;
         u.armL.rotation.z = 0.5; u.armR.rotation.z = -0.5;
       }
+      break;
+    }
+    case 'tocar': { // Chris rasguea: mano derecha en circulos, cabeza al ritmo
+      if (u.armR) { u.armR.rotation.x = -0.85 + Math.sin(t * 10) * 0.35; u.armR.rotation.z = -0.55; }
+      if (u.armL) { u.armL.rotation.x = -1.15; u.armL.rotation.z = 0.85; }
+      if (u.head) { u.head.rotation.z = Math.sin(t * 5) * 0.1; u.head.rotation.x = 0.12; }
+      a.position.y = Math.abs(Math.sin(t * 5)) * 0.09;
       break;
     }
     case 'leer': {
