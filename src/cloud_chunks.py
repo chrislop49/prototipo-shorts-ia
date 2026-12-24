@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""v18: render Three.js en paralelo por pedazos para GitHub Actions.
+"""v19: producción diaria automática (5 videos/día) sobre el render
+Three.js en paralelo por pedazos de la v18 para GitHub Actions.
 
 La corrida cloud #4 (24 dic 2026) fue cancelada por GitHub tras 2 h:
 un solo job renderizando ~2200 frames sin GPU (y con 2 workers de
@@ -20,6 +21,13 @@ Tres pasos (los corre .github/workflows/daily.yml):
   assemble  Une los chunk-*.mp4 con ffmpeg y mezcla el audio
             (mismas voces y música que el render local).
 
+v19: el workflow corre 5 veces al día (7:00, 10:00, 13:00, 16:00 y
+19:00 CDMX). Cada corrida programada elige una historia distinta de
+guiones/ con semilla determinista (fecha CDMX + hora de la corrida),
+sin repetir en el día, y deja el video como artefacto privado. Si
+existen los secretos YOUTUBE_* también lo sube a YouTube SIEMPRE en
+privado; si faltan, no falla: solo queda el artefacto.
+
 Uso local de prueba:
     python src/cloud_chunks.py prepare --script-file guiones/08-....json \
         --name prueba --fps 15 --chunks 10
@@ -34,7 +42,7 @@ import os
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -47,6 +55,66 @@ OUT = r.OUT
 # Chrome peleando consigo mismo. 15 fps = igual a lo que ya aprobó.
 DEFAULT_FPS = 15
 DEFAULT_CHUNKS = 10
+
+# --- v19: horarios y rotación -------------------------------------
+# CDMX es UTC-6 todo el año (México ya no usa horario de verano) y
+# GitHub Actions programa los cron SIEMPRE en UTC. Conversión:
+#   7:00 CDMX = 13:00 UTC    10:00 CDMX = 16:00 UTC
+#  13:00 CDMX = 19:00 UTC    16:00 CDMX = 22:00 UTC
+#  19:00 CDMX = 01:00 UTC del día siguiente
+CDMX_OFFSET = timedelta(hours=-6)
+# (cron UTC exacto, hora CDMX) en orden de corrida del día.
+SLOTS = (
+    ("0 13 * * *", 7),
+    ("0 16 * * *", 10),
+    ("0 19 * * *", 13),
+    ("0 22 * * *", 16),
+    ("0 1 * * *", 19),
+)
+# Las 10 historias en rotación (las mismas plantillas de robot3d).
+ROTATION_FILES = tuple(f"guiones/{n}" for n in r._TEMPLATE_FILES)
+YOUTUBE_SECRETS = ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET",
+                   "YOUTUBE_REFRESH_TOKEN")
+
+
+def slot_for_cron(cron: str) -> int:
+    """Índice de corrida (0-4) según el cron que disparó el workflow.
+
+    Se usa github.event.schedule y no la hora real porque GitHub
+    puede retrasar el arranque; el cron identifica la corrida.
+    """
+    crons = [c for c, _h in SLOTS]
+    if cron not in crons:
+        raise ValueError(f"cron no reconocido: {cron!r}")
+    return crons.index(cron)
+
+
+def cdmx_now(now_utc: datetime | None = None) -> datetime:
+    now = now_utc or datetime.now(timezone.utc)
+    return now.astimezone(timezone(CDMX_OFFSET))
+
+
+def pick_rotation(day: date, slot: int) -> str:
+    """Historia de la corrida `slot` del día `day` (fecha CDMX).
+
+    Semilla determinista: se baraja la lista de 10 historias con la
+    fecha y cada corrida toma una posición distinta, así las 5 del
+    día nunca se repiten y el orden cambia de un día a otro.
+    """
+    import random
+    files = list(ROTATION_FILES)
+    random.Random(day.isoformat()).shuffle(files)
+    return files[slot % len(files)]
+
+
+def scheduled_name(day: date, slot: int) -> str:
+    """Nombre único por corrida: fecha CDMX + hora de la corrida."""
+    return f"short-{day.isoformat()}-{SLOTS[slot][1]:02d}00"
+
+
+def youtube_secrets_present(env=None) -> bool:
+    env = os.environ if env is None else env
+    return all(env.get(k) for k in YOUTUBE_SECRETS)
 
 
 def chunk_ranges(total_frames: int, chunks: int) -> list[tuple[int, int]]:
@@ -67,6 +135,23 @@ def _work(name: str) -> Path:
 
 
 def prepare(args) -> int:
+    if getattr(args, "scheduled_cron", None):
+        # Corrida programada: historia de la rotación y nombre único
+        # salen de la fecha CDMX + el cron que disparó el workflow.
+        slot = slot_for_cron(args.scheduled_cron)
+        # La corrida de las 19:00 CDMX cae 01:00 UTC del día
+        # siguiente; al convertir a CDMX la fecha ya es la correcta.
+        day = cdmx_now().date()
+        args.script_file = pick_rotation(day, slot)
+        args.name = scheduled_name(day, slot)
+        print(f"Corrida programada {slot + 1}/5 · {day} "
+              f"{SLOTS[slot][1]:02d}:00 CDMX · {args.script_file}",
+              flush=True)
+    # El workflow lee el nombre final de aquí (prepare lo decide).
+    gh_out = os.environ.get("GITHUB_OUTPUT")
+    if gh_out:
+        with open(gh_out, "a", encoding="utf-8") as fh:
+            fh.write(f"name={args.name}\n")
     work = _work(args.name)
     audio_dir = work / "audio"
     work.mkdir(parents=True, exist_ok=True)
@@ -204,18 +289,42 @@ def assemble(args) -> int:
           f"{video.stat().st_size / 1e6:.1f} MB)", flush=True)
 
     if args.upload:
-        # Siempre privado: Christian revisa y publica él.
+        # Siempre privado: Christian revisa y publica él. Nada
+        # público nunca en corridas programadas (ni manuales).
         os.environ["YOUTUBE_PRIVACY"] = "private"
-        from youtube_upload import upload
-        print("Subiendo a YouTube (privado)…", flush=True)
-        vid = upload(video, meta)
-        print(f"Subido en privado: https://youtu.be/{vid}")
+        if not youtube_secrets_present():
+            # Sin secretos la corrida NO falla: el video ya quedó
+            # como artefacto privado en GitHub para revisarlo.
+            faltan = [k for k in YOUTUBE_SECRETS
+                      if not os.environ.get(k)]
+            print("::warning::Sin secretos de YouTube "
+                  f"({', '.join(faltan)}): no se sube a YouTube; "
+                  "el video queda como artefacto privado en GitHub.",
+                  flush=True)
+            meta["youtube"] = "sin-secretos"
+        else:
+            try:
+                from youtube_upload import upload
+                print("Subiendo a YouTube (privado)…", flush=True)
+                vid = upload(video, meta)
+                meta["youtube"] = f"https://youtu.be/{vid}"
+                print(f"Subido en privado: {meta['youtube']}")
+            except Exception as e:  # noqa: BLE001
+                # Un fallo de subida no mata la corrida ni pierde el
+                # video: queda el artefacto y el aviso en el log.
+                print(f"::warning::La subida a YouTube falló ({e}); "
+                      "el video queda como artefacto privado en "
+                      "GitHub.", flush=True)
+                meta["youtube"] = f"error: {e}"
+        (work / "metadata.json").write_text(
+            json.dumps(meta, ensure_ascii=False, indent=2),
+            encoding="utf-8")
     return 0
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        description="Render Three.js en pedazos paralelos (v18).")
+        description="Render Three.js en pedazos paralelos (v19 diaria).")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("prepare")
@@ -228,6 +337,9 @@ def main(argv=None):
     p.add_argument("--fps", type=int, default=DEFAULT_FPS)
     p.add_argument("--chunks", type=int, default=DEFAULT_CHUNKS)
     p.add_argument("--script-file", default=None)
+    p.add_argument("--scheduled-cron", default=None,
+                   help="cron UTC que disparó el workflow; elige "
+                        "historia de la rotación y nombre único")
     p.set_defaults(fn=prepare)
 
     p = sub.add_parser("chunk")
@@ -238,7 +350,7 @@ def main(argv=None):
     p = sub.add_parser("assemble")
     p.add_argument("--name", required=True)
     p.add_argument("--upload", action="store_true",
-                   help="sube a YouTube SIEMPRE en privado")
+                   help="sube a YouTube SIEMPRE en privado si existen los secretos YOUTUBE_*; si faltan, solo deja el artefacto")
     p.set_defaults(fn=assemble)
 
     args = ap.parse_args(argv)
