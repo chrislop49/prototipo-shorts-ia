@@ -64,12 +64,16 @@ DEFAULT_CHUNKS = 10
 #  19:00 CDMX = 01:00 UTC del día siguiente
 CDMX_OFFSET = timedelta(hours=-6)
 # (cron UTC exacto, hora CDMX) en orden de corrida del día.
+# v24: 8 corridas diarias cada 2 horas, 7:00-21:00 CDMX
 SLOTS = (
     ("0 13 * * *", 7),
-    ("0 16 * * *", 10),
+    ("0 15 * * *", 9),
+    ("0 17 * * *", 11),
     ("0 19 * * *", 13),
-    ("0 22 * * *", 16),
+    ("0 21 * * *", 15),
+    ("0 23 * * *", 17),
     ("0 1 * * *", 19),
+    ("0 3 * * *", 21),
 )
 # Las 10 historias en rotación (las mismas plantillas de robot3d).
 ROTATION_FILES = tuple(f"guiones/{n}" for n in r._TEMPLATE_FILES)
