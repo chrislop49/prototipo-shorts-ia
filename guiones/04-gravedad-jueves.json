@@ -16,7 +16,7 @@
     {
       "speaker": "narrador",
       "text": "En este pueblo, la gravedad se apagaba todos los jueves.",
-      "action": "grupo",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "calle_colores",
@@ -33,7 +33,7 @@
     {
       "speaker": "nico",
       "text": "¿Por qué todos flotan como globos en la calle?",
-      "action": "hablar",
+      "action": "flotar",
       "mood": "neutro",
       "setting": "dia",
       "set": "calle_colores",
@@ -49,7 +49,7 @@
     {
       "speaker": "luna",
       "text": "Porque la luna se acerca a saludar y nos jala tantito.",
-      "action": "senalar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "calle_colores",
@@ -65,7 +65,7 @@
     {
       "speaker": "narrador",
       "text": "En la escuela, los jueves la clase era en el techo.",
-      "action": "grupo",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "salon",
@@ -82,7 +82,7 @@
     {
       "speaker": "maestra",
       "text": "Pupitres amarrados, niños amarrados. Como cada jueves.",
-      "action": "hablar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "salon",
@@ -98,7 +98,7 @@
     {
       "speaker": "tomas",
       "text": "¡Yo escribo flotando y me sale la letra bonita!",
-      "action": "celebrar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "escuela",
@@ -114,7 +114,7 @@
     {
       "speaker": "narrador",
       "text": "El autobús de los jueves no rodaba: navegaba por el aire.",
-      "action": "llegar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "autobus",
@@ -147,7 +147,7 @@
     {
       "speaker": "luis",
       "text": "¡Los jueves el pan vuela solo hasta tu casa!",
-      "action": "tienda",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "mercado",
@@ -163,7 +163,7 @@
     {
       "speaker": "rosa",
       "text": "Y la fruta se acomoda sola en el puesto, mijo.",
-      "action": "hablar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "mercado",
@@ -179,7 +179,7 @@
     {
       "speaker": "abuela",
       "text": "En mi cocina, la sopa flota y se sirve sola.",
-      "action": "hablar",
+      "action": "flotar",
       "mood": "alegre",
       "setting": "dia",
       "set": "cocina",
@@ -195,7 +195,7 @@
     {
       "speaker": "narrador",
       "text": "Pero un jueves, el nene flotó demasiado alto.",
-      "action": "grupo",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "dia",
       "set": "calle_colores",
@@ -212,7 +212,7 @@
     {
       "speaker": "nene",
       "text": "¡Alto! ¡Alto!",
-      "action": "huir",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "dia",
       "set": "calle_colores",
@@ -228,7 +228,7 @@
     {
       "speaker": "rosa",
       "text": "¡Mi nene! ¡Alguien que lo agarre, por favor!",
-      "action": "huir",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "dia",
       "set": "calle_colores",
@@ -245,7 +245,7 @@
     {
       "speaker": "chris",
       "text": "¡Yo salto! ¡Casi lo alcanzo... casi!",
-      "action": "proteger",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "dia",
       "set": "calle_colores",
@@ -262,7 +262,7 @@
     {
       "speaker": "narrador",
       "text": "Chris saltó tan alto que también se quedó flotando.",
-      "action": "magia",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "atardecer",
       "set": "calle_colores",
@@ -279,7 +279,7 @@
     {
       "speaker": "perro",
       "text": "¡Guau guau!",
-      "action": "rescatar",
+      "action": "flotar",
       "mood": "tenso",
       "setting": "atardecer",
       "set": "calle_colores",
@@ -296,7 +296,7 @@
     {
       "speaker": "narrador",
       "text": "Toby voló, los amarró con su capa y bajó despacito.",
-      "action": "rescatar",
+      "action": "flotar",
       "mood": "esperanza",
       "setting": "atardecer",
       "set": "plaza",
@@ -366,7 +366,7 @@
     {
       "speaker": "narrador",
       "text": "¿Qué harías tú si la gravedad se apagara un día?",
-      "action": "atardecer",
+      "action": "flotar",
       "mood": "esperanza",
       "setting": "atardecer",
       "set": "calle_colores",
