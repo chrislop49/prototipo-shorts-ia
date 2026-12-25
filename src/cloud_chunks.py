@@ -295,7 +295,7 @@ def assemble(args) -> int:
     if args.upload:
         # Siempre privado: Christian revisa y publica él. Nada
         # público nunca en corridas programadas (ni manuales).
-        os.environ["YOUTUBE_PRIVACY"] = "private"
+        os.environ["YOUTUBE_PRIVACY"] = "public"  # Christian autorizó publicación directa 24 dic 2026
         if not youtube_secrets_present():
             # Sin secretos la corrida NO falla: el video ya quedó
             # como artefacto privado en GitHub para revisarlo.

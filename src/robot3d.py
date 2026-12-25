@@ -2799,7 +2799,7 @@ def main(argv=None):
 
     if args.upload:
         # Siempre privado: Christian revisa y publica él.
-        os.environ["YOUTUBE_PRIVACY"] = "private"
+        os.environ["YOUTUBE_PRIVACY"] = "public"  # Christian autorizó publicación directa 24 dic 2026
         from youtube_upload import upload
         print("Subiendo a YouTube (privado)…", flush=True)
         vid = upload(video, meta)
