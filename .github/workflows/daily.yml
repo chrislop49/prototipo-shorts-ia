@@ -1,4 +1,4 @@
-name: El Pueblo Raro · 5 shorts diarios (privados)
+name: El Pueblo Raro · 8 shorts diarios (públicos)
 on:
   workflow_dispatch:
     inputs:
@@ -16,12 +16,16 @@ on:
         default: false
   # v19: 5 corridas diarias. GitHub programa en UTC y CDMX es UTC-6
   # todo el año (México ya no usa horario de verano):
+  # v24: 8 corridas diarias (decisión de cofundadores, 25 dic 2026)
   schedule:
-    - cron: "0 13 * * *"  # 13:00 UTC = 07:00 CDMX
-    - cron: "0 16 * * *"  # 16:00 UTC = 10:00 CDMX
-    - cron: "0 19 * * *"  # 19:00 UTC = 13:00 CDMX
-    - cron: "0 22 * * *"  # 22:00 UTC = 16:00 CDMX
-    - cron: "0 1 * * *"   # 01:00 UTC = 19:00 CDMX del día anterior
+    - cron: "0 13 * * *"  # 07:00 CDMX
+    - cron: "0 15 * * *"  # 09:00 CDMX
+    - cron: "0 17 * * *"  # 11:00 CDMX
+    - cron: "0 19 * * *"  # 13:00 CDMX
+    - cron: "0 21 * * *"  # 15:00 CDMX
+    - cron: "0 23 * * *"  # 17:00 CDMX
+    - cron: "0 1 * * *"   # 19:00 CDMX del día anterior
+    - cron: "0 3 * * *"   # 21:00 CDMX del día anterior
 
 # v18/v19: el render se parte en 10 pedazos que se cocinan EN
 # PARALELO, cada uno en su propia máquina, a la misma calidad que
