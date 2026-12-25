@@ -42,7 +42,7 @@ def test_parse_json_con_markdown_y_reparaciones():
 
 def test_accion_y_personaje_invalidos_caen_a_seguros():
     script = validate_script({"scenes": [
-        _scene(speaker="batman", action="volar", characters=["superman"],
+        _scene(speaker="batman", action="bailar_breakdance", characters=["superman"],
                text=f"Escena distinta número {i} del pueblo.")
         for i in range(9)]})
     scene = script["scenes"][0]
@@ -758,3 +758,11 @@ def test_v21_metadatos_virales_y_captions(tmp_path):
     assert valid["hook_title"].startswith("¿Y si la gravedad")
     assert "#ElPuebloRaro" in valid["description"]
     assert captions(valid["title"])["hashtags"]["tiktok"]
+
+
+def test_flotar_es_accion_valida_y_volar_alias():
+    script = validate_script({"scenes": [
+        _scene(speaker="chris", action="volar", characters=["chris", "nene"],
+               text=f"Chris flota en el aire escena {i} del pueblo.")
+        for i in range(9)]})
+    assert script["scenes"][0]["action"] == "flotar"
