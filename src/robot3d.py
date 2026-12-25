@@ -82,7 +82,7 @@ DISPLAY = {"chris": "Chris", "narrador": "Narrador", "mateo": "Mateo", "luna": "
 ACTIONS = ("caminar", "saludar", "hablar", "grupo", "senalar", "huir",
            "proteger", "caer", "celebrar", "tienda", "bosque",
            "llegar", "despedida", "atardecer", "rescatar", "magia",
-           "leer", "tocar")
+           "leer", "tocar", "flotar")
 MOODS = ("alegre", "triste", "tenso", "esperanza", "neutro")
 SETTINGS = ("dia", "atardecer", "noche", "tormenta", "interior",
             "nieve", "sepia")
@@ -175,7 +175,7 @@ def infer_expression(action, mood, text="", speaker=""):
                  "celebrar": "riendo", "despedida": "triste",
                  "senalar": "sorprendido", "saludar": "feliz",
                  "atardecer": "feliz", "rescatar": "sorprendido",
-                 "magia": "sorprendido"}
+                 "magia": "sorprendido", "flotar": "sorprendido"}
     if action in by_action:
         return by_action[action]
     return {"alegre": "feliz", "esperanza": "feliz", "triste": "triste",
@@ -507,7 +507,8 @@ _ALIASES = {
     "narrator": "narrador", "don pedro": "pedro", "doña rosa": "rosa",
     "dona rosa": "rosa", "tomás": "tomas", "sofía": "sofia",
     "señalar": "senalar", "apuntar": "senalar", "correr": "huir",
-    "escapar": "huir", "fiesta": "celebrar", "abrazo": "celebrar",
+    "escapar": "huir", "fiesta": "celebrar", "abrazo": "celebrar", "volar": "flotar",
+    "flotando": "flotar", "en el aire": "flotar",
     "day": "dia", "día": "dia", "sunset": "atardecer",
     "dusk": "atardecer", "night": "noche", "storm": "tormenta",
     "indoor": "interior", "casa": "interior", "snow": "nieve",
