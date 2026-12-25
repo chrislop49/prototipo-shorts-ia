@@ -1100,7 +1100,7 @@ function actActor(a, id, cfg, t, p, isHero, base) {
   if (id === 'perro') {
     a.rotation.y = base.yaw + Math.PI / 2 - 0.4;
     const run = ['caminar', 'huir', 'rescatar', 'llegar', 'despedida'].includes(act);
-    const flies = ['magia', 'rescatar'].includes(act);
+    const flies = ['magia', 'rescatar', 'flotar'].includes(act);
     if (run) {
       const dir = act === 'despedida' ? 1 : -1;
       a.position.x = base.x + dir * (p - 0.5) * 7 * (isHero ? 1 : 0.4);
@@ -1113,7 +1113,7 @@ function actActor(a, id, cfg, t, p, isHero, base) {
     }
     u.tail.rotation.y = Math.sin(t * 9) * 0.55;
     u.head.rotation.z = speaking ? Math.sin(t * 13) * 0.12 : Math.sin(t * 2) * 0.05;
-    u.stars.visible = act === 'magia' || act === 'rescatar';
+    u.stars.visible = ['magia', 'rescatar', 'flotar'].includes(act);
     if (u.stars.visible) u.stars.children.forEach((st) => {
       const ang = st.userData.a + t * 2.4;
       st.position.set(Math.cos(ang) * 1.25, 1.5 + Math.sin(t * 3 + st.userData.a) * 0.4, Math.sin(ang) * 1.25);
@@ -1203,6 +1203,30 @@ function actActor(a, id, cfg, t, p, isHero, base) {
         u.armR.rotation.x = -2.9 - Math.sin(t * 7) * 0.3;
         u.armL.rotation.z = 0.5; u.armR.rotation.z = -0.5;
       }
+      break;
+    }
+    case 'flotar': {
+      // EN EL AIRE de verdad: alto sobre el suelo (sombra separada
+      // abajo), balanceo suave, brazos nadando, piernas colgando.
+      const indoorF = INDOOR.has(cfg.set);
+      const alto = indoorF ? 0.95 : (isHero ? 1.75 : 1.3 + (Math.abs(base.x) % 3) * 0.22);
+      const ph = t * 1.9 + base.x * 1.7;
+      a.position.y = alto + Math.sin(ph) * 0.18;
+      a.position.x = base.x + Math.sin(ph * 0.6) * 0.22;
+      a.rotation.z = Math.sin(ph * 0.8) * 0.09;
+      a.rotation.x = 0.13 + Math.sin(ph) * 0.05;
+      if (u.armL) {
+        u.armL.rotation.z = 1.95 + Math.sin(ph * 1.6) * 0.35;
+        u.armR.rotation.z = -1.95 - Math.cos(ph * 1.6) * 0.35;
+        u.armL.rotation.x = Math.sin(ph * 1.6) * 0.55;
+        u.armR.rotation.x = -Math.sin(ph * 1.6) * 0.55;
+      }
+      if (u.legL) {
+        u.legL.rotation.x = 0.35 + Math.sin(ph * 2.1) * 0.4;
+        u.legR.rotation.x = 0.35 - Math.sin(ph * 2.1) * 0.4;
+        u.legL.rotation.z = 0.14; u.legR.rotation.z = -0.14;
+      }
+      if (u.head) u.head.rotation.z = Math.sin(ph * 0.9) * 0.07;
       break;
     }
     case 'tocar': { // Chris rasguea: mano derecha en circulos, cabeza al ritmo
@@ -1313,6 +1337,9 @@ function cameraFor(cfg, lay, t, local, dur) {
     else order = ['medio', 'fuente', 'primer', 'general', 'contra'];
   } else if (['caminar', 'llegar', 'huir', 'despedida', 'rescatar'].includes(act)) {
     order = ['seguimiento', 'lateral', 'primer', 'general', 'contra'];
+  } else if (act === 'flotar') {
+    order = ['general', 'medio', 'lateral', 'contra'];
+    for (const k of order) { patterns[k].look[1] += 1.15; }
   } else if (act === 'celebrar' || act === 'grupo') {
     order = ['general', 'cenital', 'medio', 'primer', 'contra'];
   } else if (act === 'leer') {
@@ -1514,7 +1541,7 @@ window.renderFrame = function (t) {
     umbrella.position.set(ux, uh + 1.75, uz);
     umbrella.rotation.z = Math.sin(t * 2.2) * 0.07;
   }
-  sparkles.visible = ['magia', 'rescatar'].includes(cfg.action) || cfg.motif === 'brillo';
+  sparkles.visible = ['magia', 'rescatar', 'flotar'].includes(cfg.action) || cfg.motif === 'brillo';
   if (sparkles.visible) {
     const hero = lay.heroId ? actors[lay.heroId] : null;
     const cx = hero ? hero.position.x : 0, cz2 = hero ? hero.position.z : lay.cz;
