@@ -1,0 +1,444 @@
+{
+  "title": "En este pueblo las cartas se cumplen en 24 horas",
+  "title_card": "",
+  "part": 0,
+  "description": "¿Y si una carta enojada se cumpliera mañana? ✉️😱\n\nNico escribe enojado que Luna pierda la voz, se arrepiente y paga el precio él mismo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, si escribes una carta y la echas al buzón rojo, se cumple en veinticuatro horas.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "calle_colores",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Por eso aquí nadie escribe enojado. Ni en broma.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "preguntando",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Nico, me ganaste el concurso de canto porque desafiné a propósito? ¡No! ¡Gané yo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico",
+        "chris"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Siempre ganas tú! ¡Ojalá mañana no puedas cantar!",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "expression": "enojado",
+      "set": "plaza",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa noche, Nico escribió la carta más fea de su vida.",
+      "action": "leer",
+      "mood": "triste",
+      "setting": "interior",
+      "characters": [
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "interior",
+      "motif": "puerta",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Querido buzón: que Luna pierda la voz mañana. Firmado, Nico.",
+      "action": "leer",
+      "mood": "tenso",
+      "setting": "interior",
+      "characters": [
+        "nico"
+      ],
+      "expression": "enojado",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Nico, vi el sobre rojo en tu mochila. Dime que no lo echaste.",
+      "action": "llegar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "miedo",
+      "set": "escuela",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Lo eché anoche. Pero ya me arrepentí, Chris.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "triste",
+      "set": "escuela",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Entonces corre. El buzón se vacía al amanecer.",
+      "action": "huir",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "sorprendido",
+      "set": "calle",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Corrieron, pero el cartero ya se había llevado todas las cartas.",
+      "action": "caminar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Una carta echada no se desescribe, niños. Solo se puede pagar.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "chris",
+        "nico"
+      ],
+      "expression": "neutral",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "¿Pagar cómo, abuela?",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "abuela"
+      ],
+      "expression": "preguntando",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Quien escribió puede tomar el castigo en su lugar, antes de que se cumpla.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "expression": "neutral",
+      "set": "mercado",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¿De qué hablan? Mañana canto en la plaza y quiero que vengan.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "chris",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Luna, perdón. Hice algo horrible y lo voy a arreglar.",
+      "action": "proteger",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna",
+        "chris"
+      ],
+      "expression": "triste",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Nico escribió otra carta, temblando, y la echó al buzón rojo.",
+      "action": "leer",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "miedo",
+      "set": "calle_colores",
+      "motif": "puerta",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Que el silencio sea mío. Luna no tiene la culpa.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Al día siguiente, Luna cantó como nunca. Y Nico no pudo decir ni una palabra.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico",
+        "chris"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Tranquilo, socio. Yo traduzco tus gestos hasta que vuelva tu voz.",
+      "action": "tocar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Y yo te canto bajito todos los días, Nico. Gracias por cuidarme.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ],
+  "hook_title": "¿Y si una carta enojada se cumpliera mañana? ✉️😱",
+  "captions": {
+    "youtube_title": "¿Y si una carta enojada se cumpliera mañana? ✉️😱",
+    "youtube_description": "¿Y si una carta enojada se cumpliera mañana? ✉️😱\n\nNico escribe enojado que Luna pierda la voz, se arrepiente y paga el precio él mismo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si una carta enojada se cumpliera mañana? ✉️😱\n\nNico escribe enojado que Luna pierda la voz, se arrepiente y paga el precio él mismo.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si una carta enojada se cumpliera mañana? ✉️😱\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
+}

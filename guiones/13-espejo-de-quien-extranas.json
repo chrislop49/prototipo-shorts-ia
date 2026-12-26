@@ -1,0 +1,444 @@
+{
+  "title": "En este pueblo el espejo refleja a quien extrañas",
+  "title_card": "",
+  "part": 0,
+  "description": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢\n\nNico descubre que a quien más extraña es a sí mismo de niño, y Chris lo ayuda a volver a jugar.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, el espejo de la plaza no te refleja a ti.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Te refleja a la persona que más extrañas.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "neutral",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Yo veo a mi prima que se mudó. ¡Hola, prima!",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Yo veo a mi esposo joven, guiñándome un ojo.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Yo no extraño a nadie. Seguro sale vacío.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "neutral",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Pero el espejo mostró a un niño con una cometa rota.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Ese… ese soy yo. Yo de niño.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "¿Te extrañas a ti mismo, socio?",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "preguntando",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Antes jugaba todo el día. Ahora solo compito y me enojo.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "triste",
+      "set": "calle",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "El niño del espejo está señalando la cometa.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Entonces ya sabemos qué hacer esta tarde.",
+      "action": "llegar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "moneda",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "¿Una cometa roja? Es la última que me queda, Chris.",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "chris"
+      ],
+      "expression": "neutral",
+      "set": "mercado",
+      "motif": "moneda",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Subieron a la colina y el viento hizo el resto.",
+      "action": "caminar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Vuela! ¡Miren cómo vuela!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Esa risa sí es del Nico de antes.",
+      "action": "tocar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Y sin competir con nadie. Solo jugar.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "riendo",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Al volver, Nico se miró otra vez en el espejo de la plaza.",
+      "action": "caminar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "neutral",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Ahora el niño y yo salimos juntos. Ya no me extraño.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "atardecer",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Porque volvió, socio. Solo estaba esperando que jugaras.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Y desde ese día, Nico guarda una hora diaria para ser niño.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "atardecer",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ],
+  "hook_title": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢",
+  "captions": {
+    "youtube_title": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢",
+    "youtube_description": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢\n\nNico descubre que a quien más extraña es a sí mismo de niño, y Chris lo ayuda a volver a jugar.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢\n\nNico descubre que a quien más extraña es a sí mismo de niño, y Chris lo ayuda a volver a jugar.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si el espejo te mostrara a quien más extrañas? 🪞😢\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
+}

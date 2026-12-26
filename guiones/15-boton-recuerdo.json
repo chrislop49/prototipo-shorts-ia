@@ -1,0 +1,445 @@
+{
+  "title": "En este pueblo si pierdes un botón pierdes un recuerdo",
+  "title_card": "",
+  "part": 0,
+  "description": "¿Y si perder un botón te borrara un recuerdo? 🧥😱\n\nNico pierde el recuerdo de Luna y Chris lo ayuda a recuperarlo con un helado y un chiste.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, cada botón de tu ropa guarda un recuerdo.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Si pierdes un botón, pierdes ese recuerdo. Así de simple.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "neutral",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Por eso mi abuela cose los botones con hilo de colores.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "abuela"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Bah, a mí nunca se me cae un botón.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Esa tarde, jugando en la plaza, algo brilló en el suelo.",
+      "action": "caminar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Nico, tu chamarra… le falta un botón.",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "miedo",
+      "set": "plaza",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Y tú quién eres? ¿Por qué me hablas como si me conocieras?",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna"
+      ],
+      "expression": "preguntando",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Soy Luna, Nico. Tu amiga desde el kínder.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "El botón que perdió guardaba todos sus recuerdos de ti, Luna.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "luna"
+      ],
+      "expression": "triste",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Un recuerdo perdido no vuelve con explicaciones, niños.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "chris",
+        "luna"
+      ],
+      "expression": "neutral",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "¿Entonces con qué vuelve, abuela?",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "abuela"
+      ],
+      "expression": "preguntando",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Con el momento exacto en que nació. Repítanlo igualito.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "abuela",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Nos conocimos por un helado que se me cayó encima.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "chris"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "moneda",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Perfecto. Un helado de fresa, por favor. Y que se caiga.",
+      "action": "tienda",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "panadero"
+      ],
+      "expression": "feliz",
+      "set": "mercado",
+      "motif": "moneda",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Por qué me dan un helado si ni los conozco?",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna",
+        "chris"
+      ],
+      "expression": "preguntando",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El helado se cayó, igualito que aquella primera vez.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "sorprendido",
+      "set": "plaza",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Y luego te conté el chiste del pollito que cruzó el río en lancha.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¡Luna! ¡Ya me acordé! ¡El pollito, el helado, todo!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "luna",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Y yo te coso el botón con hilo rojo, socio, para que no se escape.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Desde ese día, Nico revisa sus botones antes de salir de casa.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "calle_colores",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ],
+  "hook_title": "¿Y si perder un botón te borrara un recuerdo? 🧥😱",
+  "captions": {
+    "youtube_title": "¿Y si perder un botón te borrara un recuerdo? 🧥😱",
+    "youtube_description": "¿Y si perder un botón te borrara un recuerdo? 🧥😱\n\nNico pierde el recuerdo de Luna y Chris lo ayuda a recuperarlo con un helado y un chiste.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si perder un botón te borrara un recuerdo? 🧥😱\n\nNico pierde el recuerdo de Luna y Chris lo ayuda a recuperarlo con un helado y un chiste.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si perder un botón te borrara un recuerdo? 🧥😱\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
+}

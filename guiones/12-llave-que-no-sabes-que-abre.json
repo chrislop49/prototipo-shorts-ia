@@ -1,0 +1,450 @@
+{
+  "title": "En este pueblo cada persona nace con una llave",
+  "title_card": "",
+  "part": 0,
+  "description": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱\n\nLa llave oxidada de Nico parece inútil hasta que una tormenta revela su puerta.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+  "tags": [
+    "shorts",
+    "historia",
+    "pueblo",
+    "el pueblo raro",
+    "historias animadas",
+    "animacion 3d",
+    "historias cortas",
+    "cuentos"
+  ],
+  "scenes": [
+    {
+      "speaker": "narrador",
+      "text": "En este pueblo, cada persona nace con una llave colgando del cuello.",
+      "action": "grupo",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "calle_colores",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "La mía abrió el taller de mi abuelo. La de Luna, la biblioteca.",
+      "action": "senalar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "luna",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "puerta",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Y la mía está oxidada y no abre nada. Nada.",
+      "action": "hablar",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "triste",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "Probaste en la escuela, el mercado y hasta en la fuente.",
+      "action": "hablar",
+      "mood": "neutro",
+      "setting": "dia",
+      "characters": [
+        "luna",
+        "nico"
+      ],
+      "expression": "preguntando",
+      "set": "plaza_fuente",
+      "motif": "agua",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "panadero",
+      "text": "Quizá tu llave abre algo que todavía no necesitas, Nico.",
+      "action": "hablar",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "panadero",
+        "nico",
+        "chris"
+      ],
+      "expression": "neutral",
+      "set": "mercado",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Pues ya necesito sentir que sirvo para algo.",
+      "action": "huir",
+      "mood": "triste",
+      "setting": "dia",
+      "characters": [
+        "nico"
+      ],
+      "expression": "triste",
+      "set": "calle",
+      "motif": "golpe",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "¡Nico, espera! ¡Se viene una tormenta de las feas!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "characters": [
+        "chris",
+        "luna"
+      ],
+      "expression": "miedo",
+      "set": "calle",
+      "motif": "lluvia",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "El viento arrancó tejas y el río empezó a salirse.",
+      "action": "grupo",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "characters": [
+        "chris",
+        "luna",
+        "nico"
+      ],
+      "expression": "miedo",
+      "set": "calle_colores",
+      "motif": "lluvia",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "¡Todos al refugio de la colina! ¡Pero la puerta lleva años trabada!",
+      "action": "senalar",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "characters": [
+        "alcalde",
+        "chris",
+        "luna"
+      ],
+      "expression": "miedo",
+      "set": "plaza",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "La cerradura es vieja y oxidada. Como una llave que conozco.",
+      "action": "senalar",
+      "mood": "esperanza",
+      "setting": "tormenta",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "sorprendido",
+      "set": "bosque",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "¿Mi llave? Chris, mi llave no abre nada.",
+      "action": "hablar",
+      "mood": "tenso",
+      "setting": "tormenta",
+      "characters": [
+        "nico",
+        "chris"
+      ],
+      "expression": "preguntando",
+      "set": "bosque",
+      "motif": "lluvia",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Nunca probaste aquí. Inténtalo, socio.",
+      "action": "proteger",
+      "mood": "esperanza",
+      "setting": "tormenta",
+      "characters": [
+        "chris",
+        "nico"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "Nico metió la llave oxidada. Giró como si lo hubiera esperado toda la vida.",
+      "action": "magia",
+      "mood": "esperanza",
+      "setting": "tormenta",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "sorprendido",
+      "set": "bosque",
+      "motif": "puerta",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "luna",
+      "text": "¡Abrió! ¡Todos adentro, rápido!",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "tormenta",
+      "characters": [
+        "luna",
+        "nico",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "bosque",
+      "motif": "campana",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "abuela",
+      "text": "Adentro hay mantas, sopa y hasta una guitarra vieja.",
+      "action": "hablar",
+      "mood": "alegre",
+      "setting": "interior",
+      "characters": [
+        "abuela",
+        "nico"
+      ],
+      "expression": "riendo",
+      "set": "interior",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "¿Ven? Hasta en la tormenta hay música.",
+      "action": "tocar",
+      "mood": "alegre",
+      "setting": "interior",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "interior",
+      "motif": "cancion",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "narrador",
+      "text": "La tormenta pasó y nadie salió lastimado.",
+      "action": "grupo",
+      "mood": "esperanza",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "alcalde",
+      "text": "Nico, desde hoy eres el guardián del refugio.",
+      "action": "saludar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "alcalde",
+        "nico",
+        "chris"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "nico",
+      "text": "Mi llave no era inútil. Solo esperaba su momento.",
+      "action": "celebrar",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "nico",
+        "chris",
+        "luna"
+      ],
+      "expression": "riendo",
+      "set": "plaza",
+      "motif": "brillo",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    },
+    {
+      "speaker": "chris",
+      "text": "Como todos nosotros, socio. Como todos.",
+      "action": "grupo",
+      "mood": "alegre",
+      "setting": "dia",
+      "characters": [
+        "chris",
+        "nico",
+        "luna"
+      ],
+      "expression": "feliz",
+      "set": "plaza",
+      "motif": "",
+      "fx": "",
+      "sfx": "",
+      "prop": "",
+      "book": "",
+      "book_title": ""
+    }
+  ],
+  "hook_title": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱",
+  "captions": {
+    "youtube_title": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱",
+    "youtube_description": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱\n\nLa llave oxidada de Nico parece inútil hasta que una tormenta revela su puerta.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n\nHistorias animadas nuevas todos los días en El Pueblo Raro 🏘️\n#ElPuebloRaro #HistoriasAnimadas #Shorts #animacion3d #historiascortas #historias #pueblo",
+    "instagram_caption": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱\n\nLa llave oxidada de Nico parece inútil hasta que una tormenta revela su puerta.\n\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\nSíguenos para una historia rara cada día 🏘️ @El.PuebloRaro\n\n#ElPuebloRaro #reels #reelsinstagram #historiasanimadas #animacion3d #historiascortas #cuentos #parati #viral #pueblo",
+    "tiktok_caption": "¿Y si nacieras con una llave y no supieras qué abre? 🔑😱\n¿En tu pueblo pasaría algo así? Cuéntame en los comentarios 👇\n#ElPuebloRaro #fyp #parati #viral #historiasanimadas #animacion3d #historiascortas #cuentos #pueblo",
+    "hashtags": {
+      "youtube": [
+        "#ElPuebloRaro",
+        "#HistoriasAnimadas",
+        "#Shorts",
+        "#animacion3d",
+        "#historiascortas",
+        "#historias",
+        "#pueblo"
+      ],
+      "instagram": [
+        "#ElPuebloRaro",
+        "#reels",
+        "#reelsinstagram",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#parati",
+        "#viral",
+        "#pueblo"
+      ],
+      "tiktok": [
+        "#ElPuebloRaro",
+        "#fyp",
+        "#parati",
+        "#viral",
+        "#historiasanimadas",
+        "#animacion3d",
+        "#historiascortas",
+        "#cuentos",
+        "#pueblo"
+      ]
+    }
+  }
+}
