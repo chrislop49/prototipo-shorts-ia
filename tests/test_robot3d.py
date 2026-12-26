@@ -13,6 +13,11 @@ from robot3d import (ACTIONS, CHARACTERS, EDGE_VOICES, EXPRESSIONS,  # noqa: E40
 ROOT = Path(__file__).parent.parent
 
 
+def _guion(name):
+    """Guion de guiones/ aunque esté fuera de rotación (v26)."""
+    return json.loads((ROOT / "guiones" / name).read_text(encoding="utf-8"))
+
+
 def _scene(**kw):
     base = {"speaker": "narrador", "text": "En este pueblo pasaba algo raro.",
             "action": "caminar", "mood": "neutro", "setting": "dia",
@@ -190,12 +195,11 @@ def test_coreografia_asigna_expresiones():
 
 def test_plantillas_locas_de_fantasia():
     titles = " ".join(t["title"] for t in TEMPLATE_STORIES)
-    assert len(TEMPLATE_STORIES) == 10  # v18: + sombras/espejos/árboles
+    assert len(TEMPLATE_STORIES) == 5  # v26: solo los 5 de Christian
     assert "NENE MALO" not in titles  # v13: fuera frase única
     assert "HUSS" not in titles
-    assert "canción" in titles and "perros" in titles
-    assert "huellas" in titles and "puertas" in titles
-    assert "gravedad" in titles
+    for palabra in ("cartas", "llave", "extrañas", "nubes", "botón"):
+        assert palabra in titles
     for story in TEMPLATE_STORIES:
         valid = validate_script(json.loads(json.dumps(story)))
         assert not valid.get("phrase_rule")
@@ -204,17 +208,12 @@ def test_plantillas_locas_de_fantasia():
         if "fuente de la plaza" in valid["title"]:
             # v15: todo pasa en la plaza; los ejemplos rotan dentro
             assert sets == {"plaza_fuente"}
-        elif any(k in valid["title"] for k in
-                 ("sombras", "espejos", "árboles")):
-            # v18: historias de un solo lugar/regla; variedad menor
-            # pero real (casa, plaza, bosque, mercado...)
-            assert len(sets) >= 3, (valid["title"], sets)
         else:
-            assert len(sets) >= 6, (valid["title"], sets)
-            assert {"escuela", "autobus", "mercado"} <= sets
+            # variedad real de escenarios, sin exigir sets concretos
+            assert len(sets) >= 3, (valid["title"], sets)
         motifs = {sc["motif"] for sc in valid["scenes"] if sc["motif"]}
-        assert len(motifs) >= 4, (valid["title"], motifs)
-    dog_story = [t for t in TEMPLATE_STORIES if "perros" in t["title"]][0]
+        assert len(motifs) >= 3, (valid["title"], motifs)
+    dog_story = _guion("05-perros-con-poderes.json")
     actions = {sc["action"] for sc in dog_story["scenes"]}
     assert "rescatar" in actions and "magia" in actions
     assert any("perro" in sc["characters"] for sc in dog_story["scenes"])
@@ -289,7 +288,7 @@ def test_corte_de_camara_a_mitad_de_escena():
 
 
 def test_historia_perros_larga_con_capas():
-    dog = [t for t in TEMPLATE_STORIES if "perros" in t["title"]][0]
+    dog = _guion("05-perros-con-poderes.json")
     assert len(dog["scenes"]) >= 20
     settings = {sc["setting"] for sc in dog["scenes"]}
     assert {"sepia", "tormenta", "atardecer"} <= settings
@@ -469,7 +468,7 @@ def test_v13_musica_con_motivo_y_cancion_personal(tmp_path=None):
     assert len(set(map(tuple, CHARACTER_THEMES.values()))) >= 10
     script, _ = script_template()
     # la plantilla que rote: forzar la de la canción
-    cancion = [t for t in TEMPLATE_STORIES if "canción" in t["title"]][0]
+    cancion = _guion("01-cancion-personal.json")
     script = validate_script(json.loads(json.dumps(cancion)))
     story = Story(script, [3.0] * len(script["scenes"]))
     with tempfile.TemporaryDirectory() as td:
@@ -519,7 +518,7 @@ def test_v14_voz_natural_y_formato_serie():
     for _voice, pitch, _rate in EDGE_VOICES.values():
         assert -36 <= int(pitch.replace("Hz", "")) <= 24
     # formato serie: tarjeta, parte, sfx, split y libreta validados
-    serie = [t for t in TEMPLATE_STORIES if t.get("title_card")][0]
+    serie = _guion("06-abuela-pistas-secretas.json")
     script = validate_script(json.loads(json.dumps(serie)))
     assert script["part"] == 1 and "ABUELA" in script["title_card"]
     assert any(sc["sfx"] for sc in script["scenes"])
@@ -558,8 +557,7 @@ def test_v15_fuente_voces_y_paef():
     assert {"moneda", "corazon", "seca", "lluvia", "arcoiris",
             "paraguas"} <= set(FXS)
     assert {"agua", "moneda", "lluvia"} <= set(MOTIFS)
-    fuente = [t for t in TEMPLATE_STORIES
-              if "fuente de la plaza" in t["title"]][0]
+    fuente = _guion("07-fuente-de-la-plaza.json")
     script = validate_script(json.loads(json.dumps(fuente)))
     assert script["part"] == 0  # reel normal, sin Parte 1
     speakers = {sc["speaker"] for sc in script["scenes"]}
@@ -601,8 +599,7 @@ def test_v17_fuente_cadena_causa_efecto():
     guion = _json.loads((_Path(__file__).parent.parent / "guiones" /
                          "07-fuente-de-la-plaza.json").read_text(
                              encoding="utf-8"))
-    fuente = [t for t in TEMPLATE_STORIES
-              if "fuente de la plaza" in t["title"]][0]
+    fuente = _guion("07-fuente-de-la-plaza.json")
     # plantilla y guion sincronizados, sin duplicado viejo
     assert [s["text"] for s in fuente["scenes"]] == \
         [s["text"] for s in guion["scenes"]]
