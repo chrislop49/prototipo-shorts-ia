@@ -846,11 +846,11 @@ def _s(speaker, text, action, mood, setting, characters, expression=None,
 # de verdad; antes habia copias pegadas aqui que se desincronizaban
 # de los JSON corregidos). El orden es el de rotacion historico.
 _TEMPLATE_FILES = (
-    "07-fuente-de-la-plaza.json", "06-abuela-pistas-secretas.json",
-    "01-cancion-personal.json", "02-huellas-que-brillan.json",
-    "03-puertas-a-ayer.json", "04-gravedad-jueves.json",
-    "05-perros-con-poderes.json", "08-sombras-tarde.json",
-    "09-espejos-de-ayer.json", "10-arboles-que-caminan.json",
+    # v26: solo los 5 guiones que mandó Christian el 25 dic 2026.
+    # Los demás guiones quedan en guiones/ pero fuera de rotación.
+    "11-cartas-que-se-cumplen.json", "12-llave-que-no-sabes-que-abre.json",
+    "13-espejo-de-quien-extranas.json", "14-nubes-duermen-en-tejados.json",
+    "15-boton-recuerdo.json",
 )
 
 

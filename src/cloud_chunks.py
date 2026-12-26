@@ -75,7 +75,7 @@ SLOTS = (
     ("0 1 * * *", 19),
     ("0 3 * * *", 21),
 )
-# Las 10 historias en rotación (las mismas plantillas de robot3d).
+# Las historias en rotación: solo los 5 guiones de Christian (v26).
 ROTATION_FILES = tuple(f"guiones/{n}" for n in r._TEMPLATE_FILES)
 YOUTUBE_SECRETS = ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET",
                    "YOUTUBE_REFRESH_TOKEN")
@@ -101,15 +101,16 @@ def cdmx_now(now_utc: datetime | None = None) -> datetime:
 def pick_rotation(day: date, slot: int) -> str:
     """Historia de la corrida `slot` del día `day` (fecha CDMX).
 
-    Semilla determinista: se baraja la lista de 10 historias con la
-    fecha y cada corrida toma una posición distinta, así las 5 del
-    día nunca se repiten y el orden cambia de un día a otro.
+    v26: solo los 5 guiones que mandó Christian, con 8 corridas/día.
+    Se barajan las 5 con semilla determinista por día: los primeros
+    5 slots salen todos distintos y los slots 6-8 repiten los 3 que
+    salieron más temprano (10 h de separación, lo máximo posible).
+    Al día siguiente se rebaraja con otra semilla.
     """
     import random
     files = list(ROTATION_FILES)
-    random.Random(day.isoformat()).shuffle(files)
+    random.Random(f"pueblo-raro-{day.isoformat()}").shuffle(files)
     return files[slot % len(files)]
-
 
 def scheduled_name(day: date, slot: int) -> str:
     """Nombre único por corrida: fecha CDMX + hora de la corrida."""
