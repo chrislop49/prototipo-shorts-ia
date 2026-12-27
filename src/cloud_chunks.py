@@ -59,23 +59,21 @@ DEFAULT_CHUNKS = 10
 # --- v19: horarios y rotación -------------------------------------
 # CDMX es UTC-6 todo el año (México ya no usa horario de verano) y
 # GitHub Actions programa los cron SIEMPRE en UTC. Conversión:
-#   7:00 CDMX = 13:00 UTC    10:00 CDMX = 16:00 UTC
-#  13:00 CDMX = 19:00 UTC    16:00 CDMX = 22:00 UTC
-#  19:00 CDMX = 01:00 UTC del día siguiente
+#   7:00 CDMX = 13:00 UTC    10:30 CDMX = 16:30 UTC
+#  14:00 CDMX = 20:00 UTC    17:30 CDMX = 23:30 UTC
+#  21:00 CDMX = 03:00 UTC del día siguiente
 CDMX_OFFSET = timedelta(hours=-6)
-# (cron UTC exacto, hora CDMX) en orden de corrida del día.
-# v24: 8 corridas diarias cada 2 horas, 7:00-21:00 CDMX
+# (cron UTC exacto, hora CDMX, minuto CDMX) en orden del día.
+# v30: 5 corridas diarias, una por guion de Christian (26 dic 2026)
 SLOTS = (
-    ("0 13 * * *", 7),
-    ("0 15 * * *", 9),
-    ("0 17 * * *", 11),
-    ("0 19 * * *", 13),
-    ("0 21 * * *", 15),
-    ("0 23 * * *", 17),
-    ("0 1 * * *", 19),
-    ("0 3 * * *", 21),
+    ("0 13 * * *", 7, 0),
+    ("30 16 * * *", 10, 30),
+    ("0 20 * * *", 14, 0),
+    ("30 23 * * *", 17, 30),
+    ("0 3 * * *", 21, 0),
 )
-# Las historias en rotación: solo los 5 guiones de Christian (v26).
+# Las historias en rotación: solo los 10 guiones de Christian
+# (v26: 11-15 del 25 dic; v30: 16-20 del 26 dic 2026).
 ROTATION_FILES = tuple(f"guiones/{n}" for n in r._TEMPLATE_FILES)
 YOUTUBE_SECRETS = ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET",
                    "YOUTUBE_REFRESH_TOKEN")
@@ -87,7 +85,7 @@ def slot_for_cron(cron: str) -> int:
     Se usa github.event.schedule y no la hora real porque GitHub
     puede retrasar el arranque; el cron identifica la corrida.
     """
-    crons = [c for c, _h in SLOTS]
+    crons = [c for c, _h, _m in SLOTS]
     if cron not in crons:
         raise ValueError(f"cron no reconocido: {cron!r}")
     return crons.index(cron)
@@ -101,11 +99,10 @@ def cdmx_now(now_utc: datetime | None = None) -> datetime:
 def pick_rotation(day: date, slot: int) -> str:
     """Historia de la corrida `slot` del día `day` (fecha CDMX).
 
-    v26: solo los 5 guiones que mandó Christian, con 8 corridas/día.
-    Se barajan las 5 con semilla determinista por día: los primeros
-    5 slots salen todos distintos y los slots 6-8 repiten los 3 que
-    salieron más temprano (10 h de separación, lo máximo posible).
-    Al día siguiente se rebaraja con otra semilla.
+    v30: solo los 10 guiones que mandó Christian, 5 corridas/día.
+    Se barajan los 10 con semilla determinista por día: cada slot
+    saca una historia distinta, sin repetir en el día. Al día
+    siguiente se rebaraja con otra semilla.
     """
     import random
     files = list(ROTATION_FILES)
@@ -114,7 +111,8 @@ def pick_rotation(day: date, slot: int) -> str:
 
 def scheduled_name(day: date, slot: int) -> str:
     """Nombre único por corrida: fecha CDMX + hora de la corrida."""
-    return f"short-{day.isoformat()}-{SLOTS[slot][1]:02d}00"
+    return (f"short-{day.isoformat()}-"
+            f"{SLOTS[slot][1]:02d}{SLOTS[slot][2]:02d}")
 
 
 def youtube_secrets_present(env=None) -> bool:
@@ -150,7 +148,8 @@ def prepare(args) -> int:
         args.script_file = pick_rotation(day, slot)
         args.name = scheduled_name(day, slot)
         print(f"Corrida programada {slot + 1}/5 · {day} "
-              f"{SLOTS[slot][1]:02d}:00 CDMX · {args.script_file}",
+              f"{SLOTS[slot][1]:02d}:{SLOTS[slot][2]:02d} CDMX · "
+              f"{args.script_file}",
               flush=True)
     # El workflow lee el nombre final de aquí (prepare lo decide).
     gh_out = os.environ.get("GITHUB_OUTPUT")

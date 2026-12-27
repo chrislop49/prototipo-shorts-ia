@@ -54,8 +54,10 @@ from block3d import (Camera, Character, Dog, Monster, Scene, build_forest,  # no
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "output"
-VOICE_LEAD = 0.25
-VOICE_TAIL = 0.25
+# Plantilla viral (25 dic 2026): la regla entra en el segundo 0 y
+# no hay silencios muertos entre escenas; solo una respiración mínima.
+VOICE_LEAD = 0.08
+VOICE_TAIL = 0.08
 # v17: una escena puede pedir más aire antes de la voz con
 # "voice_lead" (ritual de la moneda: lanzar, seguirla girando,
 # salpicadura y recién entonces el deseo en primer plano)
@@ -100,6 +102,30 @@ MOTIFS = ("", "cancion", "campana", "bocina", "puerta", "ladrido",
 # v15: efecto visual de la escena en la plaza de la fuente
 FXS = ("", "moneda", "corazon", "seca", "lluvia", "arcoiris",
        "paraguas", "huellas", "puerta")
+# v28 (Christian: «el botón que se cayó, ¿dónde se ve que se cayó?»):
+# plano inserto del objeto clave. El guion puede pedirlo con
+# "insert": "boton_cae" | "boton_brilla" | "boton_coser" | "espejo" |
+# "carta" | "llave" | "nube" | "helado" | "guitarra" | "pan"
+# (+ insert_actor / insert_target); si no lo pide, el motor lo
+# detecta por palabras clave del texto de la escena.
+INSERTS = ("", "boton", "boton_cae", "boton_brilla", "boton_coser",
+           "espejo", "carta", "llave", "nube", "helado", "helado_cae",
+           "guitarra", "pan",
+           # v30 (guiones 16-20 de Christian): paraguas de la mala
+           # suerte, moneda que caduca HOY, frasco de sueño, lápiz
+           # que dibuja mañana y ventana redonda de invierno
+           "paraguas", "paraguas_maceta", "moneda", "moneda_brilla",
+           "frasco", "frasco_abre", "lapiz", "lapiz_dragon",
+           "lapiz_pinata", "ventana", "ventana_vacia", "ventana_luz")
+# v29 (Christian: botón más chico y de diferentes colores; el espejo
+# refleja lo que dice la historia, p. ej. el niño chiquito de la
+# cometa): insert_color fija el color del botón (si no, cada
+# personaje tiene el suyo consistente en el motor) e
+# insert_reflection dice QUÉ refleja el espejo: el niño/la niña de
+# antes, un joven, el personaje tal cual o vacío.
+INSERT_COLORS = ("", "rojo", "azul", "verde", "amarillo", "morado",
+                 "rosa", "naranja", "turquesa", "dorado")
+INSERT_REFLECTIONS = ("", "nino", "nina", "joven", "personaje", "vacio")
 
 # v14.1 (Christian: «¿Cómo que PE EI EF?»): las onomatopeyas son
 # EFECTO visual/sonoro, nunca diálogo. Si un guion mete «¡PAF!» en
@@ -185,25 +211,25 @@ def infer_expression(action, mood, text="", speaker=""):
 # para que cada personaje se distinga de verdad (antes todos salían
 # de Jorge/Dalia y se parecían demasiado).
 EDGE_VOICES = {
-    "narrador": ("es-MX-JorgeNeural", "-14Hz", "-14%"),
-    "mateo": ("es-US-AlonsoNeural", "+0Hz", "-10%"),
-    "pedro": ("es-ES-AlvaroNeural", "-28Hz", "-20%"),
-    "luis": ("es-MX-JorgeNeural", "-4Hz", "-4%"),
-    "tomas": ("es-US-PalomaNeural", "+12Hz", "+0%"),
-    "chris": ("es-MX-JorgeNeural", "+2Hz", "-4%"),  # v20 voz fija del main
-    "nico": ("es-US-AlonsoNeural", "-6Hz", "-2%"),
-    "nene": ("es-US-PalomaNeural", "+22Hz", "+0%"),
-    "rosa": ("es-ES-ElviraNeural", "-8Hz", "-12%"),
-    "luna": ("es-MX-DaliaNeural", "+8Hz", "-4%"),
-    "sofia": ("es-ES-ElviraNeural", "+14Hz", "0%"),
-    "perro": ("es-MX-JorgeNeural", "+10Hz", "+2%"),
-    "maestra": ("es-ES-ElviraNeural", "+6Hz", "-10%"),
-    "alcalde": ("es-ES-AlvaroNeural", "-18Hz", "-12%"),
-    "chofer": ("es-MX-JorgeNeural", "-22Hz", "-6%"),
-    "abuela": ("es-US-PalomaNeural", "-16Hz", "-22%"),
+    "narrador": ("es-MX-JorgeNeural", "-14Hz", "+10%"),
+    "mateo": ("es-US-AlonsoNeural", "+0Hz", "+12%"),
+    "pedro": ("es-ES-AlvaroNeural", "-28Hz", "+2%"),
+    "luis": ("es-MX-JorgeNeural", "-4Hz", "+14%"),
+    "tomas": ("es-US-PalomaNeural", "+12Hz", "+16%"),
+    "chris": ("es-MX-JorgeNeural", "+2Hz", "+14%"),  # v20 voz fija del main
+    "nico": ("es-US-AlonsoNeural", "-6Hz", "+14%"),
+    "nene": ("es-US-PalomaNeural", "+22Hz", "+14%"),
+    "rosa": ("es-ES-ElviraNeural", "-8Hz", "+6%"),
+    "luna": ("es-MX-DaliaNeural", "+8Hz", "+12%"),
+    "sofia": ("es-ES-ElviraNeural", "+14Hz", "+14%"),
+    "perro": ("es-MX-JorgeNeural", "+10Hz", "+16%"),
+    "maestra": ("es-ES-ElviraNeural", "+6Hz", "+8%"),
+    "alcalde": ("es-ES-AlvaroNeural", "-18Hz", "+6%"),
+    "chofer": ("es-MX-JorgeNeural", "-22Hz", "+10%"),
+    "abuela": ("es-US-PalomaNeural", "-16Hz", "0%"),
     # v15: la fuente, grave y cálida; el panadero, alegre y redondo
-    "fuente": ("es-ES-AlvaroNeural", "-34Hz", "-18%"),
-    "panadero": ("es-MX-JorgeNeural", "+6Hz", "-2%"),
+    "fuente": ("es-ES-AlvaroNeural", "-34Hz", "0%"),
+    "panadero": ("es-MX-JorgeNeural", "+6Hz", "+14%"),
 }
 # Voces del tts local de Muse (solo demos locales, no la nube).
 LOCAL_VOICES = {
@@ -486,6 +512,14 @@ def script_prompt(topic: str, scenes: int = 22) -> str:
         "caídas). Úsalo en las escenas donde la regla se activa. "
         "prop: texto corto de un letrero grande en pantalla ligado a "
         "la regla, solo en 2-4 escenas clave; en las demás vacío. "
+        "insert: el objeto clave de la escena SE VE en plano inserto "
+        "con zoom; ponlo en las escenas donde pasa algo con un objeto "
+        "(boton_cae, boton_brilla, boton_coser, espejo, carta, llave, "
+        "nube, helado, helado_cae, guitarra, pan) y en las demás "
+        "vacío; insert_actor es de quién es el objeto, insert_color "
+        "fija el color del botón (rojo el del recuerdo clave; cada "
+        "personaje tiene el suyo) e insert_reflection dice qué "
+        "refleja el espejo (nino, nina, joven, personaje, vacio). "
         f"expression solo: {', '.join(EXPRESSIONS)} (la cara de quien "
         "habla; úsala con intención). "
         "characters: 1 a 5 personajes en pantalla (incluye a quien "
@@ -693,12 +727,19 @@ def validate_script(data: dict) -> dict:
             "book_title": str(raw.get("book_title") or "").strip()[:60],
             "sfx": sfx,
             "fx": _clean(raw.get("fx"), FXS, ""),
+            "insert": _clean(raw.get("insert"), INSERTS, ""),
+            "insert_actor": _clean(raw.get("insert_actor"), CHARACTERS, ""),
+            "insert_target": _clean(raw.get("insert_target"), CHARACTERS, ""),
+            "insert_color": _clean(raw.get("insert_color"), INSERT_COLORS, ""),
+            "insert_reflection": _clean(raw.get("insert_reflection"),
+                                         INSERT_REFLECTIONS, ""),
         })
         # v17: campos opcionales de escena (ritual de la moneda,
         # sequía gradual de la fuente, hora del reloj de la torre)
         for key, lo, hi in (("voice_lead", 0.1, 3.0), ("dry", 0.0, 1.0),
                             ("dry_end", 0.0, 1.0), ("clock", 0.0, 12.0),
-                            ("clock_end", 0.0, 12.0)):
+                            ("clock_end", 0.0, 12.0),
+                            ("insert_at", 0.0, 6.0), ("insert_dur", 0.4, 6.0)):
             if isinstance(raw.get(key), (int, float)):
                 scenes[-1][key] = max(lo, min(hi, float(raw[key])))
     if len(scenes) < 8:
@@ -846,11 +887,16 @@ def _s(speaker, text, action, mood, setting, characters, expression=None,
 # de verdad; antes habia copias pegadas aqui que se desincronizaban
 # de los JSON corregidos). El orden es el de rotacion historico.
 _TEMPLATE_FILES = (
-    # v26: solo los 5 guiones que mandó Christian el 25 dic 2026.
-    # Los demás guiones quedan en guiones/ pero fuera de rotación.
+    # v26/v30: solo los guiones que mandó Christian (5 el 25 dic
+    # 2026 y 5 más el 26 dic 2026). Los demás guiones quedan en
+    # guiones/ pero fuera de rotación. Con 10 historias y 5
+    # corridas/día, la rotación baraja sin repetir en el día.
     "11-cartas-que-se-cumplen.json", "12-llave-que-no-sabes-que-abre.json",
     "13-espejo-de-quien-extranas.json", "14-nubes-duermen-en-tejados.json",
     "15-boton-recuerdo.json",
+    "16-paraguas-mala-suerte.json", "17-moneda-caduca.json",
+    "18-cinco-minutos-sueno.json", "19-lapiz-manana.json",
+    "20-ventana-invierno.json",
 )
 
 
@@ -946,16 +992,15 @@ EMOTION_PROSODY = {
     "miedo": (8, 10, 8),          # nervioso, sin agudo extremo
 }
 # velocidad del tts local (100 = normal) y factor de pitch por emoción
-# v13.1 (Christian: «suena como en por dos»): el TTS local a
-# velocidad 100 ya habla a ~215 ppm medido; la base baja a ~80 y
-# la emoción solo mueve ±12. Encima, normalize_voice_tempo mide
-# cada línea y la estira al objetivo, así ningún motor se escapa.
+# Plantilla viral: 200-220 ppm subiendo ritmo, nunca pitch ardilla.
+# El TTS local a velocidad 100 habla a ~215 ppm medido; la emoción
+# mueve poco la velocidad y normalize_voice_tempo acota cada línea.
 LOCAL_EMOTION = {
-    # v14: pitch factor casi 1; nada de ardilla por emoción
-    "neutral": (80, 0.98), "feliz": (84, 1.00), "riendo": (87, 1.02),
-    "enojado": (89, 0.94), "triste": (69, 0.94),
-    "sorprendido": (87, 1.03), "preguntando": (79, 1.01),
-    "miedo": (90, 1.02),
+    # pitch factor casi 1; nada de ardilla por emoción
+    "neutral": (116, 0.98), "feliz": (120, 1.00), "riendo": (122, 1.02),
+    "enojado": (122, 0.94), "triste": (106, 0.94),
+    "sorprendido": (121, 1.03), "preguntando": (114, 1.01),
+    "miedo": (124, 1.02),
 }
 # v14: pitch objetivo natural humano por personaje (Hz). La voz
 # generada se mide y se corrige a este rango; narrador grave-cálido,
@@ -1112,7 +1157,7 @@ def _local_segment(text, speaker, dest, expression, mood, index, total):
     speed, pitch_factor = LOCAL_EMOTION.get(expression, (100, 1.0))
     if speaker in ("narrador", "fuente"):
         dp, dr, _dv = narrator_arc(index, total, mood, expression)
-        speed = max(62, min(92, 80 + dr))
+        speed = max(104, min(126, 116 + dr))
         pitch_factor = 0.97 + dp / 400.0
     raw = dest.with_suffix(".raw.mp3")
     # el TTS local truena con «¡Súbanse!» suelto (detecta otro
@@ -1266,13 +1311,16 @@ def apply_phrase_effect(src: Path, dest: Path, expression: str,
 
 
 def target_wpm(speaker: str, expression: str) -> float:
-    """Ritmo objetivo: conversación normal (~150-175 ppm), no x2
-    ni lento. La emoción mueve tono e intención, no duplica."""
-    base = 156.0 if speaker in ("narrador", "fuente") else 168.0
-    adj = {"triste": -14, "preguntando": -5, "neutral": 0,
-           "feliz": 5, "riendo": 8, "sorprendido": 10,
-           "enojado": 10, "miedo": 12}.get(expression, 0)
-    return base + adj
+    """Ritmo objetivo viral: 200-220 ppm, sin silencios muertos.
+
+    Se sube el ritmo de las frases (atempo conserva el tono), no el
+    pitch: nada de voz ardilla ni de x2.
+    """
+    base = 208.0 if speaker in ("narrador", "fuente") else 212.0
+    adj = {"triste": -8, "preguntando": -4, "neutral": 0,
+           "feliz": 3, "riendo": 5, "sorprendido": 6,
+           "enojado": 6, "miedo": 8}.get(expression, 0)
+    return max(200.0, min(220.0, base + adj))
 
 
 def normalize_voice_tempo(path: Path, text: str, speaker: str,
@@ -2446,8 +2494,66 @@ def build_music(story: Story, path: Path):
             noise = np.convolve(noise, np.ones(24) / 24, mode="same")
             add(noise * e, start, 0.5)
 
+    # ---------------- v27: efectos de sonido sintetizados ----------------
+    def sfx_pop(start, vol=0.20):
+        tone(520.0, start, 0.13, vol, decay=16.0, slide=0.9)
+        tone(980.0, start + 0.02, 0.10, vol * 0.6, decay=18.0, slide=0.5)
+
+    def sfx_whoosh(start, vol=0.16):
+        tt, e = env(0.42, 0.10, 3.2)
+        noise = rng.standard_normal(len(tt))
+        noise = np.convolve(noise, np.ones(28) / 28, mode="same")
+        sweep = np.sin(2 * np.pi * np.cumsum(300 + 900 * tt / 0.42) / sr)
+        add((noise * 2.4 + sweep * 0.25) * e, start, vol)
+
+    def sfx_golpe(start, vol=0.5):
+        tambor(start, "bombo", vol)
+        tambor(start + 0.02, "caja", vol * 0.8)
+        tone(95.0, start, 0.3, vol * 0.7, decay=10.0, slide=-0.4)
+
+    def sfx_brillo(start, vol=0.16):
+        for j, f in enumerate((1568.0, 2093.0, 2637.0, 3136.0)):
+            campana(f, start + j * 0.07, 0.55, vol)
+
+    def sfx_papel(start, vol=0.14):
+        for j in range(3):
+            tt, e = env(0.16, 0.02, 9)
+            noise = np.diff(np.concatenate([[0], rng.standard_normal(len(tt))]))
+            add(noise * e, start + j * 0.19, vol)
+
+    def sfx_pasos(start, dur=1.2, vol=0.16):
+        k = 0
+        while k * 0.21 < dur:
+            tambor(start + k * 0.21, "bombo", vol if k % 2 == 0 else vol * 0.75)
+            k += 1
+
     # ---------------- arreglo por escena ----------------
     for i, cfg in enumerate(story.scenes):
+        _start = story.starts[i] + story.leads[i]
+        if i > 0:
+            sfx_whoosh(story.starts[i] - 0.05, 0.13)  # corte de escena
+        # pop suave en cada corte de cámara (~2.1 s, igual que engine.js)
+        _cut = story.starts[i] + 2.1
+        while _cut < story.starts[i] + story.durations[i] - 0.3:
+            sfx_pop(_cut, 0.10)
+            _cut += 2.1
+        if cfg.get("action") == "caer" or cfg.get("motif") == "golpe":
+            sfx_golpe(_start)
+        elif cfg.get("expression") in ("enojado", "miedo", "sorprendido"):
+            sfx_golpe(_start, 0.34)
+            sfx_pop(_start + 0.06, 0.16)
+        if cfg.get("action") == "huir":
+            sfx_whoosh(_start, 0.20)
+            sfx_pasos(_start, min(1.6, story.durations[i] * 0.5))
+        if cfg.get("action") in ("caminar", "llegar"):
+            sfx_pasos(_start, 0.9, 0.10)
+        if cfg.get("action") == "leer":
+            sfx_papel(_start)
+        if cfg.get("motif") == "brillo" or cfg.get("fx") == "moneda":
+            sfx_brillo(_start)
+        if cfg.get("action") == "celebrar":
+            sfx_pop(_start, 0.22)
+            sfx_brillo(_start + 0.08, 0.10)
         # v15: el ¡PAF! suena como golpe sintetizado, no como voz
         sfx_word = re.sub(r"[^A-Z]", "", (cfg.get("sfx") or "").upper())
         if sfx_word:
@@ -2626,6 +2732,13 @@ def build_threejs_story(story: Story) -> dict:
             "prop": cfg.get("prop", ""), "book": cfg.get("book", ""),
             "book_title": cfg.get("book_title", ""),
             "motif": cfg.get("motif", ""),
+            "insert": cfg.get("insert", ""),
+            "insert_actor": cfg.get("insert_actor", ""),
+            "insert_target": cfg.get("insert_target", ""),
+            "insert_color": cfg.get("insert_color", ""),
+            "insert_reflection": cfg.get("insert_reflection", ""),
+            **{k: cfg[k] for k in ("insert_at", "insert_dur")
+               if isinstance(cfg.get(k), (int, float))},
             "start": round(story.starts[i], 3),
             "duration": round(story.durations[i], 3),
             "voice_start": round(story.starts[i] + story.leads[i], 3),
