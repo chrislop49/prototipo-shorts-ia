@@ -57,7 +57,7 @@ scene.add(hemi);
 const sun = new THREE.DirectionalLight(0xfff2d8, 2.4);
 sun.position.set(14, 22, 10);
 sun.castShadow = true;
-sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.mapSize.set(1024, 1024);
 Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 2, far: 65 });
 sun.shadow.bias = -0.0004;
 sun.shadow.radius = 4; // PCFSoft: borde difuso
@@ -1505,6 +1505,68 @@ function makeWindowProp() {
   g.userData.ribbonParts = g.children.slice(4, 9);
   return g;
 }
+// v31 (guiones 21-25 de Christian): reloj de la plaza que retrocede
+// al mentir / martes de 48 horas, barquito de papel de Don Jorge y
+// burbujas de voz cuando no dices «gracias».
+function makeClockProp() {
+  const g = new THREE.Group();
+  const rim = mesh(new THREE.TorusGeometry(0.85, 0.13, 12, 36),
+    mat(0x6d4c2f), 0, 0, 0);
+  g.add(rim);
+  const face = mesh(new THREE.CircleGeometry(0.84, 36),
+    mat(0xfff8e1, { emissive: 0x554411 }), 0, 0, -0.03, false);
+  g.add(face);
+  for (let i = 0; i < 12; i++) {
+    const a = i / 12 * Math.PI * 2;
+    g.add(box(0.07, i % 3 === 0 ? 0.2 : 0.11, 0.04, mat(0x37474f),
+      Math.sin(a) * 0.68, Math.cos(a) * 0.68, 0.02));
+  }
+  const handM = mat(0x263238);
+  const hour = new THREE.Group();
+  hour.add(box(0.1, 0.48, 0.05, handM, 0, 0.2, 0.05)); g.add(hour);
+  const minute = new THREE.Group();
+  minute.add(box(0.07, 0.72, 0.05, mat(0xc62828), 0, 0.3, 0.07));
+  g.add(minute);
+  g.add(sph(0.09, mat(0xffc93c, { emissive: 0x664d00 }), 0, 0, 0.09, 10));
+  g.userData.hour = hour; g.userData.minute = minute;
+  return g;
+}
+function makeBoatProp() {
+  const g = new THREE.Group();
+  const paperM = mat(0xffffff, { emissive: 0x333333 });
+  const hull = cone(0.55, 1.5, paperM, 0, 0, 0, 4);
+  hull.rotation.z = Math.PI / 2; hull.rotation.y = Math.PI / 4;
+  hull.scale.set(1, 1, 0.55); g.add(hull);
+  const sail = cone(0.42, 0.95, mat(0xfff3e0, { emissive: 0x443311 }),
+    0, 0.55, 0, 4);
+  sail.rotation.y = Math.PI / 4; sail.scale.z = 0.3; g.add(sail);
+  const flag = box(0.34, 0.2, 0.03, mat(0xe53935, { emissive: 0x550000 }),
+    0.2, 1.05, 0);
+  g.add(flag);
+  const water = cyl(0.95, 0.95, 0.07,
+    mat(0x4fc3e8, { emissive: 0x114455, transparent: true, opacity: 0.85 }),
+    0, -0.42, 0, 28);
+  water.castShadow = false; g.add(water);
+  g.userData.flag = flag; g.userData.water = water;
+  return g;
+}
+function makeBubbleProp() {
+  const g = new THREE.Group();
+  const bubbles = [];
+  const bubbleM = mat(0xbfe8ff, { emissive: 0x336677, transparent: true,
+    opacity: 0.55 });
+  [[0, 0, 0, 0.34], [0.42, 0.38, 0.1, 0.24], [-0.38, 0.55, -0.05, 0.19],
+   [0.15, 0.85, 0.05, 0.15], [-0.15, -0.42, 0.12, 0.2]].forEach(
+    ([x, y, z, r]) => {
+      const b = sph(r, bubbleM, x, y, z, 18);
+      b.castShadow = false; g.add(b); bubbles.push(b);
+      const shine = sph(r * 0.28, mat(0xffffff, { emissive: 0xaaaaaa }),
+        x - r * 0.35, y + r * 0.4, z + r * 0.8, 8);
+      shine.castShadow = false; g.add(shine);
+    });
+  g.userData.bubbles = bubbles;
+  return g;
+}
 const insertProps = {
   boton: makeButtonProp(), espejo: makeMirrorProp(), carta: makeLetterProp(),
   llave: makeKeyProp(), nube: makeCloudProp(), guitarra: makeGuitarProp(),
@@ -1512,6 +1574,8 @@ const insertProps = {
   paraguas: makeUmbrellaProp(), moneda: makeCoinProp(),
   frasco: makeJarProp(), lapiz: makePencilProp(),
   ventana: makeWindowProp(),
+  reloj: makeClockProp(), barquito: makeBoatProp(),
+  burbuja: makeBubbleProp(),
 };
 for (const p of Object.values(insertProps)) { p.visible = false; scene.add(p); }
 // aguja + hilo para coser el botón en la chamarra
@@ -1561,6 +1625,9 @@ function detectInsert(cfg, lay) {
     else if (/guitarra/.test(text)) type = 'guitarra';
     else if (/paraguas/.test(text)) type = 'paraguas';
     else if (/frasco/.test(text)) type = 'frasco';
+    else if (/reloj|manecillas|calendario/.test(text)) type = 'reloj';
+    else if (/barquito/.test(text)) type = 'barquito';
+    else if (/burbujas/.test(text)) type = 'burbuja';
     else if (/ventana redonda|liston azul/.test(text)) type = 'ventana';
     else if (/\blapiz\b/.test(text)) type = 'lapiz';
     else if (/\bpan\b|receta/.test(text)) type = 'pan';
@@ -1942,6 +2009,35 @@ function updateInsertProps(cfg, lay, local, t) {
     });
     focus = prop.position.toArray();
     camPos = [focus[0] + 0.95, focus[1] + 0.4, focus[2] + 3.8];
+  } else if (spec.type === 'reloj') {
+    // reloj de la plaza: variant atras = manecillas retroceden al
+    // mentir; sincroniza = se alinean con el de la plaza al final
+    prop.position.set(ap[0] + 1.05, 2.2, ap[2] + 1.3);
+    prop.rotation.y = -0.25;
+    prop.scale.setScalar(1.15);
+    const dir = spec.variant === 'atras' ? 1 : -1;
+    prop.userData.minute.rotation.z = dir * ease * Math.PI * 2.2;
+    prop.userData.hour.rotation.z = dir * ease * Math.PI * 0.55 - 2.2;
+    focus = prop.position.toArray();
+    camPos = [focus[0] + 0.9, focus[1] + 0.35, focus[2] + 3.7];
+  } else if (spec.type === 'barquito') {
+    // barquito de papel flotando en el charco, avanza meciéndose
+    prop.position.set(ap[0] + 0.9 + ease * 0.7,
+      0.55 + Math.sin(t * 3.2) * 0.07, ap[2] + 1.5);
+    prop.rotation.y = -0.5;
+    prop.rotation.z = Math.sin(t * 3.2) * 0.09;
+    prop.scale.setScalar(1.1);
+    prop.userData.flag.rotation.y = Math.sin(t * 7) * 0.4;
+    focus = [prop.position.x, 0.95, prop.position.z];
+    camPos = [focus[0] + 1.0, 1.7, focus[2] + 3.6];
+  } else if (spec.type === 'burbuja') {
+    // burbujas de aire saliendo de la boca: la voz que desapareció
+    prop.position.set(chest[0] + 0.35, chest[1] + 0.55 + ease * 0.5,
+      chest[2] + 0.55);
+    prop.rotation.y = Math.sin(t * 2) * 0.2;
+    prop.scale.setScalar(0.85 + ease * 0.45);
+    focus = prop.position.toArray();
+    camPos = [focus[0] + 0.95, focus[1] + 0.3, focus[2] + 3.4];
   } else { // pan
     prop.position.set(ap[0] + 1.0, 1.8 + Math.sin(t * 3) * 0.1, ap[2] + 1.25);
     prop.rotation.y = t * 0.9;
