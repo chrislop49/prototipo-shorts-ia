@@ -155,10 +155,11 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          # Programadas: siempre intentan subir en privado (si
-          # faltan secretos, cloud_chunks avisa y no falla).
+          # 27 dic 2026: Christian ordenó no subir más a YouTube
+          # (ya están todas repetidas; solo faltantes por plataforma).
+          # Programadas: NUNCA suben a YouTube, solo dejan artefacto.
           # Manuales: solo si Christian marca upload.
-          UPLOAD: ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
+          UPLOAD: ${{ (github.event_name != 'schedule' && inputs.upload) && '--upload' || '' }}
         run: |
           python src/cloud_chunks.py assemble \
             --name "${{ needs.prepare.outputs.name }}" $UPLOAD
