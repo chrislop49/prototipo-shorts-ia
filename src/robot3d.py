@@ -116,7 +116,11 @@ INSERTS = ("", "boton", "boton_cae", "boton_brilla", "boton_coser",
            # que dibuja mañana y ventana redonda de invierno
            "paraguas", "paraguas_maceta", "moneda", "moneda_brilla",
            "frasco", "frasco_abre", "lapiz", "lapiz_dragon",
-           "lapiz_pinata", "ventana", "ventana_vacia", "ventana_luz")
+           "lapiz_pinata", "ventana", "ventana_vacia", "ventana_luz",
+           # v31 (guiones 21-25 de Christian): reloj que retrocede,
+           # barquito de papel y burbujas de voz sin «gracias»
+           "reloj", "reloj_atras", "reloj_sincroniza", "barquito",
+           "burbuja")
 # v29 (Christian: botón más chico y de diferentes colores; el espejo
 # refleja lo que dice la historia, p. ej. el niño chiquito de la
 # cometa): insert_color fija el color del botón (si no, cada
@@ -2895,7 +2899,8 @@ def main(argv=None):
     meta = {k: script[k] for k in ("title", "description", "tags")}
     meta["title"] = script.get("hook_title") or meta["title"]
     meta["captions"] = script.get("captions", {})
-    write_platform_pack(work, video.name, script)
+    pack = write_platform_pack(work, video.name, script)
+    meta["thumbnail"] = (pack.get("miniaturas") or {}).get("horizontal")
     meta.update({
         "ai_generated": True,
         "script_provider": provider_used,
